@@ -191,7 +191,7 @@ P(24, [(24, 0), (24, 1), (24, 2)], [
 # =============================================================== 4
 G.cap(25, 4, "Ofertas *contra* precio fijo", "Tercera pieza", clips=[CAR], el="g_taladro", ew=520, ex=1520, ey=1000, nx=1380)
 P(26, [(26, 0), (26, 1), (26, 2), (26, 3)], [
-    im("c_roig", 400, 1100, 520), hoja(1993, x=900, y=170), tit("Juan Roig", 980, 300, a="i", tam=100),
+    im("g_roig", 400, 1100, 520), hoja(1993, x=900, y=170), tit("Juan Roig", 980, 300, a="i", tam=100),
     chip("Adiós a las ofertas", 1250, 460, p=1, color="rojo", tam=56), linea("Ni 2×1, ni folletos", 980, 580, p=2, tam=52),
     sello("«Siempre Precios Bajos»", 1290, 780, p=3, tam=64, color="#2BE38A")], fuente="Distribución y Consumo, Ministerio de Agricultura", clips=[ME2], luz=0.35)
 P(27, [(27, 0), (27, 1), (27, 2), (27, 3), (27, 4)], [
@@ -226,7 +226,7 @@ P(34, [(34, 0), (34, 1), (34, 2)], [
     chip("Energía", 560, 380, tam=50, color="rojo"), chip("Transporte", 960, 380, dt=6, tam=50, color="rojo"), chip("Aceite", 1360, 380, dt=12, tam=50, color="rojo"),
     dato("+16,1 %", 960, 700, "la cesta de Mercadona, según la OCU", p=2, tam=230, color="rojo")], fuente="OCU vía elDiario.es, 27-9-2022", clips=[ME], luz=0.35)
 P(35, [(35, 0), (35, "Hemos subido")], [
-    im("c_roig", 420, 1100, 560), hoja(2023, x=900, y=170),
+    im("g_roig", 420, 1100, 560), hoja(2023, x=900, y=170),
     cita("«Hemos subido una burrada los precios»", 900, 360, 900, p=1, tam=88), eti("Juan Roig, presidente de Mercadona", 900, 760, p=1, a="i", tam=30)],
     fuente="El Independiente, 14-3-2023", clips=[ME2], luz=0.3)
 P(36, [(36, 0), (36, 1)], [

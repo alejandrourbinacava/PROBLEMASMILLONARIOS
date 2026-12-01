@@ -43,7 +43,7 @@ P((5, 1), [(5, 1), (5, 2)], [
     hoja(2008), tit("Otoño", 330, 160, a="i", tam=96), chip("Cae Lehman Brothers", 640, 360, color="rojo", tam=56),
     chip("El paro se dispara", 1180, 500, p=1, color="humo", tam=56), chip("Cada euro cuenta", 860, 640, p=2, color="ambar", tam=56)], clips=[MESA], luz=0.35)
 P(6, [(6, 0), (6, "esta crisis")], [
-    im("c_roig", 420, 1100, 560), tit("Juan Roig", 820, 180, a="i", tam=90), eti("Presidente de Mercadona", 824, 250, a="i", tam=28),
+    im("g_roig", 420, 1100, 560), tit("Juan Roig", 820, 180, a="i", tam=90), eti("Presidente de Mercadona", 824, 250, a="i", tam=28),
     cita("«La tercera guerra mundial, pero sin balas»", 820, 380, 1000, p=1, tam=84)], fuente="Público, «Perlas de Juan Roig»", clips=[ME2], luz=0.3)
 P(7, [(7, 0), (7, 1), (7, "por la alcantarilla")], [
     tit("Bajar precios *sin perder dinero*", y=110, tam=84), im("g_monedas", 560, 1060, 300, p=1),
@@ -163,7 +163,7 @@ P(41, [(41, 0), (41, "Y Juan Roch")], [
     cita("«Nos llevamos muchísimos enfados y cabreos»", 300, 640, 1400, p=1, tam=64)], fuente="Valencia Plaza, 14-3-2023", clips=[PAS], luz=0.35)
 P(42, [(42, 0), (42, 1)], [tit("Un solo tamaño", y=110, tam=96), chip("2-3 tamaños de cada cosa", 640, 360, color="humo", tam=52), sello("Azúcar: solo 1 kg", 1240, 560, p=1, tam=80, color=AM)], clips=[SAL], luz=0.35)
 P(43, [(43, 0), (43, "Roch confesó"), (43, "Vendían"), (43, "Ni el producto")], [
-    im("c_roig", 360, 1100, 460), im("g_sobre", 1420, 1060, 520, p=1, rot=-6),
+    im("g_roig", 360, 1100, 460), im("g_sobre", 1420, 1060, 520, p=1, rot=-6),
     cita("«…que solo consumía yo»", 700, 200, 1100, p=1, tam=70), dato("< 1", 960, 560, "sobre al día por tienda", p=2, tam=150, color="rojo"),
     nota("ni el del presidente", 960, 860, p=3, tam=80)], fuente="Valencia Plaza, 14-3-2023", clips=[ME2], luz=0.3)
 P(44, [(44, 0), (44, "Salió"), (44, "A cambio"), (44, "Su presidente")], [
@@ -209,7 +209,7 @@ P(54, [(54, 0), (54, "Porque cada"), (54, "Porque con menos"), (54, "Y porque")]
     linea("Cada producto que no se vende *cuesta dinero*", 300, 330, p=1, tam=58), linea("Con menos productos se compra *más barato*", 300, 480, p=2, tam=58),
     linea("Y el portero *decide quién entra*", 300, 630, p=3, tam=58), im("g_cordon", 1600, 1060, 420, p=3)], clips=[PAS], luz=0.3)
 P(55, [(55, 0), (55, "no es elegir"), (55, "Es acertar")], [
-    im("c_roig", 420, 1100, 560), hoja(2026, x=900, y=180),
+    im("g_roig", 420, 1100, 560), hoja(2026, x=900, y=180),
     cita("«El cliente, lo que tiene que hacer, no es elegir»", 820, 360, 1000, p=1, tam=72), detras("ES ACERTAR", 1300, 800, p=2, tam=150, color="#3DDC84")],
     fuente="Directo al Paladar, 11-3-2026", clips=[ME2], luz=0.3)
 P(56, [(56, 0), (56, 1)], [

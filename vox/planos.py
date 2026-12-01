@@ -180,3 +180,48 @@ class Guion:
         if not os.path.exists(voz):
             voz = os.path.join(base, "voz.json")
         return construye(Tiempos(loc, voz), self.S, self.marca, os.path.join(AQUI, self.tema + ".spec.json"), self.media, piel="anim")
+
+
+def por_parrafos(G, carpeta):
+    """Para escribir el guion tecnico por PARRAFOS de la locucion (lo natural al escribirlo) en vez de
+    por fragmentos de la voz. Devuelve P(de, pasos, items, **k) y cambia G.cap para que acepte
+    (parrafo, frase | "texto literal" | fraccion) o un parrafo entero."""
+    import io, re
+    from tecnico import trocea
+    txt = io.open(os.path.join(AQUI, "..", "..", carpeta, "locucion.txt"), encoding="utf-8").read()
+    pars = [x.strip() for x in txt.splitlines() if x.strip()]
+    fr = trocea(txt)
+    de, k = [], 0
+    for pa in pars:
+        ids, largo = [], 0
+        while k < len(fr) and largo < len(pa) - 5:
+            ids.append(k); largo += len(fr[k]) + 1; k += 1
+        de.append(ids)
+    assert k == len(fr), (k, len(fr))
+
+    def frases(pa):
+        return [x for x in re.split(r"(?<=[.!?…])\s+", pa) if x.strip()]
+
+    def busca(q, trozo):
+        for f in de[q]:
+            if trozo.lower() in fr[f].lower():
+                return (f, 0) if fr[f].lower().startswith(trozo.lower()) else (f, trozo)
+        raise AssertionError("parrafo %d: no encuentro %r" % (q, trozo))
+
+    def R(ref):
+        if isinstance(ref, int):
+            return (de[ref][0], 0)
+        q, i = ref
+        if isinstance(i, float):
+            return (de[q][0], 0) if i < 0.05 else busca(q, pars[q][int(len(pars[q]) * i):][:18])
+        if isinstance(i, int):
+            fs = frases(pars[q])
+            if i >= len(fs):
+                print("AVISO parrafo %d: frase %d de %d" % (q, i, len(fs)), file=sys.stderr)
+                i = len(fs) - 1
+            return (de[q][0], 0) if i == 0 else busca(q, fs[i][:22])
+        return busca(q, i)
+
+    cap = G.cap
+    G.cap = lambda d, *a, **kw: cap(R(d), *a, **kw)
+    return lambda d, pasos, items, **kw: G.plano(R(d), [R(x) for x in pasos], items, **kw)

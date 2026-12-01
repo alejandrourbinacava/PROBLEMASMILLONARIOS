@@ -26,7 +26,7 @@ export type Estilo = {
   golpe?: boolean; // cada corte entra con un empujon corto (escala y desenfoque)
   resalta?: 'color' | 'marcador' | 'subraya';
   mayus?: boolean; // titulos en mayusculas
-  cartela?: 'capas' | 'franja';
+  cartela?: 'capas' | 'franja' | 'contorno';
   grano?: number;
   vineta?: number;
   filtro?: string; // CSS filter de todo el cuadro

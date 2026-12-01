@@ -114,7 +114,7 @@ const CapituloCapas: React.FC<EP> = ({d, t, p, dur, ctx}) => {
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 65%, rgba(0,0,0,0.55) 100%)'}} />
       {/* el numero, detras del objeto */}
       <div style={{position: 'absolute', left: (d.nx ?? 1360) - cam.x * 0.4, top: 520, width: 0, height: 0}}>
-        <div style={{position: 'absolute', transform: `translate(-50%, -50%) scale(${(0.86 + 0.14 * sal(tr(t, 0, 12))) * (1 + cam.s * 0.4)})`, opacity: tr(t, 0, 5), font: "700 800px/1 'M Serif'", letterSpacing: -40, whiteSpace: 'nowrap', ...(franja ? {color: acento} : {backgroundImage: 'linear-gradient(180deg, #FFF3C4 0%, #FFD95A 55%, #F2A20B 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent'}), filter: 'drop-shadow(0 30px 60px rgba(0,0,0,0.45))'}}>{num}</div>
+        <div style={{position: 'absolute', transform: `translate(-50%, -50%) scale(${(0.86 + 0.14 * sal(tr(t, 0, 12))) * (1 + cam.s * 0.4)})`, opacity: tr(t, 0, 5), font: "700 800px/1 'M Serif'", letterSpacing: -40, whiteSpace: 'nowrap', ...(franja ? {color: acento} : es.cartela === 'contorno' ? {color: 'rgba(255,255,255,0.06)', WebkitTextStroke: `7px ${acento}`} : {backgroundImage: 'linear-gradient(180deg, #FFF3C4 0%, #FFD95A 55%, #F2A20B 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent'}), filter: 'drop-shadow(0 30px 60px rgba(0,0,0,0.45))'}}>{num}</div>
       </div>
       {d.el && <Im src={d.el} x={d.ex ?? 1360} y={d.ey ?? 1150} w={d.ew ?? 600} t={t - 2} de="aba" z={1} rot={d.erot ?? 0} cam={cam} />}
       {/* texto */}

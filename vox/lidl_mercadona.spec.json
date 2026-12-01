@@ -1,0 +1,4177 @@
+{
+ "fps": 25,
+ "total": 13432,
+ "marca": {
+  "nombre": "LIDL",
+  "color": "#0050AA",
+  "claro": "#E6EEF9",
+  "oscuro": "#06244F",
+  "acento": "#FFE000",
+  "estilo": {
+   "nombre": "versus",
+   "fuentes": {
+    "M Serif": "Anton-Regular.ttf",
+    "M Black": "ArchivoBlack-Regular.ttf"
+   },
+   "trans": "barrido",
+   "colores": [
+    "#0050AA",
+    "#FFE000",
+    "#0A8F4E"
+   ],
+   "golpe": true,
+   "resalta": "marcador",
+   "mayus": true,
+   "cartela": "franja",
+   "tinta": "#FFE000",
+   "grano": 0.12,
+   "filtro": "contrast(1.05) saturate(1.08)"
+  }
+ },
+ "escenas": [
+  {
+   "id": "e00_anim",
+   "f0": 0,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    0,
+    32,
+    106,
+    136
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Dos *tiques*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 110,
+      "k": "tit"
+     },
+     {
+      "x": 170,
+      "y": 220,
+      "lineas": [
+       {
+        "t": "Leche 1 l",
+        "v": [
+         "?"
+        ]
+       },
+       {
+        "t": "Huevos x12",
+        "v": [
+         "?"
+        ]
+       },
+       {
+        "t": "Aceite 1 l",
+        "v": [
+         "?"
+        ]
+       }
+      ],
+      "titulo": "MERCADONA",
+      "w": 700,
+      "tam": 40,
+      "rot": -3,
+      "k": "ticket",
+      "p": 2
+     },
+     {
+      "x": 1050,
+      "y": 240,
+      "lineas": [
+       {
+        "t": "Leche 1 l",
+        "v": [
+         "?"
+        ]
+       },
+       {
+        "t": "Huevos x12",
+        "v": [
+         "?"
+        ]
+       },
+       {
+        "t": "Aceite 1 l",
+        "v": [
+         "?"
+        ]
+       }
+      ],
+      "titulo": "LIDL",
+      "w": 700,
+      "tam": 40,
+      "rot": 2.5,
+      "k": "ticket",
+      "p": 3
+     },
+     {
+      "src": "g_leche",
+      "x": 1720,
+      "y": 1080,
+      "w": 220,
+      "de": "aba",
+      "k": "im",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "src": "g_huevos",
+      "x": 300,
+      "y": 1090,
+      "w": 380,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     }
+    ],
+    "luz": 0.55
+   },
+   "f1": 170,
+   "fondoClip": [
+    {
+     "src": "hands_checkout_scanner_groceries_bag_101.mp4",
+     "desde": 0.0,
+     "rate": 0.68,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e01_anim",
+   "f0": 170,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Worldpanel 2026 · memorias de 2025",
+   "pasos": [
+    4,
+    106,
+    137
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Cuota del súper en *España*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "n": 100,
+      "cols": 20,
+      "x": 540,
+      "y": 250,
+      "s": 44,
+      "marcados": 27,
+      "pm": 0,
+      "color": "humo",
+      "color2": "verde",
+      "k": "rejilla"
+     },
+     {
+      "t": "Mercadona · 27 de cada 100",
+      "x": 1500,
+      "y": 380,
+      "ancla": "c",
+      "tam": 48,
+      "color": "verde",
+      "k": "chip"
+     },
+     {
+      "t": "Lidl · 7 de cada 100",
+      "x": 1500,
+      "y": 520,
+      "ancla": "c",
+      "tam": 48,
+      "color": "azul",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "½ tiendas · ⅕ plantilla",
+      "x": 1500,
+      "y": 720,
+      "tam": 52,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 2
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 399,
+   "fondoClip": [
+    {
+     "src": "mercadona_store_facade_street_entrance_951.mp4",
+     "desde": 0.0,
+     "rate": 0.786,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e02_anim",
+   "f0": 399,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "OCU, 25-9-2026",
+   "pasos": [
+    4,
+    142,
+    185
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_super_l",
+      "x": 480,
+      "y": 1000,
+      "w": 820,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "cifra": "60",
+      "pie": "ciudades donde Lidl es el más barato",
+      "x": 1380,
+      "y": 330,
+      "ancla": "c",
+      "tam": 300,
+      "color": "ambar",
+      "maxPie": 820,
+      "k": "dato"
+     },
+     {
+      "t": "2025: 18",
+      "x": 1240,
+      "y": 690,
+      "ancla": "c",
+      "tam": 52,
+      "color": "humo",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "× 3",
+      "x": 1560,
+      "y": 690,
+      "tam": 110,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 2
+     }
+    ],
+    "luz": 0.5
+   },
+   "f1": 615,
+   "fondoClip": [
+    {
+     "src": "f_lidl_malaga.jpg",
+     "foto": true,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e03_anim",
+   "f0": 615,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    65,
+    94
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_super_l",
+      "x": 420,
+      "y": 1020,
+      "w": 520,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "src": "g_super_m",
+      "x": 1340,
+      "y": 1060,
+      "w": 980,
+      "de": "aba",
+      "k": "im",
+      "dt": 5
+     },
+     {
+      "t": "¿El pequeño, *más barato*?",
+      "x": 960,
+      "y": 110,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "tiene truco…",
+      "x": 960,
+      "y": 300,
+      "ancla": "c",
+      "tam": 100,
+      "color": "#FFE000",
+      "k": "nota",
+      "p": 1
+     },
+     {
+      "t": "Mirado desde Europa…",
+      "x": 960,
+      "y": 440,
+      "ancla": "c",
+      "tam": 50,
+      "color": "azul",
+      "k": "chip",
+      "p": 2
+     }
+    ],
+    "luz": 0.45
+   },
+   "trans": true,
+   "f1": 776,
+   "fondoClip": [
+    {
+     "src": "supermarket_aisle_shelves_products_mercadona_interior_923.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e04_anim",
+   "f0": 776,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    63,
+    84
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "PUEDE",
+      "x": 960,
+      "y": 470,
+      "tam": 420,
+      "color": "#FFE000",
+      "k": "detras"
+     },
+     {
+      "x": 960,
+      "y": 470,
+      "w": 1250,
+      "h": 420,
+      "color": "#FFE000",
+      "k": "circulo",
+      "dt": 10
+     },
+     {
+      "t": "No dice *«es»*",
+      "x": 960,
+      "y": 860,
+      "ancla": "c",
+      "tam": 110,
+      "k": "tit",
+      "p": 1
+     },
+     {
+      "t": "Enseguida verás por qué",
+      "x": 960,
+      "y": 960,
+      "ancla": "c",
+      "tam": 32,
+      "k": "eti",
+      "p": 2
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 905,
+   "fondoClip": [
+    {
+     "src": "shopping_carts_supermarket_floor_shoppers_85.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e05_capitulo",
+   "f0": 905,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4,
+    10
+   ],
+   "d": {
+    "num": "1",
+    "titulo": "El *empate*",
+    "sub": "Lo que dice la OCU",
+    "el": "g_cesta",
+    "ew": 760,
+    "ex": 1500,
+    "ey": 1030,
+    "nx": 1380
+   },
+   "f1": 948,
+   "fondoClip": [
+    {
+     "src": "supermarket_aisle_shelves_products_mercadona_interior_923.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e06_anim",
+   "f0": 948,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "OCU, 25-9-2026",
+   "pasos": [
+    4,
+    61,
+    188
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Cada año, la *OCU* sale a apuntar",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "cifra": "101.520",
+      "pie": "precios",
+      "x": 400,
+      "y": 380,
+      "ancla": "c",
+      "tam": 170,
+      "color": "blanco",
+      "desde": 0,
+      "k": "dato"
+     },
+     {
+      "cifra": "690",
+      "pie": "tiendas",
+      "x": 960,
+      "y": 380,
+      "ancla": "c",
+      "tam": 170,
+      "color": "blanco",
+      "desde": 0,
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "189",
+      "pie": "ciudades",
+      "x": 1520,
+      "y": 380,
+      "ancla": "c",
+      "tam": 170,
+      "color": "blanco",
+      "desde": 0,
+      "k": "dato",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "src": "g_cesta",
+      "x": 960,
+      "y": 1060,
+      "w": 560,
+      "de": "aba",
+      "k": "im",
+      "p": 2
+     },
+     {
+      "t": "244 productos",
+      "x": 1500,
+      "y": 860,
+      "ancla": "c",
+      "tam": 52,
+      "color": "ambar",
+      "k": "chip",
+      "p": 2
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 1196,
+   "fondoClip": [
+    {
+     "src": "hands_checkout_scanner_groceries_bag_101.mp4",
+     "desde": 0.0,
+     "rate": 0.479,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e07_anim",
+   "f0": 1196,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "OCU 2026 · índice de precios (100 = el más barato)",
+   "pasos": [
+    4,
+    82,
+    166,
+    296
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "El súper más barato de España",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "Ni Lidl",
+      "x": 640,
+      "y": 280,
+      "ancla": "c",
+      "tam": 60,
+      "color": "azul",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "ni Mercadona",
+      "x": 1260,
+      "y": 280,
+      "ancla": "c",
+      "tam": 60,
+      "color": "verde",
+      "k": "chip",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "100",
+      "x": 420,
+      "y": 960,
+      "alto": 300,
+      "pie": "Dani",
+      "color": "ambar",
+      "w": 230,
+      "tam": 80,
+      "k": "col",
+      "p": 2
+     },
+     {
+      "t": "102",
+      "x": 760,
+      "y": 960,
+      "alto": 285,
+      "pie": "Family Cash",
+      "color": "blanco",
+      "w": 230,
+      "tam": 80,
+      "k": "col",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "102",
+      "x": 1100,
+      "y": 960,
+      "alto": 285,
+      "pie": "Tifer",
+      "color": "blanco",
+      "w": 230,
+      "tam": 80,
+      "k": "col",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "103",
+      "x": 1440,
+      "y": 960,
+      "alto": 270,
+      "pie": "Alcampo · Supeco",
+      "color": "blanco",
+      "w": 230,
+      "tam": 80,
+      "k": "col",
+      "p": 3
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 1540,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.0,
+     "rate": 0.813,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e08_anim",
+   "f0": 1540,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "OCU 2026, según la prensa",
+   "pasos": [
+    4,
+    43,
+    75
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_super_m",
+      "x": 470,
+      "y": 1000,
+      "w": 760,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "src": "g_super_l",
+      "x": 1450,
+      "y": 1000,
+      "w": 760,
+      "de": "aba",
+      "k": "im",
+      "dt": 4
+     },
+     {
+      "t": "Prácticamente *empatados*",
+      "x": 960,
+      "y": 110,
+      "ancla": "c",
+      "tam": 110,
+      "k": "tit"
+     },
+     {
+      "cifra": "≈ 105",
+      "pie": "Mercadona",
+      "x": 470,
+      "y": 420,
+      "ancla": "c",
+      "tam": 170,
+      "color": "blanco",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "≈ 105",
+      "pie": "Lidl",
+      "x": 1450,
+      "y": 420,
+      "ancla": "c",
+      "tam": 170,
+      "color": "blanco",
+      "k": "dato",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "A 5 puntos del más barato",
+      "x": 960,
+      "y": 640,
+      "tam": 54,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 2
+     }
+    ],
+    "luz": 0.45
+   },
+   "f1": 1744,
+   "fondoClip": [
+    {
+     "src": "supermarket_aisle_shelves_products_mercadona_interior_923.mp4",
+     "desde": 0.0,
+     "rate": 0.875,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e09_anim",
+   "f0": 1744,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "OCU, 25-9-2026",
+   "pasos": [
+    4,
+    52,
+    71
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "No en la foto: *en la dirección*",
+      "x": 960,
+      "y": 110,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "t": "Cesta OCU, 2026 frente a 2025",
+      "x": 960,
+      "y": 230,
+      "ancla": "c",
+      "tam": 30,
+      "k": "eti",
+      "p": 2
+     },
+     {
+      "cifra": "−1,9 %",
+      "pie": "Lidl",
+      "x": 500,
+      "y": 520,
+      "ancla": "c",
+      "tam": 200,
+      "color": "cian",
+      "k": "dato",
+      "p": 2
+     },
+     {
+      "cifra": "−1,8 %",
+      "pie": "Mercadona",
+      "x": 1420,
+      "y": 520,
+      "ancla": "c",
+      "tam": 200,
+      "color": "verde",
+      "k": "dato",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "casi igual",
+      "x": 960,
+      "y": 840,
+      "ancla": "c",
+      "tam": 90,
+      "k": "nota",
+      "p": 2,
+      "dt": 40
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 2015,
+   "fondoClip": [
+    {
+     "src": "shopping_carts_supermarket_floor_shoppers_85.mp4",
+     "desde": 0.22,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e10_anim",
+   "f0": 2015,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "Worldpanel, vía Merca2, 23-10-2026",
+   "pasos": [
+    4,
+    139,
+    197,
+    247
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Envasados, enero-septiembre de 2026",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 84,
+      "k": "tit"
+     },
+     {
+      "x": 560,
+      "y": 330,
+      "w": 380,
+      "t": "Lidl −0,6 %",
+      "color": "cian",
+      "k": "barra",
+      "p": 1
+     },
+     {
+      "x": 560,
+      "y": 470,
+      "w": 140,
+      "t": "+0,2 %",
+      "color": "verde",
+      "k": "barra",
+      "p": 2
+     },
+     {
+      "t": "Mercadona",
+      "x": 520,
+      "y": 508,
+      "ancla": "d",
+      "tam": 40,
+      "k": "eti",
+      "p": 2
+     },
+     {
+      "t": "Lidl",
+      "x": 520,
+      "y": 368,
+      "ancla": "d",
+      "tam": 40,
+      "k": "eti",
+      "p": 1
+     },
+     {
+      "t": "Lidl y Aldi: las únicas que bajan",
+      "x": 960,
+      "y": 760,
+      "tam": 58,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 3
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 2330,
+   "fondoClip": [
+    {
+     "src": "warehouse_racks_aisle_logistics_117.mp4",
+     "desde": 0.0,
+     "rate": 0.884,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e11_anim",
+   "f0": 2330,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "OCU, 24-9-2025",
+   "pasos": [
+    4,
+    38,
+    195,
+    236
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2025",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Ojo: *esto se mueve*",
+      "x": 330,
+      "y": 160,
+      "ancla": "i",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "cifra": "+6,8 %",
+      "pie": "Lidl en el estudio de la OCU de 2025",
+      "x": 960,
+      "y": 520,
+      "ancla": "c",
+      "tam": 260,
+      "color": "rojo",
+      "maxPie": 900,
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "Un año sube",
+      "x": 640,
+      "y": 860,
+      "ancla": "c",
+      "tam": 52,
+      "color": "rojo",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "t": "al siguiente baja",
+      "x": 1280,
+      "y": 860,
+      "ancla": "c",
+      "tam": 52,
+      "color": "cian",
+      "k": "chip",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 2595,
+   "fondoClip": [
+    {
+     "src": "f_lidl.jpg",
+     "foto": true,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e12_anim",
+   "f0": 2595,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "¿DE DÓNDE?",
+      "x": 960,
+      "y": 400,
+      "tam": 300,
+      "color": "#FFE000",
+      "k": "detras"
+     },
+     {
+      "src": "g_monedas",
+      "x": 1680,
+      "y": 1090,
+      "w": 220,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Sale el margen *para bajar*",
+      "x": 960,
+      "y": 880,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     }
+    ],
+    "luz": 0.35
+   },
+   "trans": true,
+   "f1": 2684,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e13_capitulo",
+   "f0": 2684,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": null,
+   "pasos": [
+    4,
+    11
+   ],
+   "d": {
+    "num": "2",
+    "titulo": "El *tamaño*",
+    "sub": "Primera pieza",
+    "el": "g_camion_l",
+    "ew": 980,
+    "ex": 1380,
+    "ey": 1010,
+    "nx": 1450
+   },
+   "f1": 2705,
+   "fondoClip": [
+    {
+     "src": "trucks_highway_aerial_parking_logistics_122.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e14_anim",
+   "f0": 2705,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Mercadona y Lidl, ejercicio 2025",
+   "pasos": [
+    4,
+    19,
+    116
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Ventas *en España*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "t": "≈ 40.000 M€",
+      "x": 640,
+      "y": 950,
+      "alto": 600,
+      "pie": "Mercadona",
+      "color": "verde",
+      "w": 360,
+      "tam": 84,
+      "k": "col"
+     },
+     {
+      "t": "7.641 M€",
+      "x": 1280,
+      "y": 950,
+      "alto": 115,
+      "pie": "Lidl",
+      "color": "cian",
+      "w": 360,
+      "tam": 84,
+      "k": "col",
+      "p": 1
+     },
+     {
+      "t": "× 5",
+      "x": 1640,
+      "y": 420,
+      "tam": 130,
+      "color": "#2BE38A",
+      "k": "sello",
+      "p": 2
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 2928,
+   "fondoClip": [
+    {
+     "src": "mercadona_store_facade_street_entrance_951.mp4",
+     "desde": 0.0,
+     "rate": 0.805,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e15_anim",
+   "f0": 2928,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Schwarz Gruppe, ejercicio 2025",
+   "pasos": [
+    4,
+    53,
+    98,
+    221
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Pero Lidl es *alemana*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "1973",
+      "x": 260,
+      "y": 320,
+      "k": "hoja"
+     },
+     {
+      "t": "Grupo Schwarz",
+      "x": 960,
+      "y": 300,
+      "ancla": "c",
+      "tam": 60,
+      "color": "azul",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Neckarsulm, Alemania",
+      "x": 560,
+      "y": 450,
+      "tam": 52,
+      "k": "linea",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "1.ª tienda: Ludwigshafen",
+      "x": 560,
+      "y": 560,
+      "tam": 52,
+      "k": "linea",
+      "p": 2
+     },
+     {
+      "cifra": "140.200 M€",
+      "pie": "Lidl en todo el mundo",
+      "x": 960,
+      "y": 820,
+      "ancla": "c",
+      "tam": 200,
+      "color": "ambar",
+      "k": "dato",
+      "p": 3
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 3249,
+   "fondoClip": [
+    {
+     "src": "f_lidl.jpg",
+     "foto": true,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e16_anim",
+   "f0": 3249,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Lidl, junio de 2026",
+   "pasos": [
+    4,
+    46
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "paises": {
+       "AUT": "azul",
+       "BEL": "azul",
+       "BGR": "azul",
+       "CHE": "azul",
+       "CYP": "azul",
+       "CZE": "azul",
+       "DEU": "azul",
+       "DNK": "azul",
+       "EST": "azul",
+       "FIN": "azul",
+       "FRA": "azul",
+       "GBR": "azul",
+       "GRC": "azul",
+       "HRV": "azul",
+       "HUN": "azul",
+       "IRL": "azul",
+       "ITA": "azul",
+       "LTU": "azul",
+       "LUX": "azul",
+       "LVA": "azul",
+       "MLT": "azul",
+       "NLD": "azul",
+       "POL": "azul",
+       "PRT": "azul",
+       "ROU": "azul",
+       "SRB": "azul",
+       "SVK": "azul",
+       "SVN": "azul",
+       "SWE": "azul",
+       "ESP": "ambar"
+      },
+      "cx": 560,
+      "cy": 520,
+      "z": 0.95,
+      "k": "mapa"
+     },
+     {
+      "t": "Más de *3 veces* Mercadona",
+      "x": 1180,
+      "y": 140,
+      "ancla": "i",
+      "tam": 84,
+      "k": "tit"
+     },
+     {
+      "cifra": "12.900",
+      "pie": "tiendas Lidl",
+      "x": 1500,
+      "y": 450,
+      "ancla": "c",
+      "tam": 170,
+      "color": "cian",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "+30",
+      "pie": "países",
+      "x": 1500,
+      "y": 760,
+      "ancla": "c",
+      "tam": 170,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1,
+      "dt": 8
+     }
+    ]
+   },
+   "f1": 3390
+  },
+  {
+   "id": "e17_anim",
+   "f0": 3390,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Lidl, informe de sostenibilidad 2025",
+   "pasos": [
+    4,
+    100,
+    184
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "1994",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Llega a *España*",
+      "x": 330,
+      "y": 160,
+      "ancla": "i",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "Primera tienda: Lérida",
+      "x": 330,
+      "y": 300,
+      "tam": 54,
+      "k": "linea"
+     },
+     {
+      "cifra": "≈ 730",
+      "pie": "tiendas",
+      "x": 600,
+      "y": 600,
+      "ancla": "c",
+      "tam": 200,
+      "color": "blanco",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "14",
+      "pie": "grandes almacenes logísticos",
+      "x": 1300,
+      "y": 600,
+      "ancla": "c",
+      "tam": 200,
+      "color": "cian",
+      "maxPie": 700,
+      "k": "dato",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "una pieza de una máquina continental",
+      "x": 960,
+      "y": 900,
+      "ancla": "c",
+      "tam": 74,
+      "k": "nota",
+      "p": 2
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 3693,
+   "fondoClip": [
+    {
+     "src": "warehouse_racks_aisle_logistics_117.mp4",
+     "desde": 0.0,
+     "rate": 0.917,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e18_anim",
+   "f0": 3693,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": null,
+   "pasos": [
+    4,
+    51
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Un dato que *casi nadie conoce*",
+      "x": 960,
+      "y": 110,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "src": "g_camion_l",
+      "x": 960,
+      "y": 960,
+      "w": 1100,
+      "de": "izq",
+      "k": "im"
+     },
+     {
+      "t": "Lidl compra en España más de lo que vende en España",
+      "x": 960,
+      "y": 380,
+      "tam": 50,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 1
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 3821,
+   "fondoClip": [
+    {
+     "src": "trucks_highway_aerial_parking_logistics_122.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e19_anim",
+   "f0": 3821,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Lidl España, 2026",
+   "pasos": [
+    4,
+    124,
+    171
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Lidl en España, 2025",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "t": "8.400 M€",
+      "x": 560,
+      "y": 930,
+      "alto": 560,
+      "pie": "Compra a proveedores españoles",
+      "color": "cian",
+      "w": 330,
+      "tam": 84,
+      "k": "col"
+     },
+     {
+      "t": "7.641 M€",
+      "x": 1060,
+      "y": 930,
+      "alto": 510,
+      "pie": "Vende aquí",
+      "color": "blanco",
+      "w": 330,
+      "tam": 84,
+      "k": "col",
+      "p": 1
+     },
+     {
+      "cifra": "≈ 4.255 M€",
+      "pie": "se van a otros Lidl de Europa",
+      "x": 1560,
+      "y": 420,
+      "ancla": "c",
+      "tam": 120,
+      "color": "ambar",
+      "maxPie": 520,
+      "k": "dato",
+      "p": 2
+     },
+     {
+      "x0": 1260,
+      "y0": 560,
+      "x1": 1460,
+      "y1": 560,
+      "k": "flecha",
+      "p": 2
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 4116,
+   "fondoClip": [
+    {
+     "src": "greenhouse_tomatoes_plant_115.mp4",
+     "desde": 0.0,
+     "rate": 0.619,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e20_anim",
+   "f0": 4116,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": null,
+   "pasos": [
+    4,
+    50,
+    124,
+    195
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_fabrica",
+      "x": 960,
+      "y": 1060,
+      "w": 780,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Piénsalo como *el fabricante*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "t": "Mercadona: el rey de España",
+      "x": 520,
+      "y": 330,
+      "ancla": "c",
+      "tam": 50,
+      "color": "verde",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Lidl: media Europa",
+      "x": 1400,
+      "y": 330,
+      "ancla": "c",
+      "tam": 50,
+      "color": "azul",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "t": "Pedido para 30 países = otro precio",
+      "x": 960,
+      "y": 520,
+      "tam": 56,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 3
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 4375,
+   "fondoClip": [
+    {
+     "src": "bottling_line_factory_conveyor_112.mp4",
+     "desde": 0.0,
+     "rate": 0.98,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e21_capitulo",
+   "f0": 4375,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4,
+    7
+   ],
+   "d": {
+    "num": "3",
+    "titulo": "Lo que *no hay*",
+    "sub": "Segunda pieza",
+    "el": "g_tomate1",
+    "ew": 320,
+    "ex": 1520,
+    "ey": 1050,
+    "nx": 1400
+   },
+   "f1": 4474,
+   "fondoClip": [
+    {
+     "src": "supermarket_aisle_shelves_products_mercadona_interior_923.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e22_anim",
+   "f0": 4474,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Lidl e informes de las empresas · Xataka",
+   "pasos": [
+    4,
+    86,
+    118
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Productos distintos en la tienda",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "2.500",
+      "x": 520,
+      "y": 960,
+      "alto": 100,
+      "pie": "Lidl",
+      "color": "cian",
+      "w": 300,
+      "tam": 90,
+      "k": "col"
+     },
+     {
+      "t": "8.000",
+      "x": 960,
+      "y": 960,
+      "alto": 320,
+      "pie": "Mercadona",
+      "color": "verde",
+      "w": 300,
+      "tam": 90,
+      "k": "col",
+      "p": 1
+     },
+     {
+      "t": "+20.000",
+      "x": 1400,
+      "y": 960,
+      "alto": 640,
+      "pie": "Un híper grande",
+      "color": "blanco",
+      "w": 300,
+      "tam": 90,
+      "k": "col",
+      "p": 2
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 4661,
+   "fondoClip": [
+    {
+     "src": "supermarket_aisle_shelves_products_mercadona_interior_923.mp4",
+     "desde": 0.0,
+     "rate": 0.948,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e23_anim",
+   "f0": 4661,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Lidl, informe de sostenibilidad 2025",
+   "pasos": [
+    4,
+    107,
+    155
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "83 %",
+      "pie": "de marca propia en Lidl",
+      "x": 960,
+      "y": 250,
+      "ancla": "c",
+      "tam": 210,
+      "color": "ambar",
+      "k": "dato"
+     },
+     {
+      "src": "g_tomates6",
+      "x": 960,
+      "y": 930,
+      "w": 820,
+      "de": "aba",
+      "k": "im",
+      "p": 1,
+      "sale": 2
+     },
+     {
+      "src": "g_tomate1",
+      "x": 960,
+      "y": 930,
+      "w": 220,
+      "de": "pop",
+      "k": "im",
+      "p": 2
+     },
+     {
+      "t": "No hay seis tomates fritos. *Hay uno*",
+      "x": 960,
+      "y": 990,
+      "ancla": "c",
+      "tam": 72,
+      "max": 1300,
+      "k": "tit",
+      "p": 1
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 4835,
+   "fondoClip": [
+    {
+     "src": "hacendado_sauces_shelf_prices_supermarket_945.mp4",
+     "desde": 0.1,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e24_anim",
+   "f0": 4835,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "IESE Insight, «Hard discount retailers»",
+   "pasos": [
+    4,
+    107,
+    117,
+    127,
+    148,
+    182
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Cada producto que *no tienes*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "t": "No lo compras",
+      "x": 420,
+      "y": 300,
+      "ancla": "c",
+      "tam": 50,
+      "color": "humo",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "No lo guardas",
+      "x": 960,
+      "y": 300,
+      "ancla": "c",
+      "tam": 50,
+      "color": "humo",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "t": "No lo colocas",
+      "x": 1500,
+      "y": 300,
+      "ancla": "c",
+      "tam": 50,
+      "color": "humo",
+      "k": "chip",
+      "p": 3
+     },
+     {
+      "t": "No lo tiras",
+      "x": 960,
+      "y": 440,
+      "ancla": "c",
+      "tam": 56,
+      "color": "rojo",
+      "k": "chip",
+      "p": 4
+     },
+     {
+      "t": "IESE: menos gastos de administración, previsiones más fáciles, reposición más rápida, menos mermas",
+      "x": 360,
+      "y": 620,
+      "w": 1200,
+      "tam": 48,
+      "k": "par",
+      "p": 5
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 5225,
+   "fondoClip": [
+    {
+     "src": "warehouse_racks_aisle_logistics_117.mp4",
+     "desde": 0.0,
+     "rate": 0.72,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e25_anim",
+   "f0": 5225,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4,
+    123
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_bandejas",
+      "x": 620,
+      "y": 1060,
+      "w": 760,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Una sola versión…",
+      "x": 1100,
+      "y": 300,
+      "ancla": "i",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "cifra": "+ volumen",
+      "x": 1450,
+      "y": 560,
+      "ancla": "c",
+      "tam": 160,
+      "color": "cian",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "− precio",
+      "x": 1450,
+      "y": 780,
+      "ancla": "c",
+      "tam": 160,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1,
+      "dt": 10
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 5392,
+   "fondoClip": [
+    {
+     "src": "packaging_conveyor_rollers_cardboard_113.mp4",
+     "desde": 0.0,
+     "rate": 0.97,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e26_anim",
+   "f0": 5392,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Kantar, vía Interempresas y Xataka, 2025",
+   "pasos": [
+    4,
+    83,
+    189
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Mercadona *conoce el truco*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "x": 960,
+      "y": 160,
+      "filas": [
+       [
+        {
+         "src": "g_tomates6",
+         "w": 330,
+         "quita": 1
+        },
+        {
+         "src": "g_leche",
+         "w": 150
+        },
+        {
+         "src": "g_aceite",
+         "w": 110,
+         "quita": 1,
+         "dt": 6
+        },
+        {
+         "src": "g_huevos",
+         "w": 260
+        }
+       ]
+      ],
+      "w": 1500,
+      "alto": 420,
+      "hueco": "FUERA",
+      "tamHueco": 36,
+      "k": "lineal"
+     },
+     {
+      "cifra": "−45 %",
+      "pie": "de surtido en cinco años, según Kantar",
+      "x": 960,
+      "y": 800,
+      "ancla": "c",
+      "tam": 180,
+      "color": "verde",
+      "k": "dato",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "el mismo juego",
+      "x": 1540,
+      "y": 330,
+      "ancla": "c",
+      "tam": 80,
+      "k": "nota",
+      "p": 2
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 5687,
+   "fondoClip": [
+    {
+     "src": "supermarket_aisle_shelves_products_mercadona_interior_923.mp4",
+     "desde": 0.0,
+     "rate": 0.619,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e27_capitulo",
+   "f0": 5687,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": null,
+   "pasos": [
+    4,
+    6
+   ],
+   "d": {
+    "num": "4",
+    "titulo": "Ofertas *contra* precio fijo",
+    "sub": "Tercera pieza",
+    "el": "g_taladro",
+    "ew": 520,
+    "ex": 1520,
+    "ey": 1000,
+    "nx": 1380
+   },
+   "f1": 5768,
+   "fondoClip": [
+    {
+     "src": "shopping_carts_supermarket_floor_shoppers_85.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e28_anim",
+   "f0": 5768,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Distribución y Consumo, Ministerio de Agricultura",
+   "pasos": [
+    4,
+    119,
+    163,
+    217
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "c_roig",
+      "x": 400,
+      "y": 1100,
+      "w": 520,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "1993",
+      "x": 900,
+      "y": 170,
+      "k": "hoja"
+     },
+     {
+      "t": "Juan Roig",
+      "x": 980,
+      "y": 300,
+      "ancla": "i",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "Adiós a las ofertas",
+      "x": 1250,
+      "y": 460,
+      "ancla": "c",
+      "tam": 56,
+      "color": "rojo",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Ni 2×1, ni folletos",
+      "x": 980,
+      "y": 580,
+      "tam": 52,
+      "k": "linea",
+      "p": 2
+     },
+     {
+      "t": "«Siempre Precios Bajos»",
+      "x": 1290,
+      "y": 780,
+      "tam": 64,
+      "color": "#2BE38A",
+      "k": "sello",
+      "p": 3
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 6095,
+   "fondoClip": [
+    {
+     "src": "mercadona_sign_pylon_basket_logo_storefront_952.mp4",
+     "desde": 0.0,
+     "rate": 0.561,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e29_anim",
+   "f0": 6095,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Lidl, septiembre de 2026",
+   "pasos": [
+    4,
+    42,
+    70,
+    102,
+    214
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Lidl vive *de lo contrario*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "src": "g_catalogo",
+      "x": 360,
+      "y": 760,
+      "w": 460,
+      "de": "aba",
+      "rot": -6,
+      "k": "im",
+      "p": 1
+     },
+     {
+      "src": "g_taladro",
+      "x": 960,
+      "y": 760,
+      "w": 380,
+      "de": "aba",
+      "k": "im",
+      "p": 3
+     },
+     {
+      "src": "g_freidora",
+      "x": 1520,
+      "y": 780,
+      "w": 380,
+      "de": "aba",
+      "k": "im",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "Folleto cada semana",
+      "x": 360,
+      "y": 900,
+      "ancla": "c",
+      "tam": 40,
+      "color": "azul",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "El bazar",
+      "x": 1240,
+      "y": 900,
+      "ancla": "c",
+      "tam": 44,
+      "color": "ambar",
+      "k": "chip",
+      "p": 3
+     },
+     {
+      "cifra": "10 millones",
+      "pie": "usan Lidl Plus en España",
+      "x": 960,
+      "y": 330,
+      "ancla": "c",
+      "tam": 120,
+      "color": "cian",
+      "k": "dato",
+      "p": 4
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 6467,
+   "fondoClip": [
+    {
+     "src": "f_lidl_malaga.jpg",
+     "foto": true,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e30_anim",
+   "f0": 6467,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Kantar, vía El Español",
+   "pasos": [
+    4,
+    139
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_movil",
+      "x": 520,
+      "y": 1060,
+      "w": 420,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "cifra": "54 %",
+      "pie": "de las compras grandes, con la app",
+      "x": 1320,
+      "y": 380,
+      "ancla": "c",
+      "tam": 230,
+      "color": "ambar",
+      "maxPie": 760,
+      "k": "dato"
+     },
+     {
+      "t": "Bajar el precio a quien duda, *sin bajárselo a todo el mundo*",
+      "x": 960,
+      "y": 680,
+      "w": 880,
+      "tam": 54,
+      "k": "par",
+      "p": 1
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 6731,
+   "fondoClip": [
+    {
+     "src": "hands_checkout_scanner_groceries_bag_101.mp4",
+     "desde": 0.0,
+     "rate": 0.452,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e31_anim",
+   "f0": 6731,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": null,
+   "pasos": [
+    4,
+    48,
+    95,
+    178
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "El precio…",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "Mercadona: es el precio",
+      "x": 560,
+      "y": 320,
+      "ancla": "c",
+      "tam": 54,
+      "color": "verde",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Lidl: depende del día y del móvil",
+      "x": 1300,
+      "y": 460,
+      "ancla": "c",
+      "tam": 54,
+      "color": "azul",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "x": 560,
+      "y": 560,
+      "lineas": [
+       {
+        "t": "Carro de la semana",
+        "v": [
+         "?"
+        ]
+       }
+      ],
+      "titulo": "LIDL",
+      "w": 800,
+      "tam": 40,
+      "rot": -2,
+      "k": "ticket",
+      "p": 3
+     },
+     {
+      "t": "¿más barato? o no",
+      "x": 1520,
+      "y": 820,
+      "ancla": "c",
+      "tam": 80,
+      "k": "nota",
+      "p": 3,
+      "dt": 12
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 6985,
+   "fondoClip": [
+    {
+     "src": "hands_checkout_scanner_groceries_bag_101.mp4",
+     "desde": 0.0,
+     "rate": 0.469,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e32_anim",
+   "f0": 6985,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Merca2, 13-4-2021",
+   "pasos": [
+    4,
+    36
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2021",
+      "x": 200,
+      "y": 380,
+      "k": "hoja"
+     },
+     {
+      "src": "g_valla",
+      "x": 1180,
+      "y": 1130,
+      "w": 1100,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Un cartel en *Parla*",
+      "x": 90,
+      "y": 600,
+      "ancla": "i",
+      "tam": 80,
+      "max": 520,
+      "k": "tit"
+     },
+     {
+      "x": 720,
+      "y": 330,
+      "lineas": [
+       {
+        "t": "El mismo carro",
+        "v": [
+         "86,77 €",
+         "101,98 €"
+        ],
+        "gana": 0,
+        "p": 1
+       }
+      ],
+      "cols": [
+       "LIDL",
+       "«EL OTRO»"
+      ],
+      "w": 860,
+      "tam": 38,
+      "rot": 0,
+      "k": "ticket",
+      "p": 1
+     }
+    ],
+    "luz": 0.45
+   },
+   "f1": 7260,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.07,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e33_anim",
+   "f0": 7260,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Directo al Paladar, 5-7-2023",
+   "pasos": [
+    4,
+    114,
+    211
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2023",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Otra vez",
+      "x": 330,
+      "y": 160,
+      "ancla": "i",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "x": 560,
+      "y": 260,
+      "lineas": [
+       {
+        "t": "El mismo carro",
+        "v": [
+         "68,53 €",
+         "77,16 €"
+        ],
+        "gana": 0
+       }
+      ],
+      "cols": [
+       "LIDL",
+       "«EL OTRO»"
+      ],
+      "w": 800,
+      "tam": 38,
+      "rot": 1.5,
+      "k": "ticket"
+     },
+     {
+      "t": "Estudios encargados y pagados por Lidl",
+      "x": 960,
+      "y": 680,
+      "tam": 50,
+      "color": "#FF6A5C",
+      "k": "sello",
+      "p": 1
+     },
+     {
+      "t": "Una sola ciudad: Alcalá de Henares",
+      "x": 960,
+      "y": 840,
+      "ancla": "c",
+      "tam": 46,
+      "color": "humo",
+      "k": "chip",
+      "p": 2
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 7572,
+   "fondoClip": [
+    {
+     "src": "shopping_carts_supermarket_floor_shoppers_85.mp4",
+     "desde": 0.0,
+     "rate": 0.892,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e34_anim",
+   "f0": 7572,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Alimarket, agosto de 2026",
+   "pasos": [
+    4,
+    112,
+    189
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2026",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Agosto",
+      "x": 470,
+      "y": 160,
+      "ancla": "c",
+      "tam": 44,
+      "color": "ambar",
+      "k": "chip"
+     },
+     {
+      "cifra": "800",
+      "pie": "productos rebajados «para siempre»",
+      "x": 760,
+      "y": 430,
+      "ancla": "c",
+      "tam": 260,
+      "color": "cian",
+      "maxPie": 760,
+      "k": "dato"
+     },
+     {
+      "cifra": "−8 %",
+      "pie": "la cesta, según Lidl",
+      "x": 1460,
+      "y": 430,
+      "ancla": "c",
+      "tam": 230,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "Cifra de la empresa",
+      "x": 1100,
+      "y": 800,
+      "tam": 56,
+      "color": "#FF6A5C",
+      "k": "sello",
+      "p": 2
+     }
+    ],
+    "luz": 0.4
+   },
+   "trans": true,
+   "f1": 7823,
+   "fondoClip": [
+    {
+     "src": "f_lidl.jpg",
+     "foto": true,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e35_capitulo",
+   "f0": 7823,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": null,
+   "pasos": [
+    4,
+    6
+   ],
+   "d": {
+    "num": "5",
+    "titulo": "La *burrada*",
+    "sub": "Cuarta pieza",
+    "el": "g_aceite",
+    "ew": 260,
+    "ex": 1560,
+    "ey": 1050,
+    "nx": 1380
+   },
+   "f1": 7883,
+   "fondoClip": [
+    {
+     "src": "mercadona_store_facade_street_entrance_951.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e36_anim",
+   "f0": 7883,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "OCU vía elDiario.es, 27-9-2022",
+   "pasos": [
+    4,
+    64,
+    138
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2022",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Llega *la inflación*",
+      "x": 330,
+      "y": 160,
+      "ancla": "i",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "Energía",
+      "x": 560,
+      "y": 380,
+      "ancla": "c",
+      "tam": 50,
+      "color": "rojo",
+      "k": "chip"
+     },
+     {
+      "t": "Transporte",
+      "x": 960,
+      "y": 380,
+      "ancla": "c",
+      "tam": 50,
+      "color": "rojo",
+      "k": "chip",
+      "dt": 6
+     },
+     {
+      "t": "Aceite",
+      "x": 1360,
+      "y": 380,
+      "ancla": "c",
+      "tam": 50,
+      "color": "rojo",
+      "k": "chip",
+      "dt": 12
+     },
+     {
+      "cifra": "+16,1 %",
+      "pie": "la cesta de Mercadona, según la OCU",
+      "x": 960,
+      "y": 700,
+      "ancla": "c",
+      "tam": 230,
+      "color": "rojo",
+      "k": "dato",
+      "p": 2
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 8182,
+   "fondoClip": [
+    {
+     "src": "mercadona_store_facade_street_entrance_951.mp4",
+     "desde": 0.0,
+     "rate": 0.611,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e37_anim",
+   "f0": 8182,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "El Independiente, 14-3-2023",
+   "pasos": [
+    4,
+    135
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "c_roig",
+      "x": 420,
+      "y": 1100,
+      "w": 560,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "2023",
+      "x": 900,
+      "y": 170,
+      "k": "hoja"
+     },
+     {
+      "t": "«Hemos subido una burrada los precios»",
+      "x": 900,
+      "y": 360,
+      "w": 900,
+      "tam": 88,
+      "k": "cita",
+      "p": 1
+     },
+     {
+      "t": "Juan Roig, presidente de Mercadona",
+      "x": 900,
+      "y": 760,
+      "ancla": "i",
+      "tam": 30,
+      "k": "eti",
+      "p": 1
+     }
+    ],
+    "luz": 0.3
+   },
+   "f1": 8371,
+   "fondoClip": [
+    {
+     "src": "mercadona_sign_pylon_basket_logo_storefront_952.mp4",
+     "desde": 0.0,
+     "rate": 0.939,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e38_anim",
+   "f0": 8371,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Juan Roig, 14-3-2023",
+   "pasos": [
+    4,
+    134
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Su explicación",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "+12 %",
+      "x": 640,
+      "y": 900,
+      "alto": 520,
+      "pie": "Sus costes",
+      "color": "rojo",
+      "w": 320,
+      "tam": 96,
+      "k": "col"
+     },
+     {
+      "t": "≈ +10 %",
+      "x": 1180,
+      "y": 900,
+      "alto": 430,
+      "pie": "Sus precios",
+      "color": "blanco",
+      "w": 320,
+      "tam": 96,
+      "k": "col"
+     },
+     {
+      "t": "«nos comimos la diferencia»",
+      "x": 1480,
+      "y": 230,
+      "ancla": "c",
+      "tam": 58,
+      "k": "nota",
+      "p": 1
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 8562,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e39_anim",
+   "f0": 8562,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Mercadona, resultados de 2022",
+   "pasos": [
+    4,
+    110,
+    159
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2022",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "cifra": "718 M€",
+      "pie": "de beneficio",
+      "x": 960,
+      "y": 360,
+      "ancla": "c",
+      "tam": 230,
+      "color": "blanco",
+      "k": "dato"
+     },
+     {
+      "src": "g_moneda",
+      "x": 760,
+      "y": 820,
+      "w": 200,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     },
+     {
+      "cifra": "2 cts.",
+      "pie": "por cada euro",
+      "x": 1150,
+      "y": 740,
+      "ancla": "c",
+      "tam": 150,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "De las más bajas de su historia",
+      "x": 960,
+      "y": 960,
+      "ancla": "c",
+      "tam": 46,
+      "color": "humo",
+      "k": "chip",
+      "p": 2
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 8794,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e40_anim",
+   "f0": 8794,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Mercadona, resultados anuales",
+   "pasos": [
+    4,
+    41,
+    92,
+    163
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Beneficio de *Mercadona*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "t": "718",
+      "x": 380,
+      "y": 950,
+      "alto": 240,
+      "pie": "2022",
+      "color": "blanco",
+      "w": 260,
+      "tam": 90,
+      "k": "col"
+     },
+     {
+      "t": "1.009",
+      "x": 780,
+      "y": 950,
+      "alto": 340,
+      "pie": "2023",
+      "color": "verde",
+      "w": 260,
+      "tam": 90,
+      "k": "col",
+      "p": 1
+     },
+     {
+      "t": "1.384",
+      "x": 1180,
+      "y": 950,
+      "alto": 460,
+      "pie": "2024",
+      "color": "verde",
+      "w": 260,
+      "tam": 90,
+      "k": "col",
+      "p": 2
+     },
+     {
+      "t": "1.729",
+      "x": 1580,
+      "y": 950,
+      "alto": 580,
+      "pie": "2025",
+      "color": "ambar",
+      "w": 260,
+      "tam": 90,
+      "k": "col",
+      "p": 3
+     },
+     {
+      "t": "Millones de euros",
+      "x": 1600,
+      "y": 230,
+      "ancla": "c",
+      "tam": 28,
+      "k": "eti"
+     },
+     {
+      "t": "4,5 cts. por euro",
+      "x": 760,
+      "y": 330,
+      "tam": 56,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 3,
+      "dt": 12
+     }
+    ],
+    "luz": 0.3
+   },
+   "f1": 9132,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.0,
+     "rate": 0.827,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e41_anim",
+   "f0": 9132,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Xataka, 11-3-2026",
+   "pasos": [
+    4,
+    143
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Margen neto, céntimos por euro",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "1-2",
+      "x": 640,
+      "y": 920,
+      "alto": 220,
+      "pie": "Grandes cadenas europeas",
+      "color": "humo",
+      "w": 330,
+      "tam": 100,
+      "k": "col"
+     },
+     {
+      "t": "4,5",
+      "x": 1180,
+      "y": 920,
+      "alto": 600,
+      "pie": "Mercadona 2025",
+      "color": "verde",
+      "w": 330,
+      "tam": 100,
+      "k": "col",
+      "dt": 14
+     },
+     {
+      "t": "Superar los 4 es raro",
+      "x": 1640,
+      "y": 520,
+      "tam": 52,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 1
+     }
+    ],
+    "luz": 0.3
+   },
+   "f1": 9318,
+   "fondoClip": [
+    {
+     "src": "warehouse_racks_aisle_logistics_117.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e42_anim",
+   "f0": 9318,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Mercadona, resultados de 2025",
+   "pasos": [
+    4,
+    155,
+    205
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Ganar dinero *no es malo*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "780 M€ repartidos con la plantilla en 2025",
+      "x": 960,
+      "y": 270,
+      "ancla": "c",
+      "tam": 44,
+      "color": "verde",
+      "k": "chip"
+     },
+     {
+      "src": "g_empleados",
+      "x": 540,
+      "y": 1080,
+      "w": 700,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     },
+     {
+      "cifra": "+ margen",
+      "x": 1360,
+      "y": 560,
+      "ancla": "c",
+      "tam": 170,
+      "color": "ambar",
+      "k": "dato",
+      "p": 2
+     },
+     {
+      "t": "= más donde elegir",
+      "x": 1360,
+      "y": 780,
+      "ancla": "c",
+      "tam": 80,
+      "k": "nota",
+      "p": 2,
+      "dt": 14
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 9683,
+   "fondoClip": [
+    {
+     "src": "mercadona_store_facade_street_entrance_951.mp4",
+     "desde": 0.0,
+     "rate": 0.505,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e43_anim",
+   "f0": 9683,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Alimarket, 2026",
+   "pasos": [
+    4,
+    95,
+    140
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_super_l",
+      "x": 480,
+      "y": 1000,
+      "w": 780,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "cifra": "274 M€",
+      "pie": "Lidl España, 2025",
+      "x": 1360,
+      "y": 320,
+      "ancla": "c",
+      "tam": 200,
+      "color": "cian",
+      "k": "dato"
+     },
+     {
+      "cifra": "≈ 3,6 cts.",
+      "pie": "por euro",
+      "x": 1360,
+      "y": 620,
+      "ancla": "c",
+      "tam": 150,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "Sin dividendos, dice",
+      "x": 1360,
+      "y": 860,
+      "ancla": "c",
+      "tam": 46,
+      "color": "humo",
+      "k": "chip",
+      "p": 2
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 9904,
+   "fondoClip": [
+    {
+     "src": "f_lidl_malaga.jpg",
+     "foto": true,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e44_anim",
+   "f0": 9904,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "cálculo propio con las cuentas de 2025",
+   "pasos": [
+    4,
+    41,
+    203
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Ventas al año *por tienda*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "src": "g_super_m",
+      "x": 560,
+      "y": 900,
+      "w": 720,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     },
+     {
+      "src": "g_super_l",
+      "x": 1380,
+      "y": 900,
+      "w": 430,
+      "de": "aba",
+      "k": "im",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "cifra": "≈ 25 M€",
+      "pie": "un Mercadona",
+      "x": 560,
+      "y": 330,
+      "ancla": "c",
+      "tam": 150,
+      "color": "verde",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "≈ 10,5 M€",
+      "pie": "un Lidl",
+      "x": 1380,
+      "y": 330,
+      "ancla": "c",
+      "tam": 150,
+      "color": "cian",
+      "k": "dato",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "eficiencia: gana Mercadona",
+      "x": 1320,
+      "y": 1000,
+      "ancla": "c",
+      "tam": 66,
+      "k": "nota",
+      "p": 2
+     }
+    ],
+    "luz": 0.35
+   },
+   "trans": true,
+   "f1": 10204,
+   "fondoClip": [
+    {
+     "src": "shopping_carts_supermarket_floor_shoppers_85.mp4",
+     "desde": 0.0,
+     "rate": 0.926,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e45_capitulo",
+   "f0": 10204,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": null,
+   "pasos": [
+    4,
+    9
+   ],
+   "d": {
+    "num": "6",
+    "titulo": "No es *el sueldo*",
+    "sub": "Un mito",
+    "el": "g_empleados",
+    "ew": 860,
+    "ex": 1420,
+    "ey": 1080,
+    "nx": 1360
+   },
+   "f1": 10386,
+   "fondoClip": [
+    {
+     "src": "hands_checkout_scanner_groceries_bag_101.mp4",
+     "desde": 0.0,
+     "rate": 0.639,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e46_anim",
+   "f0": 10386,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "cálculo propio y aproximado · cuentas de 2025",
+   "pasos": [
+    4,
+    88,
+    161,
+    216
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Ventas *por empleado*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "366.000 €",
+      "x": 680,
+      "y": 920,
+      "alto": 520,
+      "pie": "Lidl",
+      "color": "cian",
+      "w": 340,
+      "tam": 80,
+      "k": "col",
+      "p": 1
+     },
+     {
+      "t": "370.000 €",
+      "x": 1240,
+      "y": 920,
+      "alto": 525,
+      "pie": "Mercadona",
+      "color": "verde",
+      "w": 340,
+      "tam": 80,
+      "k": "col",
+      "p": 2
+     },
+     {
+      "t": "Casi lo mismo",
+      "x": 1660,
+      "y": 420,
+      "tam": 56,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 3
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 10688,
+   "fondoClip": [
+    {
+     "src": "hands_checkout_scanner_groceries_bag_101.mp4",
+     "desde": 0.0,
+     "rate": 0.398,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e47_anim",
+   "f0": 10688,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "Mercadona · Lidl, junio de 2026",
+   "pasos": [
+    4,
+    31,
+    137
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Y en sueldos, *tampoco*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "cifra": "1.734 €",
+      "pie": "brutos al mes al entrar en Mercadona",
+      "x": 560,
+      "y": 470,
+      "ancla": "c",
+      "tam": 170,
+      "color": "verde",
+      "maxPie": 760,
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "+15 %",
+      "pie": "Lidl, convenio hasta 2030",
+      "x": 1400,
+      "y": 470,
+      "ancla": "c",
+      "tam": 200,
+      "color": "cian",
+      "k": "dato",
+      "p": 2
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 10945,
+   "fondoClip": [
+    {
+     "src": "mercadona_sign_pylon_basket_logo_storefront_952.mp4",
+     "desde": 0.0,
+     "rate": 0.705,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e48_anim",
+   "f0": 10945,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": null,
+   "pasos": [
+    4,
+    68
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "El ahorro *sale de aquí*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "Menos productos distintos",
+      "x": 420,
+      "y": 330,
+      "tam": 60,
+      "k": "linea",
+      "p": 1
+     },
+     {
+      "t": "Compras para 30 países",
+      "x": 420,
+      "y": 470,
+      "tam": 60,
+      "k": "linea",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "Más de 80 de cada 100 €, marca propia",
+      "x": 420,
+      "y": 610,
+      "tam": 60,
+      "k": "linea",
+      "p": 1,
+      "dt": 28
+     },
+     {
+      "src": "g_bandejas",
+      "x": 1600,
+      "y": 1070,
+      "w": 420,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 11199,
+   "fondoClip": [
+    {
+     "src": "warehouse_racks_aisle_logistics_117.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e49_anim",
+   "f0": 11199,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "Worldpanel, vía El Español y Alimarket",
+   "pasos": [
+    4,
+    30,
+    128,
+    177
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Cuota de *Lidl* en España",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "x": 300,
+      "y": 900,
+      "w": 1200,
+      "h": 600,
+      "series": [
+       {
+        "v": [
+         2.3,
+         4.8,
+         6.9,
+         7.3
+        ],
+        "color": "cian",
+        "t": "7,3 %"
+       }
+      ],
+      "ejes": [
+       "Hace 20 años",
+       "2020",
+       "2025",
+       "2026"
+      ],
+      "maximo": 8,
+      "dur": 80,
+      "k": "serie",
+      "p": 1
+     },
+     {
+      "t": "Récord",
+      "x": 1660,
+      "y": 540,
+      "tam": 64,
+      "color": "#FFE000",
+      "k": "sello",
+      "p": 3
+     }
+    ],
+    "luz": 0.3
+   },
+   "f1": 11446,
+   "fondoClip": [
+    {
+     "src": "f_lidl.jpg",
+     "foto": true,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e50_anim",
+   "f0": 11446,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "Worldpanel, 2026",
+   "pasos": [
+    4,
+    83
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_super_m",
+      "x": 1240,
+      "y": 1040,
+      "w": 1000,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "cifra": "27 %",
+      "pie": "Mercadona",
+      "x": 440,
+      "y": 380,
+      "ancla": "c",
+      "tam": 260,
+      "color": "verde",
+      "k": "dato"
+     },
+     {
+      "t": "Todo el año sin crecer",
+      "x": 470,
+      "y": 720,
+      "tam": 52,
+      "color": "#FF6A5C",
+      "k": "sello",
+      "p": 1
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 11577,
+   "fondoClip": [
+    {
+     "src": "mercadona_store_facade_street_entrance_951.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e51_anim",
+   "f0": 11577,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "Worldpanel, vía Alimarket y Merca2, 2026",
+   "pasos": [
+    4,
+    65,
+    206
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "La tendencia juega *a favor de los dos*",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "x": 260,
+      "y": 360,
+      "w": 1400,
+      "partes": [
+       {
+        "v": 38.9,
+        "t": "Surtido corto 38,9 %",
+        "color": "cian"
+       },
+       {
+        "v": 61.1,
+        "t": "El resto",
+        "color": "humo"
+       }
+      ],
+      "k": "reparto",
+      "p": 1
+     },
+     {
+      "src": "g_blancos",
+      "x": 960,
+      "y": 1000,
+      "w": 860,
+      "de": "aba",
+      "k": "im",
+      "p": 2
+     },
+     {
+      "t": "Casi la mitad: marca blanca",
+      "x": 960,
+      "y": 560,
+      "ancla": "c",
+      "tam": 52,
+      "color": "ambar",
+      "k": "chip",
+      "p": 2
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 11846,
+   "fondoClip": [
+    {
+     "src": "supermarket_aisle_shelves_products_mercadona_interior_923.mp4",
+     "desde": 0.0,
+     "rate": 0.675,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e52_anim",
+   "f0": 11846,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "Vozpópuli, 13-2-2023",
+   "pasos": [
+    4,
+    35,
+    137
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Juana Roig",
+      "x": 120,
+      "y": 150,
+      "ancla": "i",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "t": "Mercadona, entrevista en Itnig",
+      "x": 124,
+      "y": 230,
+      "ancla": "c",
+      "tam": 28,
+      "k": "eti"
+     },
+     {
+      "t": "«Lidl es muy potente. Lo hace muy bien»",
+      "x": 120,
+      "y": 380,
+      "w": 1100,
+      "tam": 84,
+      "k": "cita",
+      "p": 1
+     },
+     {
+      "t": "un competidor del que aprender",
+      "x": 1300,
+      "y": 860,
+      "ancla": "c",
+      "tam": 80,
+      "k": "nota",
+      "p": 2
+     }
+    ],
+    "luz": 0.3
+   },
+   "trans": true,
+   "f1": 12083,
+   "fondoClip": [
+    {
+     "src": "mercadona_sign_pylon_basket_logo_storefront_952.mp4",
+     "desde": 0.0,
+     "rate": 0.761,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e53_capitulo",
+   "f0": 12083,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "7",
+   "fuente": null,
+   "pasos": [
+    4,
+    6
+   ],
+   "d": {
+    "num": "7",
+    "titulo": "*Depende*",
+    "sub": "Entonces, ¿es más barato?",
+    "el": "g_cesta",
+    "ew": 700,
+    "ex": 1500,
+    "ey": 1040,
+    "nx": 1380
+   },
+   "f1": 12165,
+   "fondoClip": [
+    {
+     "src": "shopping_carts_supermarket_floor_shoppers_85.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e54_anim",
+   "f0": 12165,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "7",
+   "fuente": "OCU 2025 y 2026",
+   "pasos": [
+    4,
+    85,
+    123,
+    324
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Depende…",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 110,
+      "k": "tit"
+     },
+     {
+      "t": "De tu ciudad: en 60, sí",
+      "x": 520,
+      "y": 330,
+      "ancla": "c",
+      "tam": 50,
+      "color": "azul",
+      "k": "chip"
+     },
+     {
+      "t": "De tu cesta: en la económica, Mercadona bajó más",
+      "x": 960,
+      "y": 500,
+      "ancla": "c",
+      "tam": 46,
+      "color": "verde",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "t": "Del año: en 2025, Lidl subía",
+      "x": 1380,
+      "y": 670,
+      "ancla": "c",
+      "tam": 50,
+      "color": "rojo",
+      "k": "chip",
+      "p": 3
+     },
+     {
+      "t": "−5,6 % frente a −4,7 %",
+      "x": 960,
+      "y": 570,
+      "ancla": "c",
+      "tam": 28,
+      "k": "eti",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "luz": 0.35
+   },
+   "f1": 12592,
+   "fondoClip": [
+    {
+     "src": "shopping_carts_supermarket_floor_shoppers_85.mp4",
+     "desde": 0.0,
+     "rate": 0.66,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e55_anim",
+   "f0": 12592,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "7",
+   "fuente": null,
+   "pasos": [
+    4,
+    52,
+    158,
+    228
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Por qué *puede* serlo",
+      "x": 960,
+      "y": 105,
+      "ancla": "c",
+      "tam": 100,
+      "k": "tit"
+     },
+     {
+      "paises": {
+       "AUT": "azul",
+       "BEL": "azul",
+       "BGR": "azul",
+       "CHE": "azul",
+       "CYP": "azul",
+       "CZE": "azul",
+       "DEU": "azul",
+       "DNK": "azul",
+       "EST": "azul",
+       "FIN": "azul",
+       "FRA": "azul",
+       "GBR": "azul",
+       "GRC": "azul",
+       "HRV": "azul",
+       "HUN": "azul",
+       "IRL": "azul",
+       "ITA": "azul",
+       "LTU": "azul",
+       "LUX": "azul",
+       "LVA": "azul",
+       "MLT": "azul",
+       "NLD": "azul",
+       "POL": "azul",
+       "PRT": "azul",
+       "ROU": "azul",
+       "SRB": "azul",
+       "SVK": "azul",
+       "SVN": "azul",
+       "SWE": "azul",
+       "ESP": "ambar"
+      },
+      "cx": 560,
+      "cy": 520,
+      "z": 0.95,
+      "op": 0.5,
+      "k": "mapa"
+     },
+     {
+      "t": "Compra para media Europa",
+      "x": 820,
+      "y": 330,
+      "tam": 58,
+      "k": "linea",
+      "p": 1
+     },
+     {
+      "t": "Menos productos, más de cada uno",
+      "x": 820,
+      "y": 470,
+      "tam": 58,
+      "k": "linea",
+      "p": 2
+     },
+     {
+      "t": "Ofertas frente a precio fijo",
+      "x": 820,
+      "y": 610,
+      "tam": 58,
+      "k": "linea",
+      "p": 3
+     }
+    ]
+   },
+   "f1": 12911
+  },
+  {
+   "id": "e56_anim",
+   "f0": 12911,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "7",
+   "fuente": "OCU, 25-9-2026",
+   "pasos": [
+    4,
+    56
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "1.310 €",
+      "pie": "al año, entre el súper más caro y el más barato de tu ciudad",
+      "x": 960,
+      "y": 420,
+      "ancla": "c",
+      "tam": 300,
+      "color": "ambar",
+      "maxPie": 1300,
+      "k": "dato"
+     },
+     {
+      "t": "1 de cada 5 € de la compra",
+      "x": 960,
+      "y": 780,
+      "ancla": "c",
+      "tam": 52,
+      "color": "humo",
+      "k": "chip",
+      "p": 1
+     }
+    ],
+    "luz": 0.3
+   },
+   "f1": 13190,
+   "fondoClip": [
+    {
+     "src": "hands_checkout_scanner_groceries_bag_101.mp4",
+     "desde": 0.0,
+     "rate": 0.429,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e57_anim",
+   "f0": 13190,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "7",
+   "fuente": null,
+   "pasos": [
+    4,
+    111,
+    131,
+    151
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Antes de decir cuál es más barato…",
+      "x": 960,
+      "y": 150,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "¿en qué ciudad?",
+      "x": 520,
+      "y": 420,
+      "ancla": "c",
+      "tam": 100,
+      "k": "nota",
+      "p": 1
+     },
+     {
+      "t": "¿con qué cesta?",
+      "x": 1300,
+      "y": 560,
+      "ancla": "c",
+      "tam": 100,
+      "color": "#2BE38A",
+      "k": "nota",
+      "p": 2
+     },
+     {
+      "t": "¿y en qué año?",
+      "x": 760,
+      "y": 760,
+      "ancla": "c",
+      "tam": 110,
+      "color": "#5B84FF",
+      "k": "nota",
+      "p": 3
+     }
+    ],
+    "luz": 0.3
+   },
+   "f1": 13432,
+   "fondoClip": [
+    {
+     "src": "supermarket_aisle_shelves_products_mercadona_interior_923.mp4",
+     "desde": 0.0,
+     "rate": 0.746,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  }
+ ],
+ "tiempos_reales": true,
+ "medios": {
+  "hands_checkout_scanner_groceries_bag_101.mp4": "parallax2/proyecto/stock_mercadona/hands_checkout_scanner_groceries_bag_101.mp4",
+  "mercadona_store_facade_street_entrance_951.mp4": "parallax2/proyecto/stock_mercadona/mercadona_store_facade_street_entrance_951.mp4",
+  "f_lidl_malaga.jpg": "vox/media/lidl_mercadona/f_lidl_malaga.jpg",
+  "supermarket_aisle_shelves_products_mercadona_interior_923.mp4": "parallax2/proyecto/stock_mercadona/supermarket_aisle_shelves_products_mercadona_interior_923.mp4",
+  "shopping_carts_supermarket_floor_shoppers_85.mp4": "parallax2/proyecto/stock_mercadona/shopping_carts_supermarket_floor_shoppers_85.mp4",
+  "calculator_papers_desk_142.mp4": "parallax2/proyecto/stock_mercadona/calculator_papers_desk_142.mp4",
+  "warehouse_racks_aisle_logistics_117.mp4": "parallax2/proyecto/stock_mercadona/warehouse_racks_aisle_logistics_117.mp4",
+  "f_lidl.jpg": "vox/media/lidl_mercadona/f_lidl.jpg",
+  "trucks_highway_aerial_parking_logistics_122.mp4": "parallax2/proyecto/stock_mercadona/trucks_highway_aerial_parking_logistics_122.mp4",
+  "greenhouse_tomatoes_plant_115.mp4": "parallax2/proyecto/stock_mercadona/greenhouse_tomatoes_plant_115.mp4",
+  "bottling_line_factory_conveyor_112.mp4": "parallax2/proyecto/stock_mercadona/bottling_line_factory_conveyor_112.mp4",
+  "hacendado_sauces_shelf_prices_supermarket_945.mp4": "parallax2/proyecto/stock_mercadona/hacendado_sauces_shelf_prices_supermarket_945.mp4",
+  "packaging_conveyor_rollers_cardboard_113.mp4": "parallax2/proyecto/stock_mercadona/packaging_conveyor_rollers_cardboard_113.mp4",
+  "mercadona_sign_pylon_basket_logo_storefront_952.mp4": "parallax2/proyecto/stock_mercadona/mercadona_sign_pylon_basket_logo_storefront_952.mp4",
+  "aerial_town_street_rooftops_224.mp4": "parallax2/proyecto/stock_mercadona/aerial_town_street_rooftops_224.mp4",
+  "grano.jpg": "vox/media/comun/grano.jpg",
+  "plato_0.jpg": "vox/media/comun/plato_0.jpg",
+  "plato_1.jpg": "vox/media/comun/plato_1.jpg",
+  "plato_2.jpg": "vox/media/comun/plato_2.jpg",
+  "plato_3.jpg": "vox/media/comun/plato_3.jpg",
+  "plato_4.jpg": "vox/media/comun/plato_4.jpg",
+  "plato_5.jpg": "vox/media/comun/plato_5.jpg",
+  "g_aceite.webp": "vox/media/lidl_mercadona/g_aceite.webp",
+  "g_bandejas.webp": "vox/media/lidl_mercadona/g_bandejas.webp",
+  "g_blancos.webp": "vox/media/lidl_mercadona/g_blancos.webp",
+  "g_cesta.webp": "vox/media/lidl_mercadona/g_cesta.webp",
+  "g_freidora.webp": "vox/media/lidl_mercadona/g_freidora.webp",
+  "g_huevos.webp": "vox/media/lidl_mercadona/g_huevos.webp",
+  "g_leche.webp": "vox/media/lidl_mercadona/g_leche.webp",
+  "g_taladro.webp": "vox/media/lidl_mercadona/g_taladro.webp",
+  "g_tomate1.webp": "vox/media/lidl_mercadona/g_tomate1.webp",
+  "g_tomates6.webp": "vox/media/lidl_mercadona/g_tomates6.webp",
+  "g_valla.webp": "vox/media/lidl_mercadona/g_valla.webp"
+ },
+ "tema": "lidl_mercadona",
+ "piel": "anim"
+}

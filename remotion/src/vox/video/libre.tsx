@@ -1,6 +1,6 @@
 import React, {useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {AbsoluteFill, continueRender, delayRender, getInputProps} from 'remotion';
-import {EP} from './base';
+import {EP, useEstilo} from './base';
 import {Chip, Cifra, Col, Escenario, Eti, Flecha, Hoja, Mapa, Marca, Mundo, PAL, Palabras, Sans, Sello, Serif, T, c01, geo, io, lerp, pop, sal, tr} from './kit';
 import {Detras} from './m_capas';
 import {MK, MX, MY} from './m_gancho';
@@ -22,11 +22,28 @@ import {PUNTOS} from './puntos';
  */
 export type Item = Record<string, any>;
 
-const Resalta: React.FC<{children: string; color?: string}> = ({children, color = AM}) => (
-  <>
-    {String(children).split(/(\*[^*]+\*)/g).filter(Boolean).map((x, i) => (x.startsWith('*') ? <span key={i} style={{color}}>{x.slice(1, -1)}</span> : <span key={i}>{x}</span>))}
-  </>
-);
+/** La palabra entre asteriscos, segun el estilo del video: en color, con marcador detras o subrayada. */
+const Resalta: React.FC<{children: string; color?: string}> = ({children, color}) => {
+  const es = useEstilo();
+  const c = color ?? es.tinta ?? AM;
+  const modo = es.resalta ?? 'color';
+  const st = (): React.CSSProperties =>
+    modo === 'marcador'
+      ? {color: '#111318', background: `linear-gradient(180deg, transparent 8%, ${c} 8%, ${c} 92%, transparent 92%)`, padding: '0 0.14em', margin: '0 0.04em', borderRadius: '0.06em', WebkitBoxDecorationBreak: 'clone', boxDecorationBreak: 'clone' as any, textShadow: 'none'}
+      : modo === 'subraya'
+        ? {color: c, textDecoration: 'underline', textDecorationColor: c, textDecorationThickness: '0.09em', textUnderlineOffset: '0.14em'}
+        : {color: c};
+  return (
+    <>
+      {String(children).split(/(\*[^*]+\*)/g).filter(Boolean).map((x, i) => (x.startsWith('*') ? <span key={i} style={st()}>{x.slice(1, -1)}</span> : <span key={i}>{x}</span>))}
+    </>
+  );
+};
+/** Titulos en mayusculas si el estilo lo pide. */
+const Mayus: React.FC<{children: React.ReactNode}> = ({children}) => {
+  const es = useEstilo();
+  return es.mayus ? <span style={{textTransform: 'uppercase', letterSpacing: '0.01em'}}>{children}</span> : <>{children}</>;
+};
 
 /** Encoge lo que lleva dentro si es mas ancho que `max`. */
 const Cabe: React.FC<{max: number; ancla: 'c' | 'i' | 'd'; children: React.ReactNode}> = ({max, ancla, children}) => {
@@ -122,7 +139,7 @@ const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
       return (
         <T x={x} y={y + (1 - sal(t / 12)) * 28} ancla={an} op={c01(t / 6) * op}>
           <Cabe max={max} ancla={an}>
-            <V n={'tit:' + it.t} op={op}><Serif tam={it.tam ?? 78} peso={600} color={it.color}><Resalta>{it.t}</Resalta></Serif></V>
+            <V n={'tit:' + it.t} op={op}><Serif tam={it.tam ?? 78} peso={600} color={it.color}><Mayus><Resalta>{it.t}</Resalta></Mayus></Serif></V>
           </Cabe>
         </T>
       );
@@ -335,6 +352,110 @@ const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
             )}
           </Mundo>
         </AbsoluteFill>
+      );
+    }
+    case 'ticket': {
+      // tique de caja: las lineas se imprimen con la voz; dos columnas de precio para comparar
+      const w = it.w ?? 760;
+      const tam = it.tam ?? 40;
+      const cols: string[] = it.cols ?? [];
+      const lin: Item[] = it.lineas ?? [];
+      const sube = (1 - sal(tr(t, 0, 14))) * 160;
+      const cw = cols.length ? 210 : 0;
+      const Fila: React.FC<{q: Item; total?: boolean}> = ({q, total}) => {
+        const tq = q.p !== undefined ? p(q.p) - (q.dt ?? 0) : t;
+        if (tq < 0) return null;
+        return (
+          <div style={{display: 'flex', alignItems: 'baseline', opacity: tr(tq, 0, 5), transform: `translateY(${(1 - sal(tr(tq, 0, 8))) * 14}px)`, borderTop: total ? '4px dashed #2A2D33' : undefined, paddingTop: total ? 16 : 0, marginTop: total ? 12 : 0}}>
+            <div style={{flex: 1, font: `${total ? 700 : 400} ${tam}px/1.5 'C Mono'`, color: '#1B1D22', whiteSpace: 'nowrap', overflow: 'hidden'}}>{q.t}</div>
+            {(q.v ?? []).map((v: string, j: number) => (
+              <div key={j} style={{width: cw || undefined, textAlign: 'right', font: `700 ${tam}px/1.5 'C Mono'`, color: q.gana === j ? '#0A8F4E' : q.pierde === j ? '#C4161C' : '#1B1D22'}}>
+                <span style={{background: q.gana === j ? 'rgba(43,227,138,0.28)' : undefined, padding: '0 6px'}}>{v}</span>
+              </div>
+            ))}
+          </div>
+        );
+      };
+      return (
+        <div style={{position: 'absolute', left: x, top: y + sube, width: w, opacity: op * tr(t, 0, 6), transform: `rotate(${it.rot ?? -1.5}deg)`, filter: 'drop-shadow(0 30px 50px rgba(0,0,0,0.5))'}}>
+          <div style={{background: '#FBFAF5', padding: '40px 46px 34px', clipPath: 'polygon(0 0,100% 0,100% calc(100% - 14px),95% 100%,90% calc(100% - 14px),85% 100%,80% calc(100% - 14px),75% 100%,70% calc(100% - 14px),65% 100%,60% calc(100% - 14px),55% 100%,50% calc(100% - 14px),45% 100%,40% calc(100% - 14px),35% 100%,30% calc(100% - 14px),25% 100%,20% calc(100% - 14px),15% 100%,10% calc(100% - 14px),5% 100%,0 calc(100% - 14px))'}}>
+            {it.titulo && <div style={{font: `700 ${tam * 0.9}px/1.3 'C Mono'`, color: '#1B1D22', textAlign: 'center', letterSpacing: 4, marginBottom: 10}}>{it.titulo}</div>}
+            {cols.length > 0 && (
+              <div style={{display: 'flex', borderBottom: '3px solid #1B1D22', paddingBottom: 8, marginBottom: 10}}>
+                <div style={{flex: 1}} />
+                {cols.map((c, j) => (
+                  <div key={j} style={{width: cw, textAlign: 'right', font: `700 ${tam * 0.72}px/1.2 'C Mono'`, color: '#1B1D22', letterSpacing: 1}}>{c}</div>
+                ))}
+              </div>
+            )}
+            {lin.map((q, j) => <Fila key={j} q={q} />)}
+            {it.total && <Fila q={it.total} total />}
+          </div>
+        </div>
+      );
+    }
+    case 'lineal': {
+      // estanteria: filas de productos sobre baldas; los que llevan `quita` caen y dejan el hueco con su cartel
+      const w = it.w ?? 1500;
+      const alto = it.alto ?? 300;
+      const filas: Item[][] = it.filas ?? [];
+      return (
+        <div style={{position: 'absolute', inset: 0, opacity: op}}>
+          {filas.map((fila, r) => {
+            const yb = y + (r + 1) * alto; // base de la balda
+            const n = fila.length;
+            return (
+              <React.Fragment key={r}>
+                {fila.map((q, j) => {
+                  const cx = x - w / 2 + (w * (j + 0.5)) / n;
+                  const tq = q.quita !== undefined ? p(q.quita) - (q.dt ?? 0) : -1;
+                  const tv = q.vuelve !== undefined ? p(q.vuelve) - (q.dt ?? 0) : -1;
+                  const fuera = tq >= 0 && !(tv >= 0);
+                  const caida = tq >= 0 ? io(tr(tq, 0, 12)) : 0;
+                  const vuelta = tv >= 0 ? sal(tr(tv, 0, 12)) : 0;
+                  const opq = 1 - caida + vuelta;
+                  return (
+                    <React.Fragment key={j}>
+                      {fuera && (it.hueco ?? 'RETIRADO') && (
+                        <T x={cx} y={yb - alto * 0.38} s={pop(tq - 8, 10, 1.5)} rot={-6 + (j % 3) * 5}>
+                          <span style={{display: 'inline-block', font: `${it.tamHueco ?? 30}px/1 'M Black'`, color: '#fff', background: '#D7262E', padding: '10px 16px 8px', borderRadius: 8, boxShadow: '0 10px 24px rgba(0,0,0,0.45)'}}>{it.hueco ?? 'RETIRADO'}</span>
+                        </T>
+                      )}
+                      {opq > 0.01 && <Im src={q.src} x={cx} y={yb - 10 + (tq >= 0 && !(tv >= 0) ? caida * 260 : 0)} w={q.w ?? (w / n) * 0.82} t={t - (q.en ?? j * 2)} de={tv >= 0 ? 'nada' : 'aba'} z={1} rot={tq >= 0 && !(tv >= 0) ? caida * (j % 2 ? 18 : -18) : 0} cam={cam} op={Math.min(1, opq)} luz={q.luz ?? 1} gris={q.gris ?? 0} />}
+                    </React.Fragment>
+                  );
+                })}
+                <div style={{position: 'absolute', left: x - w / 2 - 40, top: yb - 6, width: w + 80, height: 34, borderRadius: 6, background: it.balda ?? 'linear-gradient(180deg,#F2F3F5 0%,#C9CDD4 55%,#8E949E 100%)', boxShadow: '0 22px 30px rgba(0,0,0,0.5)', opacity: tr(t, 0, 8)}} />
+              </React.Fragment>
+            );
+          })}
+        </div>
+      );
+    }
+    case 'circulo': {
+      // trazo a mano alrededor de algo (dos vueltas que no cierran igual)
+      const w = it.w ?? 400;
+      const h = it.h ?? 180;
+      const u = io(tr(t, 0, it.dur ?? 16));
+      const L = 2 * Math.PI * Math.sqrt((w * w + h * h) / 8) * 1.15;
+      const d = `M ${x - w * 0.46} ${y - h * 0.3} C ${x - w * 0.2} ${y - h * 0.62}, ${x + w * 0.52} ${y - h * 0.55}, ${x + w * 0.5} ${y - h * 0.02} C ${x + w * 0.48} ${y + h * 0.5}, ${x - w * 0.4} ${y + h * 0.58}, ${x - w * 0.5} ${y + h * 0.06} C ${x - w * 0.56} ${y - h * 0.3}, ${x - w * 0.1} ${y - h * 0.55}, ${x + w * 0.16} ${y - h * 0.52}`;
+      return (
+        <svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0, opacity: op, overflow: 'visible'}}>
+          <path d={d} fill="none" stroke={it.color ?? '#FF4D3D'} strokeWidth={it.grosor ?? 10} strokeLinecap="round" strokeDasharray={L} strokeDashoffset={L * (1 - u)} style={{filter: 'drop-shadow(0 4px 10px rgba(0,0,0,0.4))'}} />
+        </svg>
+      );
+    }
+    case 'nota': {
+      // anotacion escrita a mano que se va descubriendo de izquierda a derecha
+      const u = io(tr(t, 0, it.dur ?? 18));
+      return (
+        <T x={x} y={y} ancla={an} rot={it.rot ?? -4} op={op}>
+          <Cabe max={max} ancla={an}>
+            <V n={'nota:' + it.t} op={op}>
+              <span style={{display: 'inline-block', font: `700 ${it.tam ?? 72}px/1.1 'C Mano'`, color: it.color ?? '#FFD95A', clipPath: `inset(-20% ${(1 - u) * 100}% -20% -5%)`, textShadow: '0 4px 14px rgba(0,0,0,0.55)'}}>{it.t}</span>
+            </V>
+          </Cabe>
+        </T>
       );
     }
     case 'velo':

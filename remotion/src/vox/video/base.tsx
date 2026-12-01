@@ -13,9 +13,29 @@ export const AMARILLO = '#FFE600';
 export const NEGRO = '#0B1410';
 export const ROJO = '#FF4D3D';
 
-export type Marca = {nombre: string; color: string; claro: string; oscuro: string; acento: string};
+/**
+ * Estilo de edicion de cada video (va dentro de `marca.estilo` en el spec), para que dos videos
+ * seguidos no se monten igual: tipografia, transiciones, como se resalta la palabra clave,
+ * cartela de capitulo y acabado (grano, vineta, color). Sin estilo, el de siempre.
+ */
+export type Estilo = {
+  nombre?: string;
+  fuentes?: Record<string, string>; // familia -> fichero de vox/fonts (cambia la letra de todo el video)
+  trans?: 'corte' | 'barrido' | 'cortina' | 'zoom'; // en las cartelas y en los planos con `trans`
+  colores?: string[]; // colores de las transiciones
+  golpe?: boolean; // cada corte entra con un empujon corto (escala y desenfoque)
+  resalta?: 'color' | 'marcador' | 'subraya';
+  mayus?: boolean; // titulos en mayusculas
+  cartela?: 'capas' | 'franja';
+  grano?: number;
+  vineta?: number;
+  filtro?: string; // CSS filter de todo el cuadro
+  tinta?: string; // color de las palabras resaltadas
+};
+export type Marca = {nombre: string; color: string; claro: string; oscuro: string; acento: string; estilo?: Estilo};
 export const MarcaCtx = createContext<Marca>({nombre: 'MARCA', color: '#12B25E', claro: '#1FD877', oscuro: '#053D22', acento: '#FF7A1A'});
 export const useMarca = () => useContext(MarcaCtx);
+export const useEstilo = (): Estilo => useContext(MarcaCtx).estilo ?? {};
 
 export type Escena = {
   id: string;
@@ -49,16 +69,21 @@ const CARAS: [string, string][] = [
   ['M Medium', 'vox/fonts/Poppins-Medium.ttf'],
   ['M Serif', 'vox/fonts/PlayfairDisplay-VF.ttf'],
   ['D Sans', 'vox/fonts/LibreFranklin-VF.ttf'],
+  ['C Mono', 'vox/fonts/CourierPrime-Bold.ttf'],
+  ['C Mano', 'vox/fonts/Caveat-VF.ttf'],
 ];
+const VARIABLES = new Set(['PlayfairDisplay-VF.ttf', 'LibreFranklin-VF.ttf', 'Caveat-VF.ttf']);
 let cargadas: Promise<void> | null = null;
-export const useFuentes = () => {
+export const useFuentes = (cambios?: Record<string, string>) => {
   const [ok, setOk] = useState(false);
   const [h] = useState(() => delayRender('fuentes video'));
   useEffect(() => {
     if (!cargadas) {
       cargadas = Promise.all(
-        CARAS.map(async ([n, r]) => {
-          const f = new FontFace(n, `url(${staticFile(r)})`, n === 'M Serif' ? {weight: '400 900'} : n === 'D Sans' ? {weight: '100 900'} : {});
+        CARAS.map(async ([n, r0]) => {
+          const r = cambios?.[n] ? 'vox/fonts/' + cambios[n] : r0;
+          const fich = r.split('/').pop() ?? '';
+          const f = new FontFace(n, `url(${staticFile(r)})`, VARIABLES.has(fich) ? {weight: '100 900'} : {});
           await f.load();
           (document as any).fonts.add(f);
         }),

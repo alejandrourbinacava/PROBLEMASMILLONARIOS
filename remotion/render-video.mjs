@@ -26,7 +26,7 @@ const spec = JSON.parse(fs.readFileSync(args[0], 'utf-8'));
 const publica = path.join(AQUI, '.publica_vox');
 const fuentes = path.join(publica, 'vox', 'fonts');
 fs.mkdirSync(fuentes, {recursive: true});
-for (const f of ['PlayfairDisplay-VF.ttf', 'OldStandard-Regular.ttf', 'OldStandard-Italic.ttf', 'LibreFranklin-VF.ttf', 'Caveat-VF.ttf', 'CourierPrime-Regular.ttf', 'CourierPrime-Bold.ttf', 'ArchivoBlack-Regular.ttf', 'Poppins-Black.ttf', 'Poppins-SemiBold.ttf', 'Poppins-Medium.ttf']) {
+for (const f of fs.readdirSync(path.join(AQUI, '..', 'assets', 'fonts')).filter((x) => x.endsWith('.ttf'))) {
   fs.copyFileSync(path.join(AQUI, '..', 'assets', 'fonts', f), path.join(fuentes, f));
 }
 // metraje y fotos que cita el spec: {nombre: ruta dentro del repo}

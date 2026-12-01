@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {EP, Escena, MarcaCtx, Spec, useFuentes, useMarca} from './base';
+import {EP, Escena, Estilo, MarcaCtx, Spec, useFuentes, useMarca} from './base';
 import {Metraje} from './capas';
 import {A, Cifra, Defs, Escenario, FondoCtx, IdxCtx, Eti, FONDO, GRIS, PAL, Palabras, Sans, Serif, T, TINTA, c01, grad, io, pop, rebote, sal, tr} from './kit';
 import {Detras, FondoReal, Sujeto, med} from './m_capas';
@@ -95,25 +95,37 @@ const CapituloCapas: React.FC<EP> = ({d, t, p, dur, ctx}) => {
   const num = String(d.num).padStart(2, '0');
   const tinte = marca.oscuro ?? '#5A1014';
   const hayClip = ((ctx as any)?.clips ?? []).length > 0;
+  const es = marca.estilo ?? {};
+  const franja = es.cartela === 'franja';
+  const acento = es.tinta ?? '#FFE27A';
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       {hayClip ? <FondoReal ctx={ctx} t={t} dur={dur} blur={6} luz={0.62} /> : <Escenario />}
-      <AbsoluteFill style={{background: `linear-gradient(90deg, ${tinte}F2 0%, ${tinte}D9 38%, ${tinte}73 70%, ${tinte}40 100%)`}} />
+      {franja ? (
+        <>
+          <AbsoluteFill style={{background: `linear-gradient(90deg, ${tinte}CC 0%, ${tinte}66 60%, ${tinte}22 100%)`}} />
+          {/* franja inclinada de color de marca que entra barriendo */}
+          <div style={{position: 'absolute', top: -200, height: 1480, left: -420 + 1500 * io(tr(t, 0, 9)) - 1500, width: 1500, background: marca.color, transform: 'skewX(-12deg)', boxShadow: '30px 0 80px rgba(0,0,0,0.45)'}} />
+          <div style={{position: 'absolute', top: -200, height: 1480, left: -420 + 1500 * io(tr(t, 2, 9)) - 1500 + 1500, width: 26, background: acento, transform: 'skewX(-12deg)'}} />
+        </>
+      ) : (
+        <AbsoluteFill style={{background: `linear-gradient(90deg, ${tinte}F2 0%, ${tinte}D9 38%, ${tinte}73 70%, ${tinte}40 100%)`}} />
+      )}
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 65%, rgba(0,0,0,0.55) 100%)'}} />
       {/* el numero, detras del objeto */}
       <div style={{position: 'absolute', left: (d.nx ?? 1360) - cam.x * 0.4, top: 520, width: 0, height: 0}}>
-        <div style={{position: 'absolute', transform: `translate(-50%, -50%) scale(${(0.86 + 0.14 * sal(tr(t, 0, 12))) * (1 + cam.s * 0.4)})`, opacity: tr(t, 0, 5), font: "700 800px/1 'M Serif'", letterSpacing: -40, whiteSpace: 'nowrap', backgroundImage: 'linear-gradient(180deg, #FFF3C4 0%, #FFD95A 55%, #F2A20B 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', filter: 'drop-shadow(0 30px 60px rgba(0,0,0,0.45))'}}>{num}</div>
+        <div style={{position: 'absolute', transform: `translate(-50%, -50%) scale(${(0.86 + 0.14 * sal(tr(t, 0, 12))) * (1 + cam.s * 0.4)})`, opacity: tr(t, 0, 5), font: "700 800px/1 'M Serif'", letterSpacing: -40, whiteSpace: 'nowrap', ...(franja ? {color: acento} : {backgroundImage: 'linear-gradient(180deg, #FFF3C4 0%, #FFD95A 55%, #F2A20B 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent'}), filter: 'drop-shadow(0 30px 60px rgba(0,0,0,0.45))'}}>{num}</div>
       </div>
       {d.el && <Im src={d.el} x={d.ex ?? 1360} y={d.ey ?? 1150} w={d.ew ?? 600} t={t - 2} de="aba" z={1} rot={d.erot ?? 0} cam={cam} />}
       {/* texto */}
       <div style={{position: 'absolute', left: 120, top: 300, width: 860}}>
         <div style={{display: 'flex', alignItems: 'center', gap: 18, opacity: tr(t, 0, 5)}}>
-          <div style={{height: 6, width: 90 * io(tr(t, 0, 10)), borderRadius: 3, background: '#FFE27A'}} />
+          <div style={{height: 6, width: 90 * io(tr(t, 0, 10)), borderRadius: 3, background: acento}} />
           <Eti tam={30} color="rgba(255,255,255,0.92)">Capítulo {d.num}</Eti>
         </div>
-        <div style={{marginTop: 26, font: "600 120px/1.02 'M Serif'", color: '#fff', letterSpacing: -2.5, textShadow: '0 10px 40px rgba(0,0,0,0.45)'}}>
+        <div style={{marginTop: 26, font: "600 120px/1.02 'M Serif'", color: '#fff', letterSpacing: es.mayus ? 1 : -2.5, textTransform: es.mayus ? 'uppercase' : undefined, textShadow: '0 10px 40px rgba(0,0,0,0.45)'}}>
           {trozos.map((x, i) => (
-            <span key={i} style={{display: 'inline-block', marginRight: 26, opacity: tr(t, 1 + i * 3, 5), transform: `translateY(${(1 - sal(tr(t, 1 + i * 3, 10))) * 46}px)`, color: x.startsWith('*') ? '#FFE27A' : '#fff'}}>
+            <span key={i} style={{display: 'inline-block', marginRight: 26, opacity: tr(t, 1 + i * 3, 5), transform: `translateY(${(1 - sal(tr(t, 1 + i * 3, 10))) * 46}px)`, color: x.startsWith('*') ? acento : '#fff'}}>
               {x.startsWith('*') ? x.slice(1, -1) : x}
             </span>
           ))}
@@ -200,14 +212,56 @@ const Chip2: React.FC<{children: React.ReactNode}> = ({children}) => (
   <span style={{display: 'inline-block', font: "700 26px/1 'D Sans'", letterSpacing: 3.6, textTransform: 'uppercase', color: '#0B0C10', background: '#2BE38A', padding: '10px 16px 8px', borderRadius: 8}}>{children}</span>
 );
 
+/**
+ * Transicion entre dos planos (solo en las cartelas y en los planos con `trans`): unas franjas de
+ * color cruzan el cuadro y tapan el corte justo en su mitad.
+ *   barrido  franjas inclinadas de izquierda a derecha
+ *   cortina  paneles verticales que caen y se levantan
+ *   zoom     destello y empuje desde el centro
+ */
+const Transiciones: React.FC<{spec: Spec; f: number; es: Estilo}> = ({spec, f, es}) => {
+  const tipo = es.trans ?? 'corte';
+  if (tipo === 'corte') return null;
+  const cols = es.colores ?? [spec.marca.color, spec.marca.acento, '#0B0C10'];
+  const L = 9; // fotogramas a cada lado del corte
+  const e = spec.escenas.find((x, i) => i > 0 && (x.tipo === 'capitulo' || (x as any).trans) && Math.abs(f - x.f0) <= L);
+  if (!e) return null;
+  const u = (f - e.f0 + L) / (2 * L); // 0..1, el corte en 0,5
+  if (tipo === 'zoom') {
+    const a = 1 - Math.abs(u - 0.5) * 2;
+    return <AbsoluteFill style={{background: `radial-gradient(circle at center, #fff ${Math.round(a * 30)}%, ${cols[0]}00 ${Math.round(20 + a * 80)}%)`, opacity: a, pointerEvents: 'none'}} />;
+  }
+  if (tipo === 'cortina') {
+    return (
+      <AbsoluteFill style={{pointerEvents: 'none'}}>
+        {[0, 1, 2, 3, 4].map((k) => {
+          const v = c01((u - k * 0.015) / 0.94);
+          const y = v < 0.45 ? -100 + io(v / 0.45) * 100 : v < 0.55 ? 0 : io((v - 0.55) / 0.45) * 100;
+          return <div key={k} style={{position: 'absolute', left: `${k * 20}%`, width: '20.2%', top: `${y}%`, height: '100%', background: cols[k % cols.length]}} />;
+        })}
+      </AbsoluteFill>
+    );
+  }
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', overflow: 'hidden'}}>
+      {cols.map((c, k) => {
+        const v = c01((u - k * 0.06) / 0.82);
+        const x = -170 + io(v) * 340; // % del ancho
+        return <div key={k} style={{position: 'absolute', top: '-20%', height: '140%', left: `${x - 10}%`, width: '120%', background: c, transform: 'skewX(-14deg)', boxShadow: '0 0 60px rgba(0,0,0,0.35)'}} />;
+      })}
+    </AbsoluteFill>
+  );
+};
+
 export const Animado: React.FC<{spec: Spec}> = ({spec}) => {
-  const ok = useFuentes();
+  const ok = useFuentes(spec?.marca?.estilo?.fuentes);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   if (!ok || !spec?.escenas?.length) return <AbsoluteFill style={{background: FONDO}} />;
+  const es: Estilo = spec.marca?.estilo ?? {};
   return (
     <MarcaCtx.Provider value={spec.marca}>
-      <AbsoluteFill style={{background: FONDO, overflow: 'hidden'}}>
+      <AbsoluteFill style={{background: FONDO, overflow: 'hidden', filter: es.filtro}}>
         <Defs />
         {spec.escenas.map((e, idx) => {
           const t = f - e.f0;
@@ -218,8 +272,10 @@ export const Animado: React.FC<{spec: Spec}> = ({spec}) => {
           const ep: EP = {d: e.d, t, dur, p, ancho: 1920, ctx: {f0: e.f0, f, fps, medios: e.medios ?? [], clips: e.fondoClip}};
           const C = e.tipo === 'anim' ? e.d.comp === 'libre' ? Libre : (REGISTROS[spec.tema ?? ''] ?? ESCENAS)[e.d.comp] : e.tipo === 'cita' ? Cita : e.tipo === 'capitulo' ? Capitulo : null;
           const claro = e.d?.claro;
+          // empujon de entrada: el corte seco se nota menos y cada plano «aterriza»
+          const g = es.golpe && idx > 0 && e.tipo !== 'capitulo' ? 1 - sal(c01(t / 7)) : 0;
           return (
-            <AbsoluteFill key={e.id} style={{background: FONDO}}>
+            <AbsoluteFill key={e.id} style={{background: FONDO, transform: g ? `scale(${1 + 0.045 * g})` : undefined, filter: g ? `blur(${(5 * g).toFixed(2)}px)` : undefined}}>
               <IdxCtx.Provider value={idx}>
                 <FondoCtx.Provider value={e.tipo === 'anim' && e.fondoClip ? <FondoReal ctx={ep.ctx} t={t} dur={dur} blur={13} luz={0.3} /> : null}>
                   {e.tipo === 'broll' ? <Broll {...ep} e={e} f={f} fps={fps} /> : C ? <C {...ep} /> : null}
@@ -233,9 +289,10 @@ export const Animado: React.FC<{spec: Spec}> = ({spec}) => {
             </AbsoluteFill>
           );
         })}
-        <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 62%, rgba(0,0,0,0.26) 100%)', pointerEvents: 'none'}} />
+        <Transiciones spec={spec} f={f} es={es} />
+        <AbsoluteFill style={{background: `radial-gradient(ellipse at center, rgba(0,0,0,0) 62%, rgba(0,0,0,${es.vineta ?? 0.26}) 100%)`, pointerEvents: 'none'}} />
         {/* grano de pelicula, igual en todo el video: quita el aspecto de vector limpio */}
-        <AbsoluteFill style={{overflow: 'hidden', mixBlendMode: 'overlay', opacity: 0.17, pointerEvents: 'none'}}>
+        <AbsoluteFill style={{overflow: 'hidden', mixBlendMode: 'overlay', opacity: es.grano ?? 0.17, pointerEvents: 'none'}}>
           <Img src={staticFile('vox/media/grano.jpg')} style={{position: 'absolute', width: 2400, height: 1400, left: -((Math.floor(f / 2) * 173) % 440), top: -((Math.floor(f / 2) * 97) % 300)}} />
         </AbsoluteFill>
       </AbsoluteFill>

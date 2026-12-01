@@ -118,19 +118,40 @@ def velo(p=0, dt=0, sale=None, **k):
     return _i("velo", p, dt, sale, **k)
 
 
+def ticket(x, y, lineas, cols=None, titulo=None, total=None, w=760, p=0, dt=0, sale=None, tam=40, **k):
+    """Tique de caja. lineas: [{"t": "Leche 1 l", "v": ["0,95 €", "0,99 €"], "p": paso, "gana": 0}]."""
+    return _i("ticket", p, dt, sale, x=x, y=y, lineas=lineas, cols=cols, titulo=titulo, total=total, w=w, tam=tam, **k)
+
+
+def lineal(x, y, filas, w=1500, alto=300, p=0, dt=0, sale=None, hueco="RETIRADO", **k):
+    """Estanteria. filas: [[{"src": "g_x", "quita": paso, "vuelve": paso}, ...], ...]; y = arriba de la primera fila."""
+    return _i("lineal", p, dt, sale, x=x, y=y, filas=filas, w=w, alto=alto, hueco=hueco, **k)
+
+
+def circulo(x, y, w, h, p=0, dt=0, sale=None, color="#FF4D3D", **k):
+    return _i("circulo", p, dt, sale, x=x, y=y, w=w, h=h, color=color, **k)
+
+
+def nota(t, x, y, p=0, dt=0, sale=None, a="c", tam=72, **k):
+    """Anotacion a mano (Caveat) que se escribe sola."""
+    return _i("nota", p, dt, sale, t=t, x=x, y=y, ancla=a, tam=tam, **k)
+
+
 def quien(nombre, cargo, x=110, y=150, p=0, tam=100):
     """Nombre grande y su cargo debajo (para las citas)."""
     return [tit(nombre, x, y, p=p, a="i", tam=tam), eti(cargo, x + 4, y + tam * 0.78, p=p, dt=5, a="i", tam=27)]
 
 
 class Guion:
-    def __init__(self, tema, marca, medios=None, color_cap=None):
-        self.tema, self.marca = tema, marca
+    def __init__(self, tema, marca, medios=None, color_cap=None, estilo=None):
+        self.tema, self.marca = tema, dict(marca)
+        if estilo:
+            self.marca["estilo"] = estilo
         self.S = []
         self.media = Media((medios or ["parallax2/proyecto/stock_mercadona"]) + ["vox/media/" + tema],
                            os.path.join(AQUI, tema + ".media.json"))
 
-    def plano(self, de, pasos, items, fuente=None, clips=None, cap=None, **d):
+    def plano(self, de, pasos, items, fuente=None, clips=None, cap=None, trans=None, **d):
         plana = []
         for it in items:
             plana.extend(it if isinstance(it, list) else [it])
@@ -141,6 +162,8 @@ class Guion:
             e["fondo_clip"] = [{"a": c, "paso": None} if isinstance(c, str) else {"a": c[0], "paso": c[1]} for c in clips]
         if cap is not None:
             e["cap"] = cap
+        if trans:
+            e["trans"] = True
         self.S.append(e)
 
     def cap(self, de, num, titulo, sub=None, clips=None, **d):

@@ -253,6 +253,31 @@ const Transiciones: React.FC<{spec: Spec; f: number; es: Estilo}> = ({spec, f, e
   );
 };
 
+/**
+ * Un objeto del video (el avion, la maleta, la moto...) cruza la pantalla muy cerca de camara justo en el
+ * corte, en un sentido u otro (siempre de frente: la imagen mira a la derecha), y tapa el salto: la escena siguiente aparece detras de el.
+ */
+const Cruce: React.FC<{spec: Spec; f: number; es: Estilo}> = ({spec, f, es}) => {
+  const obs = es.objetos ?? [];
+  if (!obs.length) return null;
+  const cada = es.cadaObjeto ?? 2;
+  const L = 11;
+  const idx = spec.escenas.findIndex((x, i) => i > 0 && x.tipo !== 'capitulo' && !(x as any).trans && i % cada === 0 && Math.abs(f - x.f0) <= L);
+  if (idx < 0) return null;
+  const e = spec.escenas[idx];
+  const u = (f - e.f0 + L) / (2 * L);
+  const k = io(u);
+  const src = obs[Math.floor(idx / cada) % obs.length];
+  const dir = (Math.floor(idx / cada) % 2) ? 1 : -1;
+  const x = dir < 0 ? 2500 - 3900 * k : -1400 + 3900 * k;
+  const vel = Math.sin(Math.PI * u);
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      <Img src={staticFile('vox/media/' + src + '.webp')} style={{position: 'absolute', left: x - 1300, top: 540, width: 2600, transform: `translateY(-50%) rotate(${dir * -8 * (u - 0.5)}deg) scaleX(${dir < 0 ? -1 : 1})`, filter: `blur(${(2 + 9 * vel).toFixed(1)}px) drop-shadow(0 40px 60px rgba(0,0,0,0.6))`}} />
+    </AbsoluteFill>
+  );
+};
+
 export const Animado: React.FC<{spec: Spec}> = ({spec}) => {
   const ok = useFuentes(spec?.marca?.estilo?.fuentes);
   const f = useCurrentFrame();
@@ -307,6 +332,7 @@ export const Animado: React.FC<{spec: Spec}> = ({spec}) => {
           );
         })}
         <Transiciones spec={spec} f={f} es={es} />
+        <Cruce spec={spec} f={f} es={es} />
         {es.cine && (
           <>
             <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 92, background: '#000'}} />

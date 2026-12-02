@@ -30,9 +30,9 @@ ESTILOS = {
                       mayus=True, resalta="marcador", tinta="#7AFF3D", cartela="franja", trans="barrido",
                       colores=["#0082C3", "#7AFF3D", "#0B0C10"], golpe=True, grano=0.12,
                       firma="marcador deportivo, lineas de velocidad"),
-    # Ryanair: aeropuerto. Panel split-flap, rejilla de pista, flip, whip vertical.
+    # Ryanair: aeropuerto. Panel split-flap, metraje real de aeropuerto, flip, whip vertical.
     "ryanair": dict(nombre="aeropuerto", fuentes={"M Serif": "Poppins-Bold.ttf", "M Black": "Poppins-Black.ttf"},
-                    entrada="flip", camaras=["grua", "empuje", "paneo"], cortes=["whipv", "zoom", "whipv"], fondo="rejilla",
+                    entrada="flip", camaras=["grua", "empuje", "paneo"], cortes=["whipv", "zoom", "whipv"], fondo="clip",
                     resalta="marcador", tinta="#F1C933", cartela="capas", trans="cortina",
                     colores=["#073590", "#F1C933", "#073590", "#F1C933", "#0B0C10"], grano=0.1,
                     firma="panel de salidas split-flap, tarjeta de embarque (tique)"),
@@ -54,7 +54,7 @@ ESTILOS = {
                       filtro="sepia(0.12) saturate(1.1)", grano=0.18, firma="etiqueta de precio de super, balanza"),
     # Glovo: mapa. Mapa de ciudad con ruta, amarillo-verde, elastico, whip.
     "glovo": dict(nombre="reparto", fuentes={"M Serif": "Baloo2-ExtraBold.ttf", "M Black": "Baloo2-ExtraBold.ttf"},
-                  entrada="elastico", camaras=["paneo", "empuje", "grua"], cortes=["whip", "giro", "whip"], fondo="rejilla",
+                  entrada="elastico", camaras=["paneo", "empuje", "grua"], cortes=["whip", "giro", "whip"], fondo="duotono",
                   resalta="marcador", tinta="#FFC244", cartela="franja", trans="barrido",
                   colores=["#FFC244", "#00A082", "#0B0C10"], grano=0.1, firma="ruta sobre plano de ciudad, movil de seguimiento"),
     # Vapeadores: neon. Morado y turquesa, humo (particulas), luces, flash.
@@ -77,7 +77,17 @@ ESTILOS = {
 }
 
 
-def estilo(tema):
+# objetos que cruzan la pantalla en los cortes (conectan escenas): los mas reconocibles de cada video
+OBJETOS = {"ryanair": ["g_avion", "g_maleta"], "glovo": ["g_repartidor", "g_mochila"], "ikea": [], "decathlon": [], "burger": [],
+           "perfumes": [], "shein": [], "netflix": [], "embutidos": [], "vapers": [], "peluquerias": [], "gimnasio": []}
+
+
+def estilo(tema, objetos=None):
     e = dict(ESTILOS[tema])
     e.pop("firma", None)
+    e.setdefault("profundidad", True)
+    obs = objetos if objetos is not None else OBJETOS.get(tema, [])
+    if obs:
+        e["objetos"] = obs
+        e.setdefault("cadaObjeto", 2)
     return e

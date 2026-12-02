@@ -209,7 +209,25 @@ class Guion:
         voz = os.path.join(AQUI, self.tema + ".voz.json")
         if not os.path.exists(voz):
             voz = os.path.join(base, "voz.json")
+        if getattr(self, "relevo", True):
+            self._relevos()
         return construye(Tiempos(loc, voz), self.S, self.marca, os.path.join(AQUI, self.tema + ".spec.json"), self.media, piel="anim")
+
+    def _relevos(self):
+        """Cambio de metraje a mitad de plano (dinamismo): a cada plano de 3 o mas pasos con un solo clip le
+        anade otro clip en su paso central, sin repetir el del plano anterior ni el siguiente. Solo de G.neutros:
+        clips genericos del tema (sin significado propio), para no meter banderas o juzgados donde no tocan."""
+        todos = list(getattr(self, "neutros", None) or [])
+        if len(todos) < 3:
+            return
+        for i, e in enumerate(self.S):
+            fc = e.get("fondo_clip") or []
+            if e["tipo"] != "anim" or len(fc) != 1 or len(e.get("pasos") or []) < 3:
+                continue
+            vecinos = {c["a"] for j in (i - 1, i + 1) if 0 <= j < len(self.S) for c in (self.S[j].get("fondo_clip") or [])}
+            cand = [a for a in todos if a != fc[0]["a"] and a not in vecinos]
+            if cand:
+                fc.append({"a": cand[(i * 7) % len(cand)], "paso": len(e["pasos"]) // 2})
 
 
 def por_parrafos(G, carpeta):

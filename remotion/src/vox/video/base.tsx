@@ -40,6 +40,10 @@ export type Estilo = {
   luces?: boolean; // destellos de luz que cruzan el cuadro
   particulas?: boolean;
   cine?: boolean; // bandas negras de cine arriba y abajo
+  objetos?: string[]; // g_* que cruzan la pantalla tapando los cortes (conectan escenas)
+  cadaObjeto?: number; // cada cuantos cortes cruza un objeto (2 = uno si, otro no)
+  profundidad?: boolean; // copias desenfocadas del protagonista delante y detras
+  contar?: boolean; // las cifras cuentan desde 0 (por defecto si)
 };
 export type Marca = {nombre: string; color: string; claro: string; oscuro: string; acento: string; estilo?: Estilo};
 export const MarcaCtx = createContext<Marca>({nombre: 'MARCA', color: '#12B25E', claro: '#1FD877', oscuro: '#053D22', acento: '#FF7A1A'});

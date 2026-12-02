@@ -1,5 +1,5 @@
 import React, {useContext, useEffect, useLayoutEffect, useRef, useState} from 'react';
-import {AbsoluteFill, continueRender, delayRender, getInputProps, staticFile} from 'remotion';
+import {AbsoluteFill, Img, continueRender, delayRender, getInputProps, staticFile} from 'remotion';
 import {EP, useEstilo, useMarca} from './base';
 import {IdxCtx, rebote, Chip, Cifra, Col, Escenario, Eti, Flecha, Hoja, Mapa, Marca, Mundo, PAL, Palabras, Sans, Sello, Serif, T, c01, geo, io, lerp, pop, sal, tr} from './kit';
 import {Detras} from './m_capas';
@@ -148,7 +148,7 @@ const PiezaBase: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
           luz={(it.luz ?? 1) * (1 - 0.3 * g)}
           gris={Math.max(it.gris ?? 0, 0.9 * g)}
           rot={it.rot ?? 0}
-          flip={it.flip}
+          flip={it.flip ?? (it.mueve?.x !== undefined && it.mueve.x < x - 150 ? true : undefined)}
           cam={it.fijo ? undefined : cam}
           op={op}
         />
@@ -176,7 +176,7 @@ const PiezaBase: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
         <>
           <T x={x} y={y} s={pop(t, 12, 1.4)} ancla={an} op={op}>
             <Cabe max={max} ancla={an}>
-              <V n={'dato:' + it.cifra} op={op}><Cifra tam={tam} color={(it.color ?? 'ambar') as Col}>{contar(it.cifra, it.desde, t)}</Cifra></V>
+              <V n={'dato:' + it.cifra} op={op}><Cifra tam={tam} color={(it.color ?? 'ambar') as Col}>{contar(it.cifra, it.desde ?? (es.contar === false || /^\d{4}$/.test(String(it.cifra).trim()) ? undefined : 0), t)}</Cifra></V>
             </Cabe>
           </T>
           {it.pie && (
@@ -631,13 +631,39 @@ const PiezaBase: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
 
 /** Entrada y salida de cada pieza segun el estilo del video (o `en` en la pieza). */
 const SIN_ENTRADA = new Set(['velo', 'mapa', 'rejilla', 'serie', 'cita']);
-const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = (props) => {
+/** Deriva continua: cada pieza flota y respira un poco mientras esta en pantalla (que nada quede quieto). */
+const flota = (it: Item, t: number, i: number) => {
+  if (it.quieto || SIN_ENTRADA.has(it.k) || it.k === 'hoja') return ''; // la hoja del calendario va pegada al titulo
+  // tablas y paneles: solo deriva suave, sin balanceo (se tienen que leer)
+  const tabla = it.k === 'panel' || it.k === 'ticket' || it.k === 'lineal';
+  const f = i * 1.7;
+  // cada capa deriva alejandose del borde que tiene mas cerca (que nada se salga del cuadro)
+  const px = (it.x ?? 960) + (it.k === 'panel' || it.k === 'ticket' || it.k === 'cita' || it.k === 'linea' || it.ancla === 'i' ? (it.w ?? 500) / 2 : it.ancla === 'd' ? -(it.w ?? 500) / 2 : 0);
+  const sg = px > 1250 ? -1 : px < 670 ? 1 : i % 2 ? 1 : -1;
+  const sgy = (it.y ?? 540) < 420 ? 1 : -1;
+  const im = it.k === 'im';
+  // deriva constante en una direccion (cada capa a su velocidad: paralaje) + balanceo + acercamiento lento
+  const vx = (im ? 0.55 : tabla ? 0.16 : 0.3) * sg;
+  const vy = (im ? 0.18 : tabla ? 0.05 : 0.1) * sgy;
+  const amp = tabla ? 4 : im ? 24 : 11;
+  const td = Math.min(t, 220);
+  const dx = vx * td + Math.sin(t / 21 + f) * amp;
+  const dy = vy * td + Math.cos(t / 26 + f) * amp * 0.7;
+  const rot = tabla ? 0 : Math.sin(t / 31 + f) * (im ? 2.2 : 0.9);
+  const sc = 1 + (tabla ? 0.0004 : im ? 0.0011 : 0.0007) * Math.min(t, 240) + (tabla ? 0 : 0.02 * Math.sin(t / 29 + f));
+  return `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px) rotate(${rot.toFixed(2)}deg) scale(${sc.toFixed(4)})`;
+};
+const Pieza: React.FC<{it: Item; ep: EP; cam: any; i?: number}> = (props) => {
   const {it, ep} = props;
   const es = useEstilo();
   const tipo: string = it.en ?? es.entrada ?? 'sube';
-  if (tipo === 'sube' || SIN_ENTRADA.has(it.k)) return <PiezaBase {...props} />;
   const t = ep.p(it.p ?? 0) - (it.dt ?? 0);
   if (t < 0) return null;
+  const ox0 = it.k === 'flecha' ? (it.x0 + it.x1) / 2 : it.x ?? 960;
+  const oy0 = it.k === 'im' ? (it.y ?? 540) - (it.w ?? 400) * 0.4 : it.y ?? 540;
+  const fl0 = flota(it, ep.t, props.i ?? 0);
+  if (tipo === 'sube' || SIN_ENTRADA.has(it.k))
+    return fl0 ? <div style={{position: 'absolute', inset: 0, transformOrigin: `${ox0}px ${oy0}px`, transform: fl0}}><PiezaBase {...props} /></div> : <PiezaBase {...props} />;
   const ts = it.sale !== undefined ? ep.p(it.sale) : -1;
   const e = sal(c01(t / 14));
   const v = ts >= 0 ? io(c01(ts / 9)) : 0;
@@ -654,6 +680,7 @@ const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = (props) => {
   else if (tipo === 'giro') tf = `rotate(${-q * 16}deg) scale(${0.78 + 0.22 * e})`;
   else if (tipo === 'mascara') { const der = ox - 520 + 1100 * e; clip = `inset(-200px ${Math.max(0, 1920 - der)}px -200px -200px)`; tf = `translateX(${q * 40}px)`; }
   if (v > 0) { tf += ` translateX(${-v * 240}px)`; fl += ` blur(${(v * 10).toFixed(1)}px)`; }
+  tf += ' ' + fl0;
   return (
     <div style={{position: 'absolute', inset: 0, transformOrigin: `${ox}px ${oy}px`, transform: tf || undefined, filter: fl.trim() || undefined, clipPath: clip, opacity: (tipo === 'enfoque' ? 0.2 + 0.8 * e : 1) * (1 - v)}}>
       <PiezaBase {...props} />
@@ -708,16 +735,17 @@ export const Libre: React.FC<EP> = (ep) => {
   const marca = useMarca();
   const idx = useContext(IdxCtx);
   const camaras = es.camaras ?? [];
-  const tipoCam = d.camara ?? (camaras.length ? camaras[idx % camaras.length] : 'fija');
+  const tipoCam = d.camara ?? (camaras.length ? camaras[idx % camaras.length] : ['empuje', 'paneo', 'alejar', 'grua'][idx % 4]);
   const u = c01(t / Math.max(1, dur));
   const uc = io(u);
   const camTf =
-    tipoCam === 'empuje' ? `scale(${1 + 0.07 * uc})` :
-    tipoCam === 'paneo' ? `translateX(${36 - 72 * uc}px) scale(1.03)` :
-    tipoCam === 'grua' ? `translateY(${26 - 52 * uc}px) scale(1.03)` :
-    tipoCam === 'orbita' ? `perspective(2200px) rotateY(${3.5 - 7 * uc}deg) scale(1.04)` :
-    tipoCam === 'alejar' ? `scale(${1.09 - 0.09 * uc})` : undefined;
+    tipoCam === 'empuje' ? `scale(${1 + 0.14 * uc}) translateY(${-20 * uc}px)` :
+    tipoCam === 'paneo' ? `translateX(${80 - 160 * uc}px) scale(1.08)` :
+    tipoCam === 'grua' ? `translateY(${60 - 120 * uc}px) scale(${1.06 + 0.04 * uc})` :
+    tipoCam === 'orbita' ? `perspective(2000px) rotateY(${7 - 14 * uc}deg) rotateZ(${-0.8 + 1.6 * uc}deg) scale(1.08)` :
+    tipoCam === 'alejar' ? `scale(${1.16 - 0.16 * uc})` : `scale(${1.02 + 0.05 * uc})`;
   const fondo = d.fondo ?? es.fondo ?? 'clip';
+  const eco: string | undefined = d.eco ?? (items.find((i) => i.k === 'im' && !i.sale) || {}).src;
   const F = <Fondo ep={ep} luz={d.luz ?? 0.86} blur={d.blur ?? 5} arriba={d.arriba ?? 0.5} abajo={d.abajo ?? 0.4} />;
   return (
     <AbsoluteFill ref={raiz}>
@@ -756,11 +784,21 @@ export const Libre: React.FC<EP> = (ep) => {
           {Array.from({length: 38}, (_, i) => { const a = (i * 7919) % 1920; const b = (i * 3571) % 1080; const r = 1.5 + (i % 4); const y2 = (b - (t + i * 13) * (0.4 + (i % 5) * 0.15)) % 1080; return <circle key={i} cx={a + Math.sin((t + i * 20) / 40) * 20} cy={y2 < 0 ? y2 + 1080 : y2} r={r} fill={i % 3 ? '#fff' : marca.acento} opacity={0.25 + (i % 4) * 0.12} />; })}
         </svg>
       )}
+      {es.profundidad && eco && (
+        <div style={{position: 'absolute', left: 1500 - 60 * uc - (idx % 2) * 1300, top: 140 + 40 * uc, width: 300, opacity: 0.32, filter: 'blur(5px) brightness(0.7)', transform: `rotate(${-10 + 6 * uc}deg)`}}>
+          <Img src={staticFile('vox/media/' + eco + '.webp')} style={{width: '100%'}} />
+        </div>
+      )}
       <AbsoluteFill style={{transform: camTf, transformOrigin: '50% 55%'}}>
         {items.map((it, i) => (
-          <Pieza key={i} it={it} ep={ep} cam={cam} />
+          <Pieza key={i} i={i} it={it} ep={ep} cam={cam} />
         ))}
       </AbsoluteFill>
+      {es.profundidad && eco && (
+        <div style={{position: 'absolute', left: (idx % 2 ? -380 : 1500) + (idx % 2 ? 1 : -1) * 240 * uc, top: 640 - 80 * uc, width: 820, opacity: 0.9, filter: 'blur(16px) brightness(0.8)', transform: `rotate(${(idx % 2 ? 14 : -14)}deg)`}}>
+          <Img src={staticFile('vox/media/' + eco + '.webp')} style={{width: '100%'}} />
+        </div>
+      )}
       {es.luces && (
         <AbsoluteFill style={{pointerEvents: 'none', mixBlendMode: 'screen', opacity: 0.55, background: `radial-gradient(ellipse 40% 70% at ${-30 + 160 * ((t + idx * 37) % 160) / 160}% 30%, ${marca.acento}66 0%, transparent 70%)`}} />
       )}

@@ -27,7 +27,7 @@ export const FondoReal: React.FC<{ctx: Ctx; t: number; dur: number; blur?: numbe
   const u = c01((t - c.en) / Math.max(1, fin - c.en));
   return (
     <AbsoluteFill style={{background: FONDO, overflow: 'hidden'}}>
-      <AbsoluteFill style={{transform: `scale(${1.14 + 0.07 * u})`, filter: `blur(${blur}px) brightness(${luz}) saturate(0.92)`}}>
+      <AbsoluteFill style={{transform: `scale(${1.12 + 0.16 * u}) translateX(${((k % 2 ? 1 : -1) * (u - 0.5) * 70).toFixed(1)}px)`, filter: `blur(${blur}px) brightness(${luz}) saturate(0.92)`}}>
         <Metraje key={k} m={c} abs={ctx.f0 + c.en} dur={fin - c.en + 2} fps={ctx.fps} />
       </AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,12,16,0.42) 0%, rgba(11,12,16,0.08) 42%, rgba(11,12,16,0.6) 100%)'}} />

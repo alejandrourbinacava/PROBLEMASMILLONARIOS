@@ -1,0 +1,3259 @@
+{
+ "fps": 25,
+ "total": 12771,
+ "marca": {
+  "nombre": "RYANAIR",
+  "color": "#073590",
+  "claro": "#E8EEFA",
+  "oscuro": "#03163D",
+  "acento": "#F1C933",
+  "estilo": {
+   "nombre": "aeropuerto",
+   "fuentes": {
+    "M Serif": "Poppins-Bold.ttf",
+    "M Black": "Poppins-Black.ttf"
+   },
+   "entrada": "flip",
+   "camaras": [
+    "grua",
+    "empuje",
+    "paneo"
+   ],
+   "cortes": [
+    "whipv",
+    "zoom",
+    "whipv"
+   ],
+   "fondo": "rejilla",
+   "resalta": "marcador",
+   "tinta": "#F1C933",
+   "cartela": "capas",
+   "trans": "cortina",
+   "colores": [
+    "#073590",
+    "#F1C933",
+    "#073590",
+    "#F1C933",
+    "#0B0C10"
+   ],
+   "grano": 0.1
+  }
+ },
+ "escenas": [
+  {
+   "id": "e00_anim",
+   "f0": 0,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "IBTimes, 22-11-2016",
+   "pasos": [
+    0,
+    149
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2016",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Londres",
+      "x": 330,
+      "y": 160,
+      "ancla": "i",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "«En cinco a diez años, los billetes de Ryanair serán gratis»",
+      "x": 260,
+      "y": 420,
+      "w": 1400,
+      "tam": 74,
+      "k": "cita",
+      "p": 1
+     },
+     {
+      "t": "Michael O'Leary, consejero delegado",
+      "x": 264,
+      "y": 760,
+      "ancla": "i",
+      "tam": 30,
+      "k": "eti",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 270,
+   "fondoClip": [
+    {
+     "src": "press_conference_microphones_podium_38.mp4",
+     "desde": 0.0,
+     "rate": 0.963,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e01_anim",
+   "f0": 270,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "RTÉ 2012 vía LADbible · NBC · Irish Times",
+   "pasos": [
+    4,
+    59,
+    254,
+    329
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Cabina de pie a 1 €",
+      "x": 600,
+      "y": 330,
+      "ancla": "c",
+      "tam": 60,
+      "color": "ambar",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Cobrar por el baño",
+      "x": 1300,
+      "y": 460,
+      "ancla": "c",
+      "tam": 60,
+      "color": "ambar",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "t": "«se las inventa sobre la marcha», su portavoz",
+      "x": 960,
+      "y": 700,
+      "ancla": "c",
+      "tam": 70,
+      "k": "nota",
+      "p": 3
+     },
+     {
+      "t": "Publicidad gratis",
+      "x": 960,
+      "y": 880,
+      "tam": 60,
+      "color": "#F1C933",
+      "k": "sello",
+      "p": 3,
+      "dt": 20
+     }
+    ]
+   },
+   "f1": 737,
+   "fondoClip": [
+    {
+     "src": "airplane_cabin_passengers_seated_rows_3.mp4",
+     "desde": 0.0,
+     "rate": 0.606,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e02_anim",
+   "f0": 737,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    56,
+    108
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 380,
+      "y": 330,
+      "filas": [
+       {
+        "c": [
+         "FR 0010",
+         "DUBLIN",
+         "10 EUR"
+        ]
+       }
+      ],
+      "cab": [
+       "VUELO",
+       "DESTINO",
+       "PRECIO"
+      ],
+      "anchos": [
+       260,
+       420,
+       260
+      ],
+      "tam": 58,
+      "k": "panel",
+      "p": 2
+     },
+     {
+      "t": "2026",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "El plazo ha vencido",
+      "x": 960,
+      "y": 820,
+      "tam": 70,
+      "color": "#FF5A4D",
+      "k": "sello",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 919,
+   "fondoClip": [
+    {
+     "src": "airport_terminal_interior_5.mp4",
+     "desde": 0.0,
+     "rate": 0.968,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e03_anim",
+   "f0": 919,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ryanair, 18-5-2026",
+   "pasos": [
+    4,
+    106
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "2.260 M€",
+      "pie": "de beneficio, abril 2025 - marzo 2026",
+      "x": 960,
+      "y": 400,
+      "ancla": "c",
+      "tam": 260,
+      "color": "ambar",
+      "desde": 0,
+      "k": "dato"
+     },
+     {
+      "t": "+40 %",
+      "x": 960,
+      "y": 720,
+      "ancla": "c",
+      "tam": 80,
+      "color": "verde",
+      "k": "chip",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 1082,
+   "fondoClip": [
+    {
+     "src": "airplane_taking_off_sunset_departure_47.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e04_anim",
+   "f0": 1082,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    62
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_avion",
+      "x": 960,
+      "y": 760,
+      "w": 1300,
+      "de": "izq",
+      "k": "im"
+     },
+     {
+      "t": "El billete *nunca fue el producto*",
+      "x": 960,
+      "y": 900,
+      "ancla": "c",
+      "tam": 84,
+      "k": "tit",
+      "p": 1
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 1205,
+   "fondoClip": [
+    {
+     "src": "commercial_airliner_flying_sky_clouds_50.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e05_capitulo",
+   "f0": 1205,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4,
+    10
+   ],
+   "d": {
+    "num": "1",
+    "titulo": "La cuenta *del avión*",
+    "sub": "Billete y todo lo demás",
+    "el": "g_avion",
+    "ew": 1000,
+    "ex": 1360,
+    "ey": 820,
+    "nx": 1320
+   },
+   "f1": 1238,
+   "fondoClip": [
+    {
+     "src": "aerial_view_planes_parked_airport_19.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e06_anim",
+   "f0": 1238,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "Ryanair, ejercicio 2026",
+   "pasos": [
+    4,
+    157
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "208 M",
+      "pie": "pasajeros en un año",
+      "x": 960,
+      "y": 380,
+      "ancla": "c",
+      "tam": 260,
+      "color": "blanco",
+      "desde": 0,
+      "k": "dato"
+     },
+     {
+      "t": "Ninguna aerolínea de la UE mueve más",
+      "x": 960,
+      "y": 720,
+      "tam": 54,
+      "color": "#F1C933",
+      "k": "sello",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 1551,
+   "fondoClip": [
+    {
+     "src": "airport_terminal_interior_5.mp4",
+     "desde": 0.0,
+     "rate": 0.583,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e07_anim",
+   "f0": 1551,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "Ryanair, informe anual 2026",
+   "pasos": [
+    4,
+    84,
+    194
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 300,
+      "y": 260,
+      "filas": [
+       {
+        "c": [
+         "FR 0010",
+         "DUBLIN",
+         "10 EUR"
+        ]
+       },
+       {
+        "c": [
+         "FR 2231",
+         "MALAGA",
+         "51 EUR"
+        ]
+       },
+       {
+        "c": [
+         "FR 4410",
+         "ROMA",
+         "89 EUR"
+        ]
+       },
+       {
+        "c": [
+         "FR 7702",
+         "PALMA",
+         "24 EUR"
+        ]
+       }
+      ],
+      "cab": [
+       "VUELO",
+       "DESTINO",
+       "PRECIO"
+      ],
+      "anchos": [
+       240,
+       380,
+       240
+      ],
+      "tam": 50,
+      "k": "panel"
+     },
+     {
+      "cifra": "≈ 51 €",
+      "pie": "billete medio",
+      "x": 1560,
+      "y": 420,
+      "ancla": "c",
+      "tam": 170,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "10 € es el anzuelo",
+      "x": 1560,
+      "y": 700,
+      "ancla": "c",
+      "tam": 72,
+      "k": "nota",
+      "p": 1,
+      "dt": 20
+     }
+    ]
+   },
+   "f1": 1896,
+   "fondoClip": [
+    {
+     "src": "airport_terminal_interior_5.mp4",
+     "desde": 0.0,
+     "rate": 0.531,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e08_anim",
+   "f0": 1896,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "Ryanair, 18-5-2026",
+   "pasos": [
+    4,
+    45,
+    194
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_maleta",
+      "x": 420,
+      "y": 1000,
+      "w": 420,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     },
+     {
+      "t": "Asiento",
+      "x": 900,
+      "y": 380,
+      "ancla": "c",
+      "tam": 50,
+      "color": "azul",
+      "k": "chip",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "Prioridad",
+      "x": 1300,
+      "y": 460,
+      "ancla": "c",
+      "tam": 50,
+      "color": "azul",
+      "k": "chip",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "t": "Seguro",
+      "x": 960,
+      "y": 560,
+      "ancla": "c",
+      "tam": 50,
+      "color": "azul",
+      "k": "chip",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "t": "Coche",
+      "x": 1380,
+      "y": 640,
+      "ancla": "c",
+      "tam": 50,
+      "color": "azul",
+      "k": "chip",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "cifra": "4.990 M€",
+      "pie": "en extras",
+      "x": 1150,
+      "y": 820,
+      "ancla": "c",
+      "tam": 150,
+      "color": "ambar",
+      "k": "dato",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 2212,
+   "fondoClip": [
+    {
+     "src": "hand_luggage_cabin_bag_airplane_14.mp4",
+     "desde": 0.0,
+     "rate": 0.718,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e09_anim",
+   "f0": 2212,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "cálculo nuestro sobre Ryanair FY26",
+   "pasos": [
+    4,
+    58
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 260,
+      "y": 380,
+      "w": 1400,
+      "partes": [
+       {
+        "v": 68,
+        "t": "Billetes",
+        "color": "azul"
+       },
+       {
+        "v": 32,
+        "t": "Extras ≈ 1 de cada 3 €",
+        "color": "ambar"
+       }
+      ],
+      "k": "reparto"
+     },
+     {
+      "cifra": "≈ 24 €",
+      "pie": "de extras por pasajero",
+      "x": 960,
+      "y": 680,
+      "ancla": "c",
+      "tam": 200,
+      "color": "ambar",
+      "k": "dato",
+      "dt": 10
+     }
+    ]
+   },
+   "f1": 2375,
+   "fondoClip": [
+    {
+     "src": "airplane_cabin_passengers_seated_rows_3.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e10_anim",
+   "f0": 2375,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "Ryanair FY26 · cuenta nuestra",
+   "pasos": [
+    4,
+    41,
+    133,
+    247
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 330,
+      "y": 260,
+      "v": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      "cols": 20,
+      "s": 50,
+      "color": "#F1C933",
+      "g": 8,
+      "ritmo": 0.15,
+      "k": "calendario"
+     },
+     {
+      "cifra": "94 %",
+      "pie": "ocupación",
+      "x": 1620,
+      "y": 330,
+      "ancla": "c",
+      "tam": 130,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "x": 1180,
+      "y": 520,
+      "lineas": [
+       {
+        "t": "Billete",
+        "v": [
+         "51 €"
+        ],
+        "p": 2
+       },
+       {
+        "t": "Extras",
+        "v": [
+         "24 €"
+        ],
+        "p": 2,
+        "dt": 10
+       }
+      ],
+      "titulo": "BOARDING PASS",
+      "total": {
+       "t": "Por cabeza",
+       "v": [
+        "75 €"
+       ],
+       "p": 3
+      },
+      "w": 640,
+      "tam": 40,
+      "rot": 2,
+      "k": "ticket"
+     }
+    ]
+   },
+   "f1": 2668,
+   "fondoClip": [
+    {
+     "src": "airplane_cabin_passengers_seated_rows_3.mp4",
+     "desde": 0.0,
+     "rate": 0.947,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e11_anim",
+   "f0": 2668,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "cuenta nuestra con sus resultados",
+   "pasos": [
+    4,
+    123
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "75 €",
+      "x": 640,
+      "y": 920,
+      "alto": 560,
+      "pie": "Ingreso por pasajero",
+      "color": "ambar",
+      "w": 320,
+      "tam": 96,
+      "k": "col"
+     },
+     {
+      "t": "≈ 63 €",
+      "x": 1160,
+      "y": 920,
+      "alto": 470,
+      "pie": "Coste por pasajero",
+      "color": "humo",
+      "w": 320,
+      "tam": 96,
+      "k": "col"
+     },
+     {
+      "t": "≈ 12 € × 208 M",
+      "x": 1620,
+      "y": 420,
+      "tam": 56,
+      "color": "#2BE38A",
+      "k": "sello",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 2896,
+   "fondoClip": [
+    {
+     "src": "calculator_spreadsheet_finance_desk_30.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e12_anim",
+   "f0": 2896,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4,
+    114
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 300,
+      "y": 330,
+      "v": [
+       0.15,
+       1,
+       1,
+       0.6,
+       1,
+       1
+      ],
+      "cols": 6,
+      "s": 170,
+      "color": "#F1C933",
+      "g": 26,
+      "etiquetas": [
+       "10 €",
+       "90 €",
+       "75 €",
+       "40 €",
+       "60 €",
+       "55 €"
+      ],
+      "k": "calendario"
+     },
+     {
+      "t": "el de al lado pagó 90",
+      "x": 760,
+      "y": 760,
+      "ancla": "c",
+      "tam": 72,
+      "k": "nota",
+      "dt": 20
+     },
+     {
+      "src": "g_maleta",
+      "x": 1600,
+      "y": 1000,
+      "w": 300,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 3077,
+   "fondoClip": [
+    {
+     "src": "airplane_cabin_passengers_seated_rows_3.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e13_anim",
+   "f0": 3077,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "guías de viaje 2026",
+   "pasos": [
+    4,
+    180,
+    409
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_bolso",
+      "x": 520,
+      "y": 1000,
+      "w": 380,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Gratis: 40 × 30 × 20 cm",
+      "x": 520,
+      "y": 320,
+      "ancla": "c",
+      "tam": 50,
+      "color": "verde",
+      "k": "chip"
+     },
+     {
+      "src": "g_maleta",
+      "x": 1300,
+      "y": 1000,
+      "w": 420,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     },
+     {
+      "t": "Prioridad: ≈ 6 a +30 €",
+      "x": 1300,
+      "y": 320,
+      "ancla": "c",
+      "tam": 50,
+      "color": "ambar",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "En la puerta: mucho más",
+      "x": 960,
+      "y": 600,
+      "tam": 60,
+      "color": "#FF5A4D",
+      "k": "sello",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 3583,
+   "fondoClip": [
+    {
+     "src": "hand_luggage_cabin_bag_airplane_14.mp4",
+     "desde": 0.0,
+     "rate": 0.457,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e14_anim",
+   "f0": 3583,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4,
+    65
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "LA MALETA",
+      "x": 960,
+      "y": 430,
+      "tam": 260,
+      "color": "#F1C933",
+      "k": "detras"
+     },
+     {
+      "src": "g_maleta",
+      "x": 960,
+      "y": 1040,
+      "w": 460,
+      "de": "aba",
+      "k": "im",
+      "dt": 10
+     },
+     {
+      "t": "…en el centro de una batalla",
+      "x": 960,
+      "y": 900,
+      "ancla": "c",
+      "tam": 72,
+      "k": "tit",
+      "p": 1
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 3705,
+   "fondoClip": [
+    {
+     "src": "hand_luggage_cabin_bag_airplane_14.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e15_capitulo",
+   "f0": 3705,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": null,
+   "pasos": [
+    4,
+    9
+   ],
+   "d": {
+    "num": "2",
+    "titulo": "La batalla *de la maleta*",
+    "sub": "Consumo, tribunales y Bruselas",
+    "el": "g_maleta",
+    "ew": 420,
+    "ex": 1500,
+    "ey": 1000,
+    "nx": 1330
+   },
+   "f1": 3892,
+   "fondoClip": [
+    {
+     "src": "courthouse_columns_facade_steps_53.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e16_anim",
+   "f0": 3892,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Ministerio de Consumo, 22-11-2024",
+   "pasos": [
+    4,
+    4,
+    108
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2024",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "cifra": "179 M€",
+      "pie": "a cinco aerolíneas",
+      "x": 560,
+      "y": 400,
+      "ancla": "c",
+      "tam": 200,
+      "color": "blanco",
+      "k": "dato"
+     },
+     {
+      "cifra": "107.775.777 €",
+      "pie": "a Ryanair",
+      "x": 1380,
+      "y": 400,
+      "ancla": "c",
+      "tam": 120,
+      "color": "rojo",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "Por cobrar el equipaje de mano",
+      "x": 960,
+      "y": 720,
+      "ancla": "c",
+      "tam": 56,
+      "color": "ambar",
+      "k": "chip",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 4075,
+   "fondoClip": [
+    {
+     "src": "courthouse_columns_facade_steps_53.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e17_anim",
+   "f0": 4075,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "El Debate, 29-1-2025",
+   "pasos": [
+    4,
+    32
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "RECURRIDA",
+      "x": 960,
+      "y": 330,
+      "tam": 100,
+      "color": "#F1C933",
+      "k": "sello"
+     },
+     {
+      "t": "«Loco comunista»",
+      "x": 600,
+      "y": 520,
+      "w": 900,
+      "tam": 110,
+      "k": "cita",
+      "p": 1
+     },
+     {
+      "t": "O'Leary, sobre el ministro Bustinduy",
+      "x": 604,
+      "y": 830,
+      "ancla": "i",
+      "tam": 30,
+      "k": "eti",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 4237,
+   "fondoClip": [
+    {
+     "src": "press_conference_microphones_podium_38.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e18_anim",
+   "f0": 4237,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Legal Today, 26-6-2025",
+   "pasos": [
+    4,
+    170
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2025",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "src": "g_mazo",
+      "x": 560,
+      "y": 1040,
+      "w": 560,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "TSJ de Madrid: multa suspendida",
+      "x": 1250,
+      "y": 360,
+      "ancla": "c",
+      "tam": 50,
+      "color": "azul",
+      "k": "chip"
+     },
+     {
+      "cifra": "≈ 110 M€",
+      "pie": "de aval",
+      "x": 1250,
+      "y": 620,
+      "ancla": "c",
+      "tam": 150,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "mientras, la maleta se cobra",
+      "x": 1250,
+      "y": 860,
+      "ancla": "c",
+      "tam": 66,
+      "k": "nota",
+      "p": 1,
+      "dt": 20
+     }
+    ]
+   },
+   "f1": 4550,
+   "fondoClip": [
+    {
+     "src": "courthouse_columns_facade_steps_53.mp4",
+     "desde": 0.0,
+     "rate": 0.768,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e19_anim",
+   "f0": 4550,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Economist & Jurist · Ara, octubre de 2025",
+   "pasos": [
+    4,
+    59,
+    306
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Comisión Europea",
+      "x": 960,
+      "y": 260,
+      "ancla": "c",
+      "tam": 60,
+      "color": "azul",
+      "k": "chip"
+     },
+     {
+      "t": "Procedimiento contra ESPAÑA",
+      "x": 960,
+      "y": 470,
+      "tam": 70,
+      "color": "#F1C933",
+      "k": "sello",
+      "p": 1
+     },
+     {
+      "t": "«los argumentos de Ryanair»",
+      "x": 960,
+      "y": 760,
+      "ancla": "c",
+      "tam": 76,
+      "k": "nota",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 4952,
+   "fondoClip": [
+    {
+     "src": "brussels_european_commission_building_35.mp4",
+     "desde": 0.0,
+     "rate": 0.492,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e20_anim",
+   "f0": 4952,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Audiencia Provincial de Madrid, vía Economist & Jurist",
+   "pasos": [
+    4,
+    102
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Sin sentencia de fondo",
+      "x": 960,
+      "y": 200,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "src": "g_maleta",
+      "x": 600,
+      "y": 1040,
+      "w": 420,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Pasajeros que reclamaron: devuelto",
+      "x": 1300,
+      "y": 620,
+      "ancla": "c",
+      "tam": 48,
+      "color": "verde",
+      "k": "chip",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 5207,
+   "fondoClip": [
+    {
+     "src": "airport_terminal_interior_5.mp4",
+     "desde": 0.0,
+     "rate": 0.708,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e21_anim",
+   "f0": 5207,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Ryanair, 18-5-2026",
+   "pasos": [
+    4,
+    34
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Italia",
+      "x": 600,
+      "y": 330,
+      "ancla": "c",
+      "tam": 70,
+      "color": "verde",
+      "k": "chip"
+     },
+     {
+      "cifra": "256 M€",
+      "pie": "autoridad de competencia",
+      "x": 1100,
+      "y": 500,
+      "ancla": "c",
+      "tam": 200,
+      "color": "blanco",
+      "k": "dato"
+     },
+     {
+      "t": "También recurrida",
+      "x": 1100,
+      "y": 780,
+      "tam": 60,
+      "color": "#F1C933",
+      "k": "sello",
+      "p": 1
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 5409,
+   "fondoClip": [
+    {
+     "src": "brussels_european_commission_building_35.mp4",
+     "desde": 0.0,
+     "rate": 0.944,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e22_capitulo",
+   "f0": 5409,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4,
+    7
+   ],
+   "d": {
+    "num": "3",
+    "titulo": "Gastar *menos que nadie*",
+    "sub": "Tres piezas",
+    "el": "g_avion",
+    "ew": 1000,
+    "ex": 1360,
+    "ey": 820,
+    "nx": 1320
+   },
+   "f1": 5548,
+   "fondoClip": [
+    {
+     "src": "ground_crew_working_aircraft_tarmac_57.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e23_anim",
+   "f0": 5548,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Ryanair, presentación a inversores (The Flight Club, 2025)",
+   "pasos": [
+    4,
+    151,
+    257
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Coste por pasajero sin combustible",
+      "x": 960,
+      "y": 110,
+      "ancla": "c",
+      "tam": 76,
+      "k": "tit"
+     },
+     {
+      "t": "34 €",
+      "x": 420,
+      "y": 940,
+      "alto": 160,
+      "pie": "Ryanair",
+      "color": "ambar",
+      "w": 260,
+      "tam": 90,
+      "k": "col"
+     },
+     {
+      "t": "52 €",
+      "x": 780,
+      "y": 940,
+      "alto": 245,
+      "pie": "Wizz",
+      "color": "humo",
+      "w": 260,
+      "tam": 90,
+      "k": "col"
+     },
+     {
+      "t": "79 €",
+      "x": 1140,
+      "y": 940,
+      "alto": 370,
+      "pie": "easyJet",
+      "color": "humo",
+      "w": 260,
+      "tam": 90,
+      "k": "col"
+     },
+     {
+      "t": "164 €",
+      "x": 1500,
+      "y": 940,
+      "alto": 600,
+      "pie": "Lufthansa",
+      "color": "humo",
+      "w": 260,
+      "tam": 90,
+      "k": "col",
+      "p": 1
+     },
+     {
+      "t": "Según la propia Ryanair",
+      "x": 960,
+      "y": 200,
+      "ancla": "c",
+      "tam": 30,
+      "k": "eti",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 5931,
+   "fondoClip": [
+    {
+     "src": "aerial_view_planes_parked_airport_19.mp4",
+     "desde": 0.0,
+     "rate": 0.734,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e24_anim",
+   "f0": 5931,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "1 AVIÓN",
+      "x": 960,
+      "y": 460,
+      "tam": 300,
+      "color": "#F1C933",
+      "k": "detras"
+     },
+     {
+      "t": "Primera pieza",
+      "x": 960,
+      "y": 860,
+      "ancla": "c",
+      "tam": 72,
+      "k": "tit"
+     }
+    ]
+   },
+   "f1": 6002,
+   "fondoClip": [
+    {
+     "src": "aerial_view_planes_parked_airport_19.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e25_anim",
+   "f0": 6002,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Ryanair, informe anual 2026",
+   "pasos": [
+    4,
+    160,
+    207,
+    251
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_avion",
+      "x": 330,
+      "y": 520,
+      "w": 400,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "src": "g_avion",
+      "x": 750,
+      "y": 580,
+      "w": 400,
+      "de": "aba",
+      "k": "im",
+      "dt": 5
+     },
+     {
+      "src": "g_avion",
+      "x": 1170,
+      "y": 520,
+      "w": 400,
+      "de": "aba",
+      "k": "im",
+      "dt": 10
+     },
+     {
+      "src": "g_avion",
+      "x": 1590,
+      "y": 580,
+      "w": 400,
+      "de": "aba",
+      "k": "im",
+      "dt": 15
+     },
+     {
+      "cifra": "+640",
+      "pie": "aviones, casi todos Boeing 737",
+      "x": 960,
+      "y": 200,
+      "ancla": "c",
+      "tam": 130,
+      "color": "ambar",
+      "k": "dato"
+     },
+     {
+      "t": "Mismos pilotos",
+      "x": 480,
+      "y": 820,
+      "ancla": "c",
+      "tam": 46,
+      "color": "azul",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Mismos mecánicos",
+      "x": 960,
+      "y": 880,
+      "ancla": "c",
+      "tam": 46,
+      "color": "azul",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "t": "Mismas piezas",
+      "x": 1440,
+      "y": 820,
+      "ancla": "c",
+      "tam": 46,
+      "color": "azul",
+      "k": "chip",
+      "p": 3
+     }
+    ]
+   },
+   "f1": 6323,
+   "fondoClip": [
+    {
+     "src": "airplanes_parked_row_apron_18.mp4",
+     "desde": 0.0,
+     "rate": 0.835,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e26_anim",
+   "f0": 6323,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Irish Times, 9-5-2023 · Ryanair, 2026",
+   "pasos": [
+    4,
+    52,
+    188,
+    346
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2023",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "cifra": "150 + 150",
+      "pie": "aviones nuevos, en firme y en opción",
+      "x": 800,
+      "y": 400,
+      "ancla": "c",
+      "tam": 170,
+      "color": "blanco",
+      "k": "dato"
+     },
+     {
+      "cifra": "+36.000 M€",
+      "pie": "a precio de catálogo",
+      "x": 800,
+      "y": 700,
+      "ancla": "c",
+      "tam": 150,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "Primeros 16: primavera de 2027",
+      "x": 1450,
+      "y": 330,
+      "ancla": "c",
+      "tam": 44,
+      "color": "azul",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "t": "+20 % asientos · −20 % combustible",
+      "x": 1450,
+      "y": 470,
+      "ancla": "c",
+      "tam": 40,
+      "color": "verde",
+      "k": "chip",
+      "p": 2,
+      "dt": 10
+     }
+    ]
+   },
+   "f1": 6922,
+   "fondoClip": [
+    {
+     "src": "airplane_hangar_maintenance_night_20.mp4",
+     "desde": 0.0,
+     "rate": 0.476,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e27_anim",
+   "f0": 6922,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_reloj",
+      "x": 960,
+      "y": 980,
+      "w": 520,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Segunda pieza: *el reloj*",
+      "x": 960,
+      "y": 160,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     }
+    ]
+   },
+   "f1": 6972,
+   "fondoClip": [
+    {
+     "src": "airport_runway_aerial_0.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e28_anim",
+   "f0": 6972,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Ryanair (objetivo publicado)",
+   "pasos": [
+    4,
+    48,
+    180
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "25:00",
+      "x": 960,
+      "y": 440,
+      "tam": 360,
+      "color": "#F1C933",
+      "k": "detras"
+     },
+     {
+      "t": "Aterriza, bajan, limpian, suben… y despega",
+      "x": 300,
+      "y": 820,
+      "tam": 56,
+      "k": "linea",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 7255,
+   "fondoClip": [
+    {
+     "src": "ground_crew_working_aircraft_tarmac_57.mp4",
+     "desde": 0.0,
+     "rate": 0.728,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e29_anim",
+   "f0": 7255,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Ryanair · AeroCorner",
+   "pasos": [
+    4,
+    143,
+    226,
+    391
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Sin bolsillos en los respaldos",
+      "x": 600,
+      "y": 300,
+      "ancla": "c",
+      "tam": 48,
+      "color": "humo",
+      "k": "chip"
+     },
+     {
+      "t": "Recogen mientras bajan",
+      "x": 1300,
+      "y": 420,
+      "ancla": "c",
+      "tam": 48,
+      "color": "humo",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Facturación: 60 min antes",
+      "x": 700,
+      "y": 560,
+      "ancla": "c",
+      "tam": 48,
+      "color": "ambar",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "t": "25 min",
+      "x": 1200,
+      "y": 960,
+      "alto": 200,
+      "pie": "Ryanair",
+      "color": "ambar",
+      "w": 260,
+      "tam": 80,
+      "k": "col",
+      "p": 3
+     },
+     {
+      "t": "45-60",
+      "x": 1560,
+      "y": 960,
+      "alto": 420,
+      "pie": "Tradicionales",
+      "color": "humo",
+      "w": 260,
+      "tam": 80,
+      "k": "col",
+      "p": 3,
+      "dt": 8
+     }
+    ]
+   },
+   "f1": 7739,
+   "fondoClip": [
+    {
+     "src": "passengers_boarding_stairs_plane_22.mp4",
+     "desde": 0.0,
+     "rate": 0.585,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e30_anim",
+   "f0": 7739,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4,
+    90
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "+1 vuelo",
+      "pie": "al día con el mismo avión",
+      "x": 960,
+      "y": 420,
+      "ancla": "c",
+      "tam": 230,
+      "color": "ambar",
+      "k": "dato"
+     },
+     {
+      "t": "casi todo beneficio",
+      "x": 960,
+      "y": 740,
+      "ancla": "c",
+      "tam": 84,
+      "k": "nota",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 7949,
+   "fondoClip": [
+    {
+     "src": "airplane_taking_off_sunset_departure_47.mp4",
+     "desde": 0.36,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e31_anim",
+   "f0": 7949,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_avion",
+      "x": 1400,
+      "y": 800,
+      "w": 700,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Tercera pieza: *los aeropuertos*",
+      "x": 120,
+      "y": 300,
+      "ancla": "i",
+      "tam": 84,
+      "max": 1000,
+      "k": "tit"
+     }
+    ]
+   },
+   "f1": 8008,
+   "fondoClip": [
+    {
+     "src": "small_regional_airport_terminal_44.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e32_anim",
+   "f0": 8008,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4,
+    129,
+    242
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Tasas más bajas",
+      "x": 640,
+      "y": 330,
+      "ancla": "c",
+      "tam": 56,
+      "color": "verde",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Menos esperas",
+      "x": 1240,
+      "y": 450,
+      "ancla": "c",
+      "tam": 56,
+      "color": "verde",
+      "k": "chip",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "Descuentos para atraerla",
+      "x": 900,
+      "y": 600,
+      "ancla": "c",
+      "tam": 56,
+      "color": "ambar",
+      "k": "chip",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 8315,
+   "fondoClip": [
+    {
+     "src": "small_regional_airport_terminal_44.mp4",
+     "desde": 0.0,
+     "rate": 0.906,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e33_anim",
+   "f0": 8315,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Tribunal de Primera Instancia de la UE, T-196/04",
+   "pasos": [
+    4,
+    59,
+    217
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2004",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Charleroi",
+      "x": 700,
+      "y": 330,
+      "ancla": "c",
+      "tam": 70,
+      "color": "azul",
+      "k": "chip"
+     },
+     {
+      "cifra": "≈ 4 M€",
+      "pie": "a devolver, dijo Bruselas",
+      "x": 700,
+      "y": 600,
+      "ancla": "c",
+      "tam": 150,
+      "color": "blanco",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "2008",
+      "x": 1250,
+      "y": 420,
+      "k": "hoja"
+     },
+     {
+      "t": "Decisión anulada",
+      "x": 1450,
+      "y": 640,
+      "tam": 64,
+      "color": "#2BE38A",
+      "k": "sello",
+      "p": 2
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 8631,
+   "fondoClip": [
+    {
+     "src": "brussels_european_commission_building_35.mp4",
+     "desde": 0.0,
+     "rate": 0.62,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e34_capitulo",
+   "f0": 8631,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": null,
+   "pasos": [
+    4,
+    9
+   ],
+   "d": {
+    "num": "4",
+    "titulo": "La guerra *con Aena*",
+    "sub": "Tasas y plazas",
+    "el": "g_avion",
+    "ew": 900,
+    "ex": 1380,
+    "ey": 820,
+    "nx": 1320
+   },
+   "f1": 8795,
+   "fondoClip": [
+    {
+     "src": "air_traffic_control_tower_7.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e35_anim",
+   "f0": 8795,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Aviation Week · Motorpasión",
+   "pasos": [
+    4,
+    132
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "+6,6 %",
+      "pie": "tasas de Aena para 2026",
+      "x": 600,
+      "y": 420,
+      "ancla": "c",
+      "tam": 220,
+      "color": "rojo",
+      "k": "dato"
+     },
+     {
+      "cifra": "≈ 0,68 €",
+      "pie": "por pasajero",
+      "x": 1350,
+      "y": 420,
+      "ancla": "c",
+      "tam": 170,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 8986,
+   "fondoClip": [
+    {
+     "src": "air_traffic_control_tower_7.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e36_anim",
+   "f0": 8986,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Euronews · Ryanair, 2025",
+   "pasos": [
+    4,
+    42,
+    124,
+    217
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 300,
+      "y": 220,
+      "filas": [
+       {
+        "c": [
+         "SANTIAGO",
+         "CERRADA"
+        ]
+       },
+       {
+        "c": [
+         "VIGO",
+         "CANCELADO"
+        ]
+       },
+       {
+        "c": [
+         "TENERIFE N",
+         "CANCELADO"
+        ]
+       },
+       {
+        "c": [
+         "ASTURIAS",
+         "CANCELADO"
+        ],
+        "p": 3
+       }
+      ],
+      "cab": [
+       "AEROPUERTO",
+       "ESTADO"
+      ],
+      "anchos": [
+       420,
+       420
+      ],
+      "tam": 52,
+      "color": "#FF6A5C",
+      "k": "panel"
+     },
+     {
+      "cifra": "−1 M",
+      "pie": "plazas, invierno",
+      "x": 1520,
+      "y": 420,
+      "ancla": "c",
+      "tam": 150,
+      "color": "rojo",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "−1,2 M",
+      "pie": "plazas, verano 2026",
+      "x": 1520,
+      "y": 760,
+      "ancla": "c",
+      "tam": 150,
+      "color": "rojo",
+      "k": "dato",
+      "p": 3
+     }
+    ]
+   },
+   "f1": 9332,
+   "fondoClip": [
+    {
+     "src": "empty_airport_gate_no_passengers_45.mp4",
+     "desde": 0.0,
+     "rate": 0.809,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e37_anim",
+   "f0": 9332,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Aena · Ryanair · Forbes",
+   "pasos": [
+    4,
+    34,
+    193
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "«chantaje»",
+      "x": 520,
+      "y": 300,
+      "ancla": "c",
+      "tam": 110,
+      "color": "#FF5A4D",
+      "k": "nota"
+     },
+     {
+      "t": "«Que baje las tasas en los aeropuertos medio vacíos»",
+      "x": 260,
+      "y": 480,
+      "w": 1400,
+      "tam": 62,
+      "k": "cita",
+      "p": 1
+     },
+     {
+      "t": "Aena: tasas entre las más bajas de Europa",
+      "x": 960,
+      "y": 820,
+      "ancla": "c",
+      "tam": 48,
+      "color": "azul",
+      "k": "chip",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 9694,
+   "fondoClip": [
+    {
+     "src": "press_conference_microphones_podium_38.mp4",
+     "desde": 0.0,
+     "rate": 0.729,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e38_anim",
+   "f0": 9694,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Ara, 2026",
+   "pasos": [
+    4,
+    60
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2026",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "−11 %",
+      "x": 600,
+      "y": 900,
+      "alto": 360,
+      "pie": "Girona",
+      "color": "rojo",
+      "w": 280,
+      "tam": 90,
+      "k": "col",
+      "p": 1
+     },
+     {
+      "t": "+6 %",
+      "x": 1000,
+      "y": 900,
+      "alto": 200,
+      "pie": "Reus",
+      "color": "verde",
+      "w": 280,
+      "tam": 90,
+      "k": "col",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "+2 %",
+      "x": 1400,
+      "y": 900,
+      "alto": 120,
+      "pie": "Barcelona",
+      "color": "verde",
+      "w": 280,
+      "tam": 90,
+      "k": "col",
+      "p": 1,
+      "dt": 12
+     }
+    ]
+   },
+   "f1": 9891,
+   "fondoClip": [
+    {
+     "src": "small_regional_airport_terminal_44.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e39_anim",
+   "f0": 9891,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "El Debate · Aena vía Merca2",
+   "pasos": [
+    4,
+    24,
+    138,
+    271
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "−31 %",
+      "pie": "viajeros previstos en Santiago",
+      "x": 560,
+      "y": 380,
+      "ancla": "c",
+      "tam": 170,
+      "color": "rojo",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "≈ 67 M",
+      "pie": "pasajeros en España, 2025",
+      "x": 1380,
+      "y": 380,
+      "ancla": "c",
+      "tam": 170,
+      "color": "ambar",
+      "k": "dato",
+      "p": 3
+     },
+     {
+      "t": "Ganó pasajeros",
+      "x": 1380,
+      "y": 700,
+      "tam": 64,
+      "color": "#2BE38A",
+      "k": "sello",
+      "p": 3,
+      "dt": 12
+     }
+    ]
+   },
+   "f1": 10239,
+   "fondoClip": [
+    {
+     "src": "airport_terminal_interior_5.mp4",
+     "desde": 0.0,
+     "rate": 0.527,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e40_anim",
+   "f0": 10239,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": null,
+   "pasos": [
+    4,
+    100
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Madrid · Barcelona · Málaga · Palma",
+      "x": 300,
+      "y": 360,
+      "tam": 60,
+      "k": "linea"
+     },
+     {
+      "t": "Italia · Marruecos · Croacia",
+      "x": 300,
+      "y": 520,
+      "tam": 60,
+      "k": "linea",
+      "p": 1
+     },
+     {
+      "src": "g_avion",
+      "x": 1500,
+      "y": 900,
+      "w": 700,
+      "de": "der",
+      "k": "im",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 10421,
+   "fondoClip": [
+    {
+     "src": "commercial_airliner_flying_sky_clouds_50.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e41_anim",
+   "f0": 10421,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Aena vía Merca2",
+   "pasos": [
+    4,
+    122
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "1 de cada 5",
+      "pie": "pasajeros de los aeropuertos españoles",
+      "x": 960,
+      "y": 420,
+      "ancla": "c",
+      "tam": 220,
+      "color": "ambar",
+      "k": "dato"
+     },
+     {
+      "t": "si le subes el precio, se va al de al lado",
+      "x": 960,
+      "y": 760,
+      "ancla": "c",
+      "tam": 72,
+      "k": "nota",
+      "p": 1
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 10635,
+   "fondoClip": [
+    {
+     "src": "aerial_view_planes_parked_airport_19.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e42_capitulo",
+   "f0": 10635,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": null,
+   "pasos": [
+    4,
+    8
+   ],
+   "d": {
+    "num": "5",
+    "titulo": "El punto *débil*",
+    "sub": "El combustible",
+    "el": "g_barril",
+    "ew": 420,
+    "ex": 1500,
+    "ey": 1000,
+    "nx": 1330
+   },
+   "f1": 10789,
+   "fondoClip": [
+    {
+     "src": "oil_refinery_fuel_storage_tanks_32.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e43_anim",
+   "f0": 10789,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Ryanair, 2026",
+   "pasos": [
+    4,
+    109,
+    217
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_barril",
+      "x": 520,
+      "y": 1000,
+      "w": 340,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "src": "g_barril",
+      "x": 820,
+      "y": 1000,
+      "w": 340,
+      "de": "aba",
+      "k": "im",
+      "dt": 4
+     },
+     {
+      "src": "g_barril",
+      "x": 1120,
+      "y": 1000,
+      "w": 340,
+      "de": "aba",
+      "k": "im",
+      "dt": 8
+     },
+     {
+      "src": "g_barril",
+      "x": 1420,
+      "y": 1000,
+      "w": 340,
+      "de": "aba",
+      "luz": 1.2,
+      "k": "im",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "x": 260,
+      "y": 300,
+      "w": 1400,
+      "partes": [
+       {
+        "v": 80,
+        "t": "80 % cubierto a ≈ 67 $/barril",
+        "color": "azul"
+       },
+       {
+        "v": 20,
+        "t": "20 % al día",
+        "color": "rojo"
+       }
+      ],
+      "k": "reparto",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 11067,
+   "fondoClip": [
+    {
+     "src": "aircraft_refueling_fuel_truck_28.mp4",
+     "desde": 0.0,
+     "rate": 0.996,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e44_anim",
+   "f0": 11067,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Ryanair, 2-11-2026",
+   "pasos": [
+    4,
+    123
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Oriente Medio",
+      "x": 960,
+      "y": 280,
+      "ancla": "c",
+      "tam": 60,
+      "color": "rojo",
+      "k": "chip"
+     },
+     {
+      "cifra": "−15 %",
+      "pie": "beneficio del semestre: 2.150 M€",
+      "x": 960,
+      "y": 520,
+      "ancla": "c",
+      "tam": 230,
+      "color": "rojo",
+      "k": "dato",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 11367,
+   "fondoClip": [
+    {
+     "src": "oil_refinery_fuel_storage_tanks_32.mp4",
+     "desde": 0.0,
+     "rate": 0.926,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e45_anim",
+   "f0": 11367,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Ryanair, 2-11-2026",
+   "pasos": [
+    4,
+    122
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "+2.000 M€",
+      "pie": "más en combustible el año que viene",
+      "x": 960,
+      "y": 380,
+      "ancla": "c",
+      "tam": 200,
+      "color": "rojo",
+      "k": "dato"
+     },
+     {
+      "t": "«No tenemos ninguna visibilidad del último trimestre»",
+      "x": 260,
+      "y": 640,
+      "w": 1400,
+      "tam": 58,
+      "k": "cita",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 11611,
+   "fondoClip": [
+    {
+     "src": "stock_exchange_trading_floor_screens_31.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e46_anim",
+   "f0": 11611,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Ryanair, 2-11-2026",
+   "pasos": [
+    4,
+    63,
+    142
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "800 M€",
+      "pie": "recompra de acciones",
+      "x": 640,
+      "y": 420,
+      "ancla": "c",
+      "tam": 170,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "+300 M",
+      "pie": "pasajeros al año, objetivo",
+      "x": 1300,
+      "y": 420,
+      "ancla": "c",
+      "tam": 170,
+      "color": "blanco",
+      "k": "dato",
+      "p": 2
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 11849,
+   "fondoClip": [
+    {
+     "src": "stock_exchange_trading_floor_screens_31.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e47_anim",
+   "f0": 11849,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 380,
+      "y": 380,
+      "filas": [
+       {
+        "c": [
+         "FR 0010",
+         "DUBLIN",
+         "10 EUR"
+        ]
+       }
+      ],
+      "cab": [
+       "VUELO",
+       "DESTINO",
+       "PRECIO"
+      ],
+      "anchos": [
+       260,
+       420,
+       260
+      ],
+      "tam": 58,
+      "k": "panel"
+     },
+     {
+      "t": "¿Cómo gana dinero con esto?",
+      "x": 960,
+      "y": 200,
+      "ancla": "c",
+      "tam": 84,
+      "k": "tit"
+     }
+    ]
+   },
+   "f1": 11949,
+   "fondoClip": [
+    {
+     "src": "airport_terminal_interior_5.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e48_anim",
+   "f0": 11949,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": null,
+   "pasos": [
+    4,
+    40,
+    81,
+    174
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "10 € es un anzuelo: la media es 5 veces más",
+      "x": 300,
+      "y": 300,
+      "tam": 54,
+      "k": "linea",
+      "p": 1
+     },
+     {
+      "t": "Casi 1 de cada 3 € no es el billete",
+      "x": 300,
+      "y": 440,
+      "tam": 54,
+      "k": "linea",
+      "p": 2
+     },
+     {
+      "t": "Un avión, 25 minutos, y libertad para irse",
+      "x": 300,
+      "y": 580,
+      "tam": 54,
+      "k": "linea",
+      "p": 3
+     },
+     {
+      "src": "g_maleta",
+      "x": 1620,
+      "y": 1000,
+      "w": 300,
+      "de": "aba",
+      "k": "im",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 12298,
+   "fondoClip": [
+    {
+     "src": "airplane_cabin_passengers_seated_rows_3.mp4",
+     "desde": 0.0,
+     "rate": 0.801,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e49_anim",
+   "f0": 12298,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": null,
+   "pasos": [
+    4,
+    81
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2016",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "«volarás gratis»",
+      "x": 760,
+      "y": 380,
+      "ancla": "c",
+      "tam": 110,
+      "k": "nota"
+     },
+     {
+      "t": "El billete casi da igual",
+      "x": 1100,
+      "y": 720,
+      "tam": 70,
+      "color": "#F1C933",
+      "k": "sello",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 12465,
+   "fondoClip": [
+    {
+     "src": "commercial_airliner_flying_sky_clouds_50.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e50_anim",
+   "f0": 12465,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": null,
+   "pasos": [
+    4,
+    42,
+    69
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 560,
+      "y": 260,
+      "lineas": [
+       {
+        "t": "Asiento",
+        "v": [
+         "10 €"
+        ]
+       },
+       {
+        "t": "Maleta",
+        "v": [
+         "40 €"
+        ],
+        "p": 2
+       },
+       {
+        "t": "Prioridad",
+        "v": [
+         "8 €"
+        ],
+        "p": 2,
+        "dt": 8
+       },
+       {
+        "t": "Asiento elegido",
+        "v": [
+         "12 €"
+        ],
+        "p": 2,
+        "dt": 16
+       }
+      ],
+      "titulo": "BOARDING PASS",
+      "w": 800,
+      "tam": 44,
+      "rot": -1.5,
+      "k": "ticket"
+     }
+    ]
+   },
+   "f1": 12572,
+   "fondoClip": [
+    {
+     "src": "passengers_boarding_stairs_plane_22.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e51_anim",
+   "f0": 12572,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": null,
+   "pasos": [
+    4,
+    103
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_maleta",
+      "x": 960,
+      "y": 1000,
+      "w": 520,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "No mires el precio. *Mira la maleta*",
+      "x": 960,
+      "y": 180,
+      "ancla": "c",
+      "tam": 86,
+      "k": "tit",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 12771,
+   "fondoClip": [
+    {
+     "src": "hand_luggage_cabin_bag_airplane_14.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  }
+ ],
+ "tiempos_reales": true,
+ "medios": {
+  "press_conference_microphones_podium_38.mp4": "parallax2/proyecto/stock_aerolinea/press_conference_microphones_podium_38.mp4",
+  "airplane_cabin_passengers_seated_rows_3.mp4": "parallax2/proyecto/stock_aerolinea/airplane_cabin_passengers_seated_rows_3.mp4",
+  "airport_terminal_interior_5.mp4": "parallax2/proyecto/stock_aeropuerto/airport_terminal_interior_5.mp4",
+  "airplane_taking_off_sunset_departure_47.mp4": "parallax2/proyecto/stock_aerolinea/airplane_taking_off_sunset_departure_47.mp4",
+  "commercial_airliner_flying_sky_clouds_50.mp4": "parallax2/proyecto/stock_aerolinea/commercial_airliner_flying_sky_clouds_50.mp4",
+  "aerial_view_planes_parked_airport_19.mp4": "parallax2/proyecto/stock_aerolinea/aerial_view_planes_parked_airport_19.mp4",
+  "hand_luggage_cabin_bag_airplane_14.mp4": "parallax2/proyecto/stock_aerolinea/hand_luggage_cabin_bag_airplane_14.mp4",
+  "calculator_spreadsheet_finance_desk_30.mp4": "parallax2/proyecto/stock_aerolinea/calculator_spreadsheet_finance_desk_30.mp4",
+  "courthouse_columns_facade_steps_53.mp4": "parallax2/proyecto/stock_aerolinea/courthouse_columns_facade_steps_53.mp4",
+  "brussels_european_commission_building_35.mp4": "parallax2/proyecto/stock_aerolinea/brussels_european_commission_building_35.mp4",
+  "ground_crew_working_aircraft_tarmac_57.mp4": "parallax2/proyecto/stock_aerolinea/ground_crew_working_aircraft_tarmac_57.mp4",
+  "airplanes_parked_row_apron_18.mp4": "parallax2/proyecto/stock_aerolinea/airplanes_parked_row_apron_18.mp4",
+  "airplane_hangar_maintenance_night_20.mp4": "parallax2/proyecto/stock_aerolinea/airplane_hangar_maintenance_night_20.mp4",
+  "airport_runway_aerial_0.mp4": "parallax2/proyecto/stock_aeropuerto/airport_runway_aerial_0.mp4",
+  "passengers_boarding_stairs_plane_22.mp4": "parallax2/proyecto/stock_aerolinea/passengers_boarding_stairs_plane_22.mp4",
+  "small_regional_airport_terminal_44.mp4": "parallax2/proyecto/stock_aerolinea/small_regional_airport_terminal_44.mp4",
+  "air_traffic_control_tower_7.mp4": "parallax2/proyecto/stock_aeropuerto/air_traffic_control_tower_7.mp4",
+  "empty_airport_gate_no_passengers_45.mp4": "parallax2/proyecto/stock_aerolinea/empty_airport_gate_no_passengers_45.mp4",
+  "oil_refinery_fuel_storage_tanks_32.mp4": "parallax2/proyecto/stock_aerolinea/oil_refinery_fuel_storage_tanks_32.mp4",
+  "aircraft_refueling_fuel_truck_28.mp4": "parallax2/proyecto/stock_aeropuerto/aircraft_refueling_fuel_truck_28.mp4",
+  "stock_exchange_trading_floor_screens_31.mp4": "parallax2/proyecto/stock_aerolinea/stock_exchange_trading_floor_screens_31.mp4",
+  "grano.jpg": "vox/media/comun/grano.jpg",
+  "plato_0.jpg": "vox/media/comun/plato_0.jpg",
+  "plato_1.jpg": "vox/media/comun/plato_1.jpg",
+  "plato_2.jpg": "vox/media/comun/plato_2.jpg",
+  "plato_3.jpg": "vox/media/comun/plato_3.jpg",
+  "plato_4.jpg": "vox/media/comun/plato_4.jpg",
+  "plato_5.jpg": "vox/media/comun/plato_5.jpg",
+  "g_avion.webp": "vox/media/ryanair/g_avion.webp",
+  "g_balanza.webp": "vox/media/ryanair/g_balanza.webp",
+  "g_barril.webp": "vox/media/ryanair/g_barril.webp",
+  "g_bolso.webp": "vox/media/ryanair/g_bolso.webp",
+  "g_clientes.webp": "vox/media/ryanair/g_clientes.webp",
+  "g_escritura.webp": "vox/media/ryanair/g_escritura.webp",
+  "g_fajos.webp": "vox/media/ryanair/g_fajos.webp",
+  "g_maleta.webp": "vox/media/ryanair/g_maleta.webp",
+  "g_mazo.webp": "vox/media/ryanair/g_mazo.webp",
+  "g_monedas.webp": "vox/media/ryanair/g_monedas.webp",
+  "g_portatil.webp": "vox/media/ryanair/g_portatil.webp",
+  "g_reloj.webp": "vox/media/ryanair/g_reloj.webp"
+ },
+ "tema": "ryanair",
+ "piel": "anim"
+}

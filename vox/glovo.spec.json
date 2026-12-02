@@ -1,0 +1,3432 @@
+{
+ "fps": 25,
+ "total": 12427,
+ "marca": {
+  "nombre": "GLOVO",
+  "color": "#00A082",
+  "claro": "#FFF4D6",
+  "oscuro": "#06291F",
+  "acento": "#FFC244",
+  "estilo": {
+   "nombre": "reparto",
+   "fuentes": {
+    "M Serif": "Baloo2-ExtraBold.ttf",
+    "M Black": "Baloo2-ExtraBold.ttf"
+   },
+   "entrada": "elastico",
+   "camaras": [
+    "paneo",
+    "empuje",
+    "grua"
+   ],
+   "cortes": [
+    "whip",
+    "giro",
+    "whip"
+   ],
+   "fondo": "rejilla",
+   "resalta": "marcador",
+   "tinta": "#FFC244",
+   "cartela": "franja",
+   "trans": "barrido",
+   "colores": [
+    "#FFC244",
+    "#00A082",
+    "#0B0C10"
+   ],
+   "grano": 0.1
+  }
+ },
+ "escenas": [
+  {
+   "id": "e00_anim",
+   "f0": 0,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    0,
+    40,
+    117
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "pts": [
+       [
+        260,
+        860
+       ],
+       [
+        640,
+        860
+       ],
+       [
+        640,
+        470
+       ],
+       [
+        1180,
+        470
+       ],
+       [
+        1180,
+        300
+       ],
+       [
+        1560,
+        300
+       ]
+      ],
+      "color": "#FFC244",
+      "dur": 90,
+      "k": "ruta"
+     },
+     {
+      "src": "g_repartidor",
+      "x": 1560,
+      "y": 1000,
+      "w": 520,
+      "de": "der",
+      "k": "im",
+      "p": 1
+     },
+     {
+      "t": "*20 €* de hamburguesa",
+      "x": 120,
+      "y": 140,
+      "ancla": "i",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "t": "¿el negocio perfecto?",
+      "x": 520,
+      "y": 300,
+      "ancla": "c",
+      "tam": 84,
+      "k": "nota",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 155,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e01_anim",
+   "f0": 155,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Glovo, mayo de 2025 · Delivery Hero, agosto de 2025",
+   "pasos": [
+    4,
+    100,
+    227
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "+1.000 M",
+      "pie": "de pedidos desde Barcelona, 2015",
+      "x": 960,
+      "y": 330,
+      "ancla": "c",
+      "tam": 230,
+      "color": "ambar",
+      "desde": 0,
+      "k": "dato"
+     },
+     {
+      "src": "g_escritura",
+      "x": 520,
+      "y": 1070,
+      "w": 600,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     },
+     {
+      "t": "«Incertidumbre significativa»",
+      "x": 1250,
+      "y": 700,
+      "tam": 62,
+      "color": "#FF5A4D",
+      "k": "sello",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 473,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.0,
+     "rate": 0.876,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e02_anim",
+   "f0": 473,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    35
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "1.000 M",
+      "x": 960,
+      "y": 430,
+      "tam": 330,
+      "color": "#FFC244",
+      "k": "detras"
+     },
+     {
+      "t": "…y dudas sobre si puede *seguir existiendo*",
+      "x": 960,
+      "y": 880,
+      "ancla": "c",
+      "tam": 78,
+      "k": "tit",
+      "p": 1
+     }
+    ],
+    "luz": 0.4
+   },
+   "f1": 567,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e03_anim",
+   "f0": 567,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    68,
+    114
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_mochila",
+      "x": 960,
+      "y": 1040,
+      "w": 640,
+      "de": "aba",
+      "k": "im",
+      "p": 2
+     },
+     {
+      "t": "¿Cómo se pierde dinero con algo que *todos usan*?",
+      "x": 960,
+      "y": 140,
+      "ancla": "c",
+      "tam": 76,
+      "k": "tit"
+     },
+     {
+      "t": "¿Y por qué sigue repartiendo?",
+      "x": 960,
+      "y": 290,
+      "ancla": "c",
+      "tam": 50,
+      "color": "verde",
+      "k": "chip",
+      "p": 1
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 779,
+   "fondoClip": [
+    {
+     "src": "aerial_roundabout_city_traffic_152.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e04_capitulo",
+   "f0": 779,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4,
+    9
+   ],
+   "d": {
+    "num": "1",
+    "titulo": "Abre *la bolsa*",
+    "sub": "La cuenta de un pedido",
+    "el": "g_mochila",
+    "ew": 640,
+    "ex": 1500,
+    "ey": 1020,
+    "nx": 1360
+   },
+   "f1": 812,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e05_anim",
+   "f0": 812,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "Blogs de hostelería (Qamarero)",
+   "pasos": [
+    4,
+    52,
+    129,
+    228
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Tu pedido: *20 €*",
+      "x": 960,
+      "y": 120,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "x": 260,
+      "y": 330,
+      "w": 1400,
+      "partes": [
+       {
+        "v": 70,
+        "t": "Restaurante",
+        "color": "humo"
+       },
+       {
+        "v": 30,
+        "t": "Glovo ≈ 30 %",
+        "color": "ambar"
+       }
+      ],
+      "k": "reparto",
+      "p": 2
+     },
+     {
+      "t": "Comisión con reparto, según los hosteleros (hasta un 35 %)",
+      "x": 960,
+      "y": 470,
+      "ancla": "c",
+      "tam": 30,
+      "k": "eti",
+      "p": 3
+     },
+     {
+      "src": "g_paquete",
+      "x": 960,
+      "y": 1060,
+      "w": 420,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     }
+    ],
+    "luz": 0.45
+   },
+   "f1": 1098,
+   "fondoClip": [
+    {
+     "src": "woman_card_payment_contactless_104.mp4",
+     "desde": 0.0,
+     "rate": 0.969,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e06_anim",
+   "f0": 1098,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "ejemplo nuestro",
+   "pasos": [
+    4,
+    30,
+    241
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 410,
+      "y": 170,
+      "lineas": [
+       {
+        "t": "Comisión 30 %",
+        "v": [
+         "6,00 €"
+        ],
+        "p": 0
+       },
+       {
+        "t": "Tarifa de servicio",
+        "v": [
+         "≈ 1,50 €"
+        ],
+        "p": 1
+       },
+       {
+        "t": "Envío",
+        "v": [
+         "≈ 1,50 €"
+        ],
+        "p": 2
+       }
+      ],
+      "titulo": "TU PEDIDO",
+      "total": {
+       "t": "Glovo ingresa",
+       "v": [
+        "≈ 8-9 €"
+       ],
+       "p": 2,
+       "dt": 20
+      },
+      "w": 1100,
+      "tam": 54,
+      "oscuro": true,
+      "borde": "#FFC244",
+      "rot": -1,
+      "k": "ticket"
+     }
+    ]
+   },
+   "f1": 1396,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.0,
+     "rate": 0.932,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e07_anim",
+   "f0": 1396,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4,
+    86
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "≈ 8-9 €",
+      "pie": "por un pedido de 20 €",
+      "x": 960,
+      "y": 420,
+      "ancla": "c",
+      "tam": 260,
+      "color": "ambar",
+      "k": "dato"
+     },
+     {
+      "t": "Ejemplo nuestro, no dato de Glovo",
+      "x": 960,
+      "y": 760,
+      "tam": 52,
+      "color": "#FFC244",
+      "k": "sello",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 1593,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e08_anim",
+   "f0": 1593,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4,
+    86
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_repartidor",
+      "x": 640,
+      "y": 1040,
+      "w": 760,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Hay que pagar *al de la moto*",
+      "x": 1120,
+      "y": 300,
+      "ancla": "i",
+      "tam": 80,
+      "max": 760,
+      "k": "tit"
+     },
+     {
+      "t": "el centro de todo",
+      "x": 1400,
+      "y": 620,
+      "ancla": "c",
+      "tam": 84,
+      "k": "nota",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 1746,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e09_anim",
+   "f0": 1746,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "Fairwork · Merca2, 2025",
+   "pasos": [
+    4,
+    109,
+    216
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2025",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Repartidores *asalariados*",
+      "x": 330,
+      "y": 160,
+      "ancla": "i",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "cifra": "9,26 €",
+      "pie": "la hora, convenio de mensajería",
+      "x": 600,
+      "y": 520,
+      "ancla": "c",
+      "tam": 200,
+      "color": "blanco",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "x0": 900,
+      "y0": 520,
+      "x1": 1100,
+      "y1": 520,
+      "k": "flecha",
+      "p": 2
+     },
+     {
+      "cifra": "≈ 12,2 €",
+      "pie": "con Seguridad Social",
+      "x": 1400,
+      "y": 520,
+      "ancla": "c",
+      "tam": 200,
+      "color": "ambar",
+      "k": "dato",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 2101,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.0,
+     "rate": 0.789,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e10_anim",
+   "f0": 2101,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4,
+    129
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Una hora con *2,5 pedidos*",
+      "x": 960,
+      "y": 120,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "x": 560,
+      "y": 330,
+      "v": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0.95,
+       0.95,
+       0.95,
+       0.95,
+       0.95
+      ],
+      "cols": 5,
+      "s": 150,
+      "color": "#2BE38A",
+      "g": 20,
+      "k": "calendario"
+     },
+     {
+      "cifra": "≈ 5 €",
+      "pie": "por pedido",
+      "x": 1500,
+      "y": 520,
+      "ancla": "c",
+      "tam": 230,
+      "color": "verde",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "Sale a cuenta",
+      "x": 1500,
+      "y": 820,
+      "tam": 60,
+      "color": "#2BE38A",
+      "k": "sello",
+      "p": 1,
+      "dt": 10
+     }
+    ]
+   },
+   "f1": 2257,
+   "fondoClip": [
+    {
+     "src": "aerial_roundabout_city_traffic_152.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e11_anim",
+   "f0": 2257,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4,
+    101
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Una hora con *1 pedido*",
+      "x": 960,
+      "y": 120,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "x": 560,
+      "y": 330,
+      "v": [
+       1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1,
+       -1
+      ],
+      "cols": 5,
+      "s": 150,
+      "color": "#FF5A4D",
+      "g": 20,
+      "k": "calendario"
+     },
+     {
+      "cifra": "> 12 €",
+      "pie": "por pedido",
+      "x": 1500,
+      "y": 520,
+      "ancla": "c",
+      "tam": 230,
+      "color": "rojo",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "Ya no sale",
+      "x": 1500,
+      "y": 820,
+      "tam": 60,
+      "color": "#FF5A4D",
+      "k": "sello",
+      "p": 1,
+      "dt": 10
+     }
+    ]
+   },
+   "f1": 2382,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e12_anim",
+   "f0": 2382,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Cobro con tarjeta",
+      "x": 420,
+      "y": 300,
+      "tam": 58,
+      "k": "linea"
+     },
+     {
+      "t": "Descuentos",
+      "x": 420,
+      "y": 420,
+      "tam": 58,
+      "k": "linea",
+      "dt": 10
+     },
+     {
+      "t": "Atención al cliente",
+      "x": 420,
+      "y": 540,
+      "tam": 58,
+      "k": "linea",
+      "dt": 20
+     },
+     {
+      "t": "Tecnología",
+      "x": 420,
+      "y": 660,
+      "tam": 58,
+      "k": "linea",
+      "dt": 30
+     },
+     {
+      "t": "Publicidad",
+      "x": 420,
+      "y": 780,
+      "tam": 58,
+      "k": "linea",
+      "dt": 40
+     },
+     {
+      "t": "y todavía falta esto",
+      "x": 1400,
+      "y": 300,
+      "ancla": "c",
+      "tam": 76,
+      "k": "nota",
+      "dt": 50
+     }
+    ]
+   },
+   "f1": 2544,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e13_anim",
+   "f0": 2544,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": "ilustración",
+   "pasos": [
+    4,
+    81
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Las 24 horas de un repartidor",
+      "x": 960,
+      "y": 110,
+      "ancla": "c",
+      "tam": 80,
+      "k": "tit"
+     },
+     {
+      "x": 240,
+      "y": 300,
+      "v": [
+       1,
+       1,
+       1,
+       0.9,
+       0.2,
+       -1,
+       -1,
+       0.3,
+       1,
+       1,
+       1,
+       1,
+       0.9,
+       0.4,
+       -1,
+       -1,
+       -1,
+       0.2,
+       0.8,
+       1,
+       1,
+       1,
+       0.6,
+       -1
+      ],
+      "cols": 12,
+      "s": 110,
+      "color": "#FFC244",
+      "g": 14,
+      "k": "calendario"
+     },
+     {
+      "src": "g_reloj",
+      "x": 1700,
+      "y": 1060,
+      "w": 260,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Hueco = hora parada, sin pedidos",
+      "x": 960,
+      "y": 620,
+      "ancla": "c",
+      "tam": 30,
+      "k": "eti"
+     },
+     {
+      "t": "cada hueco, alguien lo paga",
+      "x": 960,
+      "y": 820,
+      "ancla": "c",
+      "tam": 88,
+      "k": "nota",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 2712,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e14_anim",
+   "f0": 2712,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "1",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "¿QUIÉN?",
+      "x": 960,
+      "y": 470,
+      "tam": 360,
+      "color": "#FFC244",
+      "k": "detras"
+     },
+     {
+      "t": "Durante años, *no era Glovo*",
+      "x": 960,
+      "y": 880,
+      "ancla": "c",
+      "tam": 84,
+      "k": "tit"
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 2780,
+   "fondoClip": [
+    {
+     "src": "aerial_roundabout_city_traffic_152.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e15_capitulo",
+   "f0": 2780,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": null,
+   "pasos": [
+    4,
+    9
+   ],
+   "d": {
+    "num": "2",
+    "titulo": "La hora *que no pagaba nadie*",
+    "sub": "2015-2025",
+    "el": "g_moto",
+    "ew": 720,
+    "ex": 1440,
+    "ey": 1030,
+    "nx": 1380
+   },
+   "f1": 2839,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e16_anim",
+   "f0": 2839,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Glovo, mayo de 2025 · Bloomberg, 31-12-2021",
+   "pasos": [
+    4,
+    93,
+    234
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2015",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Óscar Pierre · Sacha Michaud",
+      "x": 640,
+      "y": 300,
+      "ancla": "c",
+      "tam": 50,
+      "color": "verde",
+      "k": "chip"
+     },
+     {
+      "cifra": "6",
+      "pie": "personas al empezar",
+      "x": 400,
+      "y": 560,
+      "ancla": "c",
+      "tam": 200,
+      "color": "blanco",
+      "k": "dato"
+     },
+     {
+      "cifra": "150.000",
+      "pie": "comercios, 23 países",
+      "x": 1000,
+      "y": 560,
+      "ancla": "c",
+      "tam": 150,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "cifra": "≈ 2.300 M€",
+      "pie": "valoración, 2022",
+      "x": 1560,
+      "y": 560,
+      "ancla": "c",
+      "tam": 120,
+      "color": "cian",
+      "k": "dato",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 3273,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.0,
+     "rate": 0.651,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e17_anim",
+   "f0": 3273,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_repartidor",
+      "x": 960,
+      "y": 1040,
+      "w": 700,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "AUTÓNOMOS",
+      "x": 960,
+      "y": 300,
+      "tam": 110,
+      "color": "#FFC244",
+      "k": "sello"
+     }
+    ]
+   },
+   "f1": 3353,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e18_anim",
+   "f0": 3353,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": null,
+   "pasos": [
+    4,
+    48,
+    135,
+    157
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 240,
+      "y": 300,
+      "v": [
+       1,
+       1,
+       1,
+       0.9,
+       0.2,
+       -1,
+       -1,
+       0.3,
+       1,
+       1,
+       1,
+       1,
+       0.9,
+       0.4,
+       -1,
+       -1,
+       -1,
+       0.2,
+       0.8,
+       1,
+       1,
+       1,
+       0.6,
+       -1
+      ],
+      "cols": 12,
+      "s": 110,
+      "color": "#FFC244",
+      "g": 14,
+      "k": "calendario"
+     },
+     {
+      "t": "Cobraba *por pedido*",
+      "x": 960,
+      "y": 120,
+      "ancla": "c",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "Hora sin pedidos: 0 €",
+      "x": 960,
+      "y": 640,
+      "ancla": "c",
+      "tam": 56,
+      "color": "rojo",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Moto, móvil, gasolina, su Seguridad Social: suyos",
+      "x": 300,
+      "y": 800,
+      "tam": 50,
+      "k": "linea",
+      "p": 3
+     }
+    ]
+   },
+   "f1": 3613,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e19_anim",
+   "f0": 3613,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "El gran problema del negocio…",
+      "x": 960,
+      "y": 300,
+      "ancla": "c",
+      "tam": 88,
+      "k": "tit"
+     },
+     {
+      "t": "NO EXISTÍA",
+      "x": 960,
+      "y": 640,
+      "tam": 220,
+      "color": "#FFC244",
+      "k": "detras",
+      "dt": 20
+     }
+    ]
+   },
+   "f1": 3757,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e20_anim",
+   "f0": 3757,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Just Eat en el juicio mercantil, 2025",
+   "pasos": [
+    4,
+    157
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "+645 M€",
+      "pie": "ahorrados, según su rival Just Eat",
+      "x": 960,
+      "y": 400,
+      "ancla": "c",
+      "tam": 230,
+      "color": "ambar",
+      "k": "dato"
+     },
+     {
+      "t": "Cifra de un competidor, no de un tribunal",
+      "x": 960,
+      "y": 740,
+      "tam": 48,
+      "color": "#FF5A4D",
+      "k": "sello",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 4040,
+   "fondoClip": [
+    {
+     "src": "government_building_facade_arches_145.mp4",
+     "desde": 0.0,
+     "rate": 0.979,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e21_anim",
+   "f0": 4040,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "TS, sentencia 805/2020",
+   "pasos": [
+    4,
+    86,
+    178
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2020",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "src": "g_mazo",
+      "x": 560,
+      "y": 1040,
+      "w": 560,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     },
+     {
+      "t": "Tribunal *Supremo*",
+      "x": 1000,
+      "y": 200,
+      "ancla": "i",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "No era autónomo: era trabajador",
+      "x": 1300,
+      "y": 620,
+      "tam": 56,
+      "color": "#FFC244",
+      "k": "sello",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 4265,
+   "fondoClip": [
+    {
+     "src": "government_building_facade_arches_145.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e22_anim",
+   "f0": 4265,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "Ley 12/2021 · STC 147/2023",
+   "pasos": [
+    4,
+    151
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2021",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Ley rider",
+      "x": 700,
+      "y": 330,
+      "ancla": "c",
+      "tam": 80,
+      "color": "verde",
+      "k": "chip"
+     },
+     {
+      "t": "Los repartidores de plataformas, asalariados",
+      "x": 300,
+      "y": 560,
+      "tam": 56,
+      "k": "linea"
+     },
+     {
+      "t": "Avalada por el Constitucional",
+      "x": 300,
+      "y": 690,
+      "tam": 56,
+      "k": "linea",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 4466,
+   "fondoClip": [
+    {
+     "src": "government_building_facade_arches_145.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e23_anim",
+   "f0": 4466,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "2",
+   "fuente": "varios medios · Vozpópuli",
+   "pasos": [
+    4,
+    35,
+    192
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Y aun así…",
+      "x": 960,
+      "y": 120,
+      "ancla": "c",
+      "tam": 96,
+      "k": "tit"
+     },
+     {
+      "x": 300,
+      "y": 760,
+      "w": 1300,
+      "h": 360,
+      "series": [
+       {
+        "v": [
+         1,
+         1,
+         1,
+         1,
+         0
+        ],
+        "color": "ambar",
+        "t": "fin"
+       }
+      ],
+      "ejes": [
+       "2021",
+       "2022",
+       "2023",
+       "2024",
+       "jun. 2025"
+      ],
+      "maximo": 1.3,
+      "dur": 70,
+      "k": "serie",
+      "p": 1
+     },
+     {
+      "cifra": "≈ 60.000",
+      "pie": "repartidores afectados, según la Inspección",
+      "x": 1450,
+      "y": 300,
+      "ancla": "c",
+      "tam": 120,
+      "color": "blanco",
+      "maxPie": 700,
+      "k": "dato",
+      "p": 2
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 4819,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.0,
+     "rate": 0.793,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e24_capitulo",
+   "f0": 4819,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4,
+    6
+   ],
+   "d": {
+    "num": "3",
+    "titulo": "La *factura*",
+    "sub": "Actas, multas y un juzgado",
+    "el": "g_escritura",
+    "ew": 660,
+    "ex": 1450,
+    "ey": 1030,
+    "nx": 1360
+   },
+   "f1": 4896,
+   "fondoClip": [
+    {
+     "src": "government_building_facade_arches_145.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e25_anim",
+   "f0": 4896,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Xataka · Público",
+   "pasos": [
+    4,
+    210,
+    292
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "79 M€",
+      "x": 420,
+      "y": 900,
+      "alto": 280,
+      "pie": "2022",
+      "color": "humo",
+      "w": 280,
+      "tam": 80,
+      "k": "col"
+     },
+     {
+      "t": "56,7 M€",
+      "x": 820,
+      "y": 900,
+      "alto": 200,
+      "pie": "2023",
+      "color": "humo",
+      "w": 280,
+      "tam": 80,
+      "k": "col",
+      "p": 1
+     },
+     {
+      "t": "205 M€",
+      "x": 1300,
+      "y": 900,
+      "alto": 620,
+      "pie": "Total multas + cuotas",
+      "color": "ambar",
+      "w": 320,
+      "tam": 96,
+      "k": "col",
+      "p": 2
+     },
+     {
+      "t": "Actas de Trabajo",
+      "x": 960,
+      "y": 110,
+      "ancla": "c",
+      "tam": 84,
+      "k": "tit"
+     }
+    ]
+   },
+   "f1": 5278,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.0,
+     "rate": 0.736,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e26_anim",
+   "f0": 5278,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": null,
+   "pasos": [
+    4,
+    34
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_escritura",
+      "x": 960,
+      "y": 1040,
+      "w": 760,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "RECURRIDAS",
+      "x": 960,
+      "y": 380,
+      "tam": 120,
+      "color": "#FFC244",
+      "k": "sello"
+     },
+     {
+      "t": "No son sanciones firmes",
+      "x": 960,
+      "y": 560,
+      "ancla": "c",
+      "tam": 36,
+      "k": "eti",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 5408,
+   "fondoClip": [
+    {
+     "src": "government_building_facade_arches_145.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e27_anim",
+   "f0": 5408,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Delivery Hero, agosto de 2025",
+   "pasos": [
+    4,
+    117
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "450 M€",
+      "pie": "reclama la Seguridad Social",
+      "x": 560,
+      "y": 380,
+      "ancla": "c",
+      "tam": 200,
+      "color": "rojo",
+      "k": "dato"
+     },
+     {
+      "cifra": "520-860 M€",
+      "pie": "riesgo solo en España, según su dueña",
+      "x": 1360,
+      "y": 380,
+      "ancla": "c",
+      "tam": 140,
+      "color": "ambar",
+      "maxPie": 700,
+      "k": "dato",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 5728,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.0,
+     "rate": 0.871,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e28_anim",
+   "f0": 5728,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Delivery Hero, informe semestral 2025",
+   "pasos": [
+    4,
+    85
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Sin provisión: «perder no es probable»",
+      "x": 960,
+      "y": 300,
+      "ancla": "c",
+      "tam": 50,
+      "color": "humo",
+      "k": "chip"
+     },
+     {
+      "t": "«Incertidumbre significativa» sobre la continuidad de Glovo España",
+      "x": 260,
+      "y": 470,
+      "w": 1400,
+      "tam": 70,
+      "k": "cita",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 5928,
+   "fondoClip": [
+    {
+     "src": "elderly_people_meeting_table_documents_132.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e29_anim",
+   "f0": 5928,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Comisión Europea, 2-6-2025",
+   "pasos": [
+    4,
+    196,
+    294,
+    100
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2025",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "Comisión *Europea*",
+      "x": 330,
+      "y": 160,
+      "ancla": "i",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "cifra": "329 M€",
+      "pie": "cártel con su propia dueña",
+      "x": 600,
+      "y": 460,
+      "ancla": "c",
+      "tam": 200,
+      "color": "rojo",
+      "k": "dato",
+      "dt": 10
+     },
+     {
+      "t": "Pacto de no contratarse empleados",
+      "x": 1380,
+      "y": 330,
+      "ancla": "c",
+      "tam": 46,
+      "color": "humo",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "El primero de este tipo",
+      "x": 1300,
+      "y": 800,
+      "tam": 52,
+      "color": "#FFC244",
+      "k": "sello",
+      "p": 2
+     },
+     {
+      "cifra": "105,7 M€",
+      "pie": "a Glovo",
+      "x": 600,
+      "y": 820,
+      "ancla": "c",
+      "tam": 120,
+      "color": "ambar",
+      "k": "dato",
+      "p": 3
+     }
+    ]
+   },
+   "f1": 6425,
+   "fondoClip": [
+    {
+     "src": "government_building_facade_arches_145.mp4",
+     "desde": 0.0,
+     "rate": 0.571,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e30_anim",
+   "f0": 6425,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Noticias de Navarra, 2024 · Qué!, 5-9-2026",
+   "pasos": [
+    4,
+    39,
+    264,
+    306
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_mazo",
+      "x": 1500,
+      "y": 1040,
+      "w": 520,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "Una causa *penal*",
+      "x": 120,
+      "y": 150,
+      "ancla": "i",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "Juzgado de Barcelona: investiga al fundador",
+      "x": 120,
+      "y": 330,
+      "tam": 52,
+      "k": "linea"
+     },
+     {
+      "t": "La Fiscalía pide juicio (sept. 2026)",
+      "x": 120,
+      "y": 460,
+      "tam": 52,
+      "k": "linea",
+      "p": 1
+     },
+     {
+      "t": "El juez aún no ha decidido",
+      "x": 120,
+      "y": 590,
+      "tam": 52,
+      "k": "linea",
+      "p": 2
+     },
+     {
+      "t": "Él lo niega · sin condena",
+      "x": 560,
+      "y": 780,
+      "tam": 60,
+      "color": "#FFC244",
+      "k": "sello",
+      "p": 3
+     }
+    ]
+   },
+   "f1": 6817,
+   "fondoClip": [
+    {
+     "src": "government_building_facade_arches_145.mp4",
+     "desde": 0.0,
+     "rate": 0.718,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e31_anim",
+   "f0": 6817,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Ara, diciembre de 2024",
+   "pasos": [
+    4,
+    139,
+    218
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 520,
+      "y": 400,
+      "v": [
+       0.2,
+       0.2,
+       1,
+       0.9,
+       0.2,
+       0.2,
+       0.2
+      ],
+      "cols": 7,
+      "s": 120,
+      "color": "#FFC244",
+      "g": 16,
+      "etiquetas": [
+       "",
+       "",
+       "2",
+       "3",
+       "",
+       "",
+       ""
+      ],
+      "cab": [
+       "L",
+       "M",
+       "X",
+       "J",
+       "V",
+       "S",
+       "D"
+      ],
+      "k": "calendario"
+     },
+     {
+      "t": "Diciembre de 2024",
+      "x": 960,
+      "y": 200,
+      "ancla": "c",
+      "tam": 84,
+      "k": "tit"
+     },
+     {
+      "t": "Anuncia contratos",
+      "x": 700,
+      "y": 640,
+      "ancla": "c",
+      "tam": 44,
+      "color": "verde",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Declara ante la jueza",
+      "x": 1250,
+      "y": 720,
+      "ancla": "c",
+      "tam": 44,
+      "color": "rojo",
+      "k": "chip",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "t": "niega que fuera estrategia",
+      "x": 960,
+      "y": 880,
+      "ancla": "c",
+      "tam": 72,
+      "k": "nota",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 7090,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.15,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e32_anim",
+   "f0": 7090,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "3",
+   "fuente": "Juzgado Mercantil 2 de Barcelona, 10-7-2025",
+   "pasos": [
+    4,
+    169
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "295 M€",
+      "pie": "reclamaba Just Eat por competencia desleal",
+      "x": 960,
+      "y": 380,
+      "ancla": "c",
+      "tam": 230,
+      "color": "blanco",
+      "k": "dato"
+     },
+     {
+      "t": "Demanda rechazada",
+      "x": 960,
+      "y": 720,
+      "tam": 70,
+      "color": "#2BE38A",
+      "k": "sello",
+      "p": 1
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 7365,
+   "fondoClip": [
+    {
+     "src": "government_building_facade_arches_145.mp4",
+     "desde": 0.07,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e33_capitulo",
+   "f0": 7365,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": null,
+   "pasos": [
+    4,
+    10
+   ],
+   "d": {
+    "num": "4",
+    "titulo": "La hora vacía *llega a las cuentas*",
+    "sub": "Desde julio de 2025",
+    "el": "g_repartidor",
+    "ew": 620,
+    "ex": 1460,
+    "ey": 1040,
+    "nx": 1350
+   },
+   "f1": 7427,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e34_anim",
+   "f0": 7427,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Vozpópuli · Merca2",
+   "pasos": [
+    4,
+    61,
+    132
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "≈ 14.000",
+      "pie": "repartidores con contrato",
+      "x": 960,
+      "y": 330,
+      "ancla": "c",
+      "tam": 230,
+      "color": "ambar",
+      "k": "dato"
+     },
+     {
+      "t": "Indefinidos de 30 horas",
+      "x": 960,
+      "y": 620,
+      "ancla": "c",
+      "tam": 56,
+      "color": "verde",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "x": 560,
+      "y": 760,
+      "v": [
+       1,
+       1,
+       1,
+       0.9,
+       0.2,
+       -1,
+       -1,
+       0.3,
+       1,
+       1,
+       1,
+       1
+      ],
+      "cols": 12,
+      "s": 60,
+      "color": "#FFC244",
+      "g": 8,
+      "k": "calendario",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 7613,
+   "fondoClip": [
+    {
+     "src": "aerial_roundabout_city_traffic_152.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e35_anim",
+   "f0": 7613,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Merca2, 2025 (testimonio)",
+   "pasos": [
+    4,
+    130
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "2,5",
+      "pie": "pedidos por hora, según un repartidor",
+      "x": 700,
+      "y": 420,
+      "ancla": "c",
+      "tam": 300,
+      "color": "ambar",
+      "maxPie": 760,
+      "k": "dato"
+     },
+     {
+      "t": "justo el punto en que sale a cuenta",
+      "x": 1300,
+      "y": 760,
+      "ancla": "c",
+      "tam": 72,
+      "k": "nota",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 7878,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e36_anim",
+   "f0": 7878,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Delivery Hero, 2-12-2024 y 3T 2025",
+   "pasos": [
+    4,
+    114
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "≈ 100 M€",
+      "pie": "menos de beneficio operativo",
+      "x": 960,
+      "y": 380,
+      "ancla": "c",
+      "tam": 230,
+      "color": "rojo",
+      "k": "dato"
+     },
+     {
+      "t": "Frena a propósito en España",
+      "x": 960,
+      "y": 720,
+      "tam": 60,
+      "color": "#FFC244",
+      "k": "sello",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 8112,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e37_anim",
+   "f0": 8112,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "elDiario.es · Deia, 2026",
+   "pasos": [
+    4,
+    59,
+    198,
+    235
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2026",
+      "x": 190,
+      "y": 160,
+      "k": "hoja"
+     },
+     {
+      "t": "ERE",
+      "x": 330,
+      "y": 160,
+      "ancla": "i",
+      "tam": 110,
+      "k": "tit"
+     },
+     {
+      "cifra": "750",
+      "pie": "despidos propuestos",
+      "x": 700,
+      "y": 520,
+      "ancla": "c",
+      "tam": 200,
+      "color": "blanco",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "3 días de huelga",
+      "x": 1100,
+      "y": 760,
+      "ancla": "c",
+      "tam": 46,
+      "color": "humo",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "cifra": "436",
+      "pie": "despidos acordados",
+      "x": 1450,
+      "y": 520,
+      "ancla": "c",
+      "tam": 200,
+      "color": "rojo",
+      "k": "dato",
+      "p": 3
+     }
+    ]
+   },
+   "f1": 8431,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.0,
+     "rate": 0.874,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e38_anim",
+   "f0": 8431,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": "Glovo, marzo de 2026",
+   "pasos": [
+    4,
+    68
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "+60",
+      "pie": "localidades con menos servicio",
+      "x": 960,
+      "y": 400,
+      "ancla": "c",
+      "tam": 280,
+      "color": "ambar",
+      "k": "dato"
+     },
+     {
+      "t": "«para no tener que cerrarlas»",
+      "x": 960,
+      "y": 760,
+      "ancla": "c",
+      "tam": 80,
+      "k": "nota",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 8563,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e39_anim",
+   "f0": 8563,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "4",
+   "fuente": null,
+   "pasos": [
+    4,
+    57,
+    122
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "pts": [
+       [
+        300,
+        820
+       ],
+       [
+        520,
+        820
+       ],
+       [
+        520,
+        600
+       ],
+       [
+        760,
+        600
+       ]
+      ],
+      "color": "#FF5A4D",
+      "dur": 40,
+      "k": "ruta"
+     },
+     {
+      "x": 1000,
+      "y": 300,
+      "v": [
+       1,
+       -1,
+       -1,
+       -1,
+       0.2,
+       -1,
+       -1,
+       -1
+      ],
+      "cols": 4,
+      "s": 150,
+      "color": "#FF5A4D",
+      "g": 16,
+      "k": "calendario"
+     },
+     {
+      "t": "Pocos pedidos *por hora*",
+      "x": 120,
+      "y": 140,
+      "ancla": "i",
+      "tam": 84,
+      "k": "tit"
+     },
+     {
+      "t": "Cada pedido pierde",
+      "x": 1300,
+      "y": 760,
+      "tam": 64,
+      "color": "#FF5A4D",
+      "k": "sello",
+      "p": 2
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 8725,
+   "fondoClip": [
+    {
+     "src": "aerial_roundabout_city_traffic_152.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e40_capitulo",
+   "f0": 8725,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": null,
+   "pasos": [
+    4,
+    9
+   ],
+   "d": {
+    "num": "5",
+    "titulo": "Casi diez mil millones *en rojo*",
+    "sub": "Las cuentas de Europa",
+    "el": "g_fajos",
+    "ew": 640,
+    "ex": 1460,
+    "ey": 1020,
+    "nx": 1360
+   },
+   "f1": 8922,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e41_anim",
+   "f0": 8922,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Delivery Hero, informe anual 2025",
+   "pasos": [
+    4,
+    157
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "9.693 M€",
+      "pie": "en pedidos en Europa, 2025",
+      "x": 560,
+      "y": 380,
+      "ancla": "c",
+      "tam": 170,
+      "color": "blanco",
+      "k": "dato"
+     },
+     {
+      "cifra": "−79 M€",
+      "pie": "antes de amortizaciones e intereses",
+      "x": 1400,
+      "y": 380,
+      "ancla": "c",
+      "tam": 200,
+      "color": "rojo",
+      "maxPie": 700,
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "src": "g_balanza",
+      "x": 960,
+      "y": 1060,
+      "w": 520,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 9172,
+   "fondoClip": [
+    {
+     "src": "calculator_papers_desk_142.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e42_anim",
+   "f0": 9172,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "Delivery Hero, 2025",
+   "pasos": [
+    4,
+    92
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "−783 M€",
+      "x": 960,
+      "y": 460,
+      "tam": 300,
+      "color": "#FF5A4D",
+      "k": "detras",
+      "p": 1
+     },
+     {
+      "t": "Todo el grupo, todos sus países, 2025",
+      "x": 960,
+      "y": 860,
+      "ancla": "c",
+      "tam": 64,
+      "k": "tit",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 9408,
+   "fondoClip": [
+    {
+     "src": "euro_banknotes_hanging_clips_139.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e43_anim",
+   "f0": 9408,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": "DBK-Informa, 2026",
+   "pasos": [
+    4,
+    49
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "cifra": "1.535 M€",
+      "pie": "comida rápida a domicilio en España, 2025",
+      "x": 960,
+      "y": 420,
+      "ancla": "c",
+      "tam": 230,
+      "color": "ambar",
+      "k": "dato"
+     },
+     {
+      "src": "g_pizza",
+      "x": 1600,
+      "y": 1040,
+      "w": 420,
+      "de": "aba",
+      "k": "im"
+     }
+    ]
+   },
+   "f1": 9638,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e44_anim",
+   "f0": 9638,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "5",
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "¿POR QUÉ SIGUE?",
+      "x": 960,
+      "y": 520,
+      "tam": 200,
+      "color": "#FFC244",
+      "k": "detras"
+     }
+    ]
+   },
+   "trans": true,
+   "f1": 9696,
+   "fondoClip": [
+    {
+     "src": "aerial_roundabout_city_traffic_152.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e45_capitulo",
+   "f0": 9696,
+   "tipo": "capitulo",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": null,
+   "pasos": [
+    4,
+    10
+   ],
+   "d": {
+    "num": "6",
+    "titulo": "Por qué *sigue repartiendo*",
+    "sub": "Cuatro razones",
+    "el": "g_moto",
+    "ew": 700,
+    "ex": 1440,
+    "ey": 1030,
+    "nx": 1360
+   },
+   "f1": 9756,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e46_anim",
+   "f0": 9756,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": null,
+   "pasos": [
+    4,
+    31,
+    178
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "pts": [
+       [
+        200,
+        900
+       ],
+       [
+        420,
+        900
+       ],
+       [
+        420,
+        700
+       ],
+       [
+        700,
+        700
+       ],
+       [
+        700,
+        500
+       ],
+       [
+        980,
+        500
+       ],
+       [
+        980,
+        300
+       ],
+       [
+        1300,
+        300
+       ],
+       [
+        1300,
+        180
+       ]
+      ],
+      "color": "#2BE38A",
+      "dur": 110,
+      "k": "ruta"
+     },
+     {
+      "t": "1 · La *densidad*",
+      "x": 120,
+      "y": 140,
+      "ancla": "i",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "Ciudad, hora de cenar: entrega tras entrega",
+      "x": 1300,
+      "y": 860,
+      "ancla": "c",
+      "tam": 44,
+      "color": "verde",
+      "k": "chip",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 9999,
+   "fondoClip": [
+    {
+     "src": "aerial_roundabout_city_traffic_152.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e47_anim",
+   "f0": 9999,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "Glovo",
+   "pasos": [
+    4,
+    83
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 560,
+      "y": 560,
+      "fotos": [
+       "g_pizza",
+       "g_mochila",
+       "g_paquete",
+       "g_cesta"
+      ],
+      "w": 400,
+      "precios": [
+       "Lluvia +",
+       "Pedido pequeño +",
+       "Envío"
+      ],
+      "barra": "#FFC244",
+      "titulo": "glovo",
+      "k": "movil"
+     },
+     {
+      "cifra": "4,99 €",
+      "pie": "Glovo Prime, al mes (su web)",
+      "x": 1380,
+      "y": 420,
+      "ancla": "c",
+      "tam": 170,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "quien pide más, llena la hora vacía",
+      "x": 1350,
+      "y": 760,
+      "ancla": "c",
+      "tam": 66,
+      "k": "nota",
+      "p": 1,
+      "dt": 20
+     }
+    ]
+   },
+   "f1": 10337,
+   "fondoClip": [
+    {
+     "src": "woman_card_payment_contactless_104.mp4",
+     "desde": 0.0,
+     "rate": 0.826,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e48_anim",
+   "f0": 10337,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "datos del juicio mercantil, 2025",
+   "pasos": [
+    4,
+    60
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "2 · Tiene *la mitad* del mercado",
+      "x": 960,
+      "y": 110,
+      "ancla": "c",
+      "tam": 84,
+      "k": "tit"
+     },
+     {
+      "x": 260,
+      "y": 380,
+      "w": 1400,
+      "partes": [
+       {
+        "v": 53.8,
+        "t": "Glovo 53,8 %",
+        "color": "ambar"
+       },
+       {
+        "v": 28.5,
+        "t": "Uber Eats 28,5 %",
+        "color": "humo"
+       },
+       {
+        "v": 17.7,
+        "t": "Resto",
+        "color": "blanco"
+       }
+      ],
+      "k": "reparto",
+      "p": 1
+     },
+     {
+      "t": "Según datos citados en un juicio",
+      "x": 960,
+      "y": 530,
+      "ancla": "c",
+      "tam": 30,
+      "k": "eti",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 10594,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e49_anim",
+   "f0": 10594,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "Glovo, 2025 · Alimarket, 2024",
+   "pasos": [
+    4,
+    67,
+    177,
+    270
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "3 · *Dark stores*",
+      "x": 120,
+      "y": 140,
+      "ancla": "i",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "src": "g_nave",
+      "x": 560,
+      "y": 1040,
+      "w": 700,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     },
+     {
+      "cifra": "+1.000 M€",
+      "pie": "al año, según Glovo",
+      "x": 1380,
+      "y": 420,
+      "ancla": "c",
+      "tam": 170,
+      "color": "ambar",
+      "k": "dato",
+      "p": 2
+     },
+     {
+      "src": "g_persiana",
+      "x": 1380,
+      "y": 1040,
+      "w": 380,
+      "de": "arr",
+      "k": "im",
+      "p": 3
+     },
+     {
+      "t": "6 cerradas en 2024",
+      "x": 1380,
+      "y": 640,
+      "ancla": "c",
+      "tam": 46,
+      "color": "rojo",
+      "k": "chip",
+      "p": 3
+     }
+    ]
+   },
+   "f1": 11013,
+   "fondoClip": [
+    {
+     "src": "warehouse_racks_aisle_logistics_117.mp4",
+     "desde": 0.0,
+     "rate": 0.672,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e50_anim",
+   "f0": 11013,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "Merca2, 18-7-2026",
+   "pasos": [
+    4,
+    83
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "4 · Alguien *paga*",
+      "x": 120,
+      "y": 140,
+      "ancla": "i",
+      "tam": 90,
+      "k": "tit"
+     },
+     {
+      "t": "2026",
+      "x": 1650,
+      "y": 180,
+      "k": "hoja"
+     },
+     {
+      "cifra": "≈ 13.000 M€",
+      "pie": "ofrece Uber por Delivery Hero",
+      "x": 960,
+      "y": 520,
+      "ancla": "c",
+      "tam": 200,
+      "color": "blanco",
+      "k": "dato",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 11240,
+   "fondoClip": [
+    {
+     "src": "euro_banknotes_hanging_clips_139.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e51_anim",
+   "f0": 11240,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": "Merca2 · Ara, 2026",
+   "pasos": [
+    4,
+    129,
+    266
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Uber no puede quedarse Glovo España",
+      "x": 960,
+      "y": 280,
+      "ancla": "c",
+      "tam": 52,
+      "color": "rojo",
+      "k": "chip"
+     },
+     {
+      "cifra": "≈ 1.400 M€",
+      "pie": "a un fondo de EE. UU.",
+      "x": 960,
+      "y": 540,
+      "ancla": "c",
+      "tam": 200,
+      "color": "ambar",
+      "k": "dato",
+      "p": 1
+     },
+     {
+      "t": "Sin cerrar todavía",
+      "x": 960,
+      "y": 800,
+      "tam": 60,
+      "color": "#FFC244",
+      "k": "sello",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 11555,
+   "fondoClip": [
+    {
+     "src": "elderly_people_meeting_table_documents_132.mp4",
+     "desde": 0.0,
+     "rate": 0.884,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e52_anim",
+   "f0": 11555,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": null,
+   "pasos": [
+    4,
+    78,
+    164
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "Nació con 6 personas",
+      "x": 300,
+      "y": 330,
+      "tam": 58,
+      "k": "linea"
+     },
+     {
+      "t": "1.000 M de pedidos",
+      "x": 300,
+      "y": 460,
+      "tam": 58,
+      "k": "linea",
+      "p": 1
+     },
+     {
+      "t": "Pierde dinero en muchos",
+      "x": 300,
+      "y": 590,
+      "tam": 58,
+      "k": "linea",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "cifra": "1.400 M€",
+      "pie": "su posible precio",
+      "x": 1400,
+      "y": 700,
+      "ancla": "c",
+      "tam": 170,
+      "color": "ambar",
+      "k": "dato",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 11795,
+   "fondoClip": [
+    {
+     "src": "aerial_town_street_rooftops_224.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e53_anim",
+   "f0": 11795,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": null,
+   "pasos": [
+    4,
+    53
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "t": "El problema nunca fue *la demanda*",
+      "x": 960,
+      "y": 380,
+      "ancla": "c",
+      "tam": 88,
+      "k": "tit"
+     },
+     {
+      "src": "g_clientes",
+      "x": 960,
+      "y": 1060,
+      "w": 700,
+      "de": "aba",
+      "k": "im",
+      "p": 1
+     }
+    ]
+   },
+   "f1": 11923,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e54_anim",
+   "f0": 11923,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": null,
+   "pasos": [
+    4,
+    39,
+    80,
+    110
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "x": 240,
+      "y": 260,
+      "v": [
+       1,
+       1,
+       1,
+       0.9,
+       0.2,
+       -1,
+       -1,
+       0.3,
+       1,
+       1,
+       1,
+       1,
+       0.9,
+       0.4,
+       -1,
+       -1,
+       -1,
+       0.2,
+       0.8,
+       1,
+       1,
+       1,
+       0.6,
+       -1
+      ],
+      "cols": 12,
+      "s": 110,
+      "color": "#FFC244",
+      "g": 14,
+      "k": "calendario"
+     },
+     {
+      "t": "Antes la pagaba el repartidor",
+      "x": 600,
+      "y": 640,
+      "ancla": "c",
+      "tam": 46,
+      "color": "humo",
+      "k": "chip",
+      "p": 1
+     },
+     {
+      "t": "Ahora la paga la empresa",
+      "x": 1300,
+      "y": 640,
+      "ancla": "c",
+      "tam": 46,
+      "color": "ambar",
+      "k": "chip",
+      "p": 2
+     },
+     {
+      "t": "menos Glovo en tu pueblo, más en tu ciudad",
+      "x": 960,
+      "y": 860,
+      "ancla": "c",
+      "tam": 74,
+      "k": "nota",
+      "p": 3
+     }
+    ]
+   },
+   "f1": 12123,
+   "fondoClip": [
+    {
+     "src": "aerial_roundabout_city_traffic_152.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e55_anim",
+   "f0": 12123,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": "6",
+   "fuente": null,
+   "pasos": [
+    4,
+    99,
+    157
+   ],
+   "d": {
+    "comp": "libre",
+    "items": [
+     {
+      "src": "g_repartidor",
+      "x": 960,
+      "y": 1040,
+      "w": 760,
+      "de": "aba",
+      "k": "im"
+     },
+     {
+      "t": "¿Quién paga el rato *que espera*?",
+      "x": 960,
+      "y": 170,
+      "ancla": "c",
+      "tam": 88,
+      "k": "tit",
+      "p": 2
+     }
+    ]
+   },
+   "f1": 12427,
+   "fondoClip": [
+    {
+     "src": "traffic_sunset_city_street_155.mp4",
+     "desde": 0.0,
+     "rate": 0.915,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  }
+ ],
+ "tiempos_reales": true,
+ "medios": {
+  "traffic_sunset_city_street_155.mp4": "parallax2/proyecto/stock_mercadona/traffic_sunset_city_street_155.mp4",
+  "aerial_town_street_rooftops_224.mp4": "parallax2/proyecto/stock_mercadona/aerial_town_street_rooftops_224.mp4",
+  "aerial_roundabout_city_traffic_152.mp4": "parallax2/proyecto/stock_mercadona/aerial_roundabout_city_traffic_152.mp4",
+  "woman_card_payment_contactless_104.mp4": "parallax2/proyecto/stock_mercadona/woman_card_payment_contactless_104.mp4",
+  "calculator_papers_desk_142.mp4": "parallax2/proyecto/stock_mercadona/calculator_papers_desk_142.mp4",
+  "government_building_facade_arches_145.mp4": "parallax2/proyecto/stock_mercadona/government_building_facade_arches_145.mp4",
+  "elderly_people_meeting_table_documents_132.mp4": "parallax2/proyecto/stock_mercadona/elderly_people_meeting_table_documents_132.mp4",
+  "euro_banknotes_hanging_clips_139.mp4": "parallax2/proyecto/stock_mercadona/euro_banknotes_hanging_clips_139.mp4",
+  "warehouse_racks_aisle_logistics_117.mp4": "parallax2/proyecto/stock_mercadona/warehouse_racks_aisle_logistics_117.mp4",
+  "grano.jpg": "vox/media/comun/grano.jpg",
+  "plato_0.jpg": "vox/media/comun/plato_0.jpg",
+  "plato_1.jpg": "vox/media/comun/plato_1.jpg",
+  "plato_2.jpg": "vox/media/comun/plato_2.jpg",
+  "plato_3.jpg": "vox/media/comun/plato_3.jpg",
+  "plato_4.jpg": "vox/media/comun/plato_4.jpg",
+  "plato_5.jpg": "vox/media/comun/plato_5.jpg",
+  "g_balanza.webp": "vox/media/glovo/g_balanza.webp",
+  "g_cesta.webp": "vox/media/glovo/g_cesta.webp",
+  "g_clientes.webp": "vox/media/glovo/g_clientes.webp",
+  "g_empleados.webp": "vox/media/glovo/g_empleados.webp",
+  "g_escritura.webp": "vox/media/glovo/g_escritura.webp",
+  "g_fajos.webp": "vox/media/glovo/g_fajos.webp",
+  "g_inversor.webp": "vox/media/glovo/g_inversor.webp",
+  "g_mazo.webp": "vox/media/glovo/g_mazo.webp",
+  "g_mochila.webp": "vox/media/glovo/g_mochila.webp",
+  "g_moneda.webp": "vox/media/glovo/g_moneda.webp",
+  "g_monedas.webp": "vox/media/glovo/g_monedas.webp",
+  "g_moto.webp": "vox/media/glovo/g_moto.webp",
+  "g_movil.webp": "vox/media/glovo/g_movil.webp",
+  "g_nave.webp": "vox/media/glovo/g_nave.webp",
+  "g_paquete.webp": "vox/media/glovo/g_paquete.webp",
+  "g_periodico.webp": "vox/media/glovo/g_periodico.webp",
+  "g_persiana.webp": "vox/media/glovo/g_persiana.webp",
+  "g_pizza.webp": "vox/media/glovo/g_pizza.webp",
+  "g_portatil.webp": "vox/media/glovo/g_portatil.webp",
+  "g_reloj.webp": "vox/media/glovo/g_reloj.webp",
+  "g_repartidor.webp": "vox/media/glovo/g_repartidor.webp",
+  "g_tienda.webp": "vox/media/glovo/g_tienda.webp"
+ },
+ "tema": "glovo",
+ "piel": "anim"
+}

@@ -137,6 +137,36 @@ def nota(t, x, y, p=0, dt=0, sale=None, a="c", tam=72, **k):
     return _i("nota", p, dt, sale, t=t, x=x, y=y, ancla=a, tam=tam, **k)
 
 
+def neon(t, x, y, p=0, dt=0, sale=None, a="c", tam=110, color="#FF3EA5", **k):
+    """Rotulo de neon que parpadea al encenderse."""
+    return _i("neon", p, dt, sale, t=t, x=x, y=y, ancla=a, tam=tam, color=color, **k)
+
+
+def panel(x, y, filas, cab=None, anchos=None, p=0, dt=0, sale=None, tam=44, **k):
+    """Panel de aeropuerto (split-flap). filas: [{"c": ["FR 1234", "DUBLIN", "10 EUR"], "p": paso}]."""
+    return _i("panel", p, dt, sale, x=x, y=y, filas=filas, cab=cab, anchos=anchos, tam=tam, **k)
+
+
+def calendario(x, y, v, cols=7, s=56, p=0, dt=0, sale=None, color="#2BE38A", **k):
+    """Rejilla de dias / agenda: v = valores 0..1 (negativo = hueco vacio con borde)."""
+    return _i("calendario", p, dt, sale, x=x, y=y, v=v, cols=cols, s=s, color=color, **k)
+
+
+def movil(x, y, fotos, w=420, p=0, dt=0, sale=None, **k):
+    """Telefono con un feed de productos (g_*) que se desliza; precios=[...], barra=color, titulo=..."""
+    return _i("movil", p, dt, sale, x=x, y=y, fotos=fotos, w=w, **k)
+
+
+def carrusel(x, y, fotos, w=300, p=0, dt=0, sale=None, **k):
+    """Fila de tarjetas que se desliza (posters, productos); textos=[...], colores=[...], foco=i."""
+    return _i("carrusel", p, dt, sale, x=x, y=y, fotos=fotos, w=w, **k)
+
+
+def ruta(pts=None, p=0, dt=0, sale=None, color="#FFC244", **k):
+    """Plano de ciudad con una ruta que se dibuja y un punto que la recorre."""
+    return _i("ruta", p, dt, sale, pts=pts, color=color, **k)
+
+
 def quien(nombre, cargo, x=110, y=150, p=0, tam=100):
     """Nombre grande y su cargo debajo (para las citas)."""
     return [tit(nombre, x, y, p=p, a="i", tam=tam), eti(cargo, x + 4, y + tam * 0.78, p=p, dt=5, a="i", tam=27)]

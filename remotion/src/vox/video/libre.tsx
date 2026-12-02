@@ -1,7 +1,7 @@
-import React, {useEffect, useLayoutEffect, useRef, useState} from 'react';
-import {AbsoluteFill, continueRender, delayRender, getInputProps} from 'remotion';
-import {EP, useEstilo} from './base';
-import {Chip, Cifra, Col, Escenario, Eti, Flecha, Hoja, Mapa, Marca, Mundo, PAL, Palabras, Sans, Sello, Serif, T, c01, geo, io, lerp, pop, sal, tr} from './kit';
+import React, {useContext, useEffect, useLayoutEffect, useRef, useState} from 'react';
+import {AbsoluteFill, continueRender, delayRender, getInputProps, staticFile} from 'remotion';
+import {EP, useEstilo, useMarca} from './base';
+import {IdxCtx, rebote, Chip, Cifra, Col, Escenario, Eti, Flecha, Hoja, Mapa, Marca, Mundo, PAL, Palabras, Sans, Sello, Serif, T, c01, geo, io, lerp, pop, sal, tr} from './kit';
 import {Detras} from './m_capas';
 import {MK, MX, MY} from './m_gancho';
 import {Im, deriva} from './m_vox';
@@ -36,6 +36,30 @@ const Resalta: React.FC<{children: string; color?: string}> = ({children, color}
   return (
     <>
       {String(children).split(/(\*[^*]+\*)/g).filter(Boolean).map((x, i) => (x.startsWith('*') ? <span key={i} style={st()}>{x.slice(1, -1)}</span> : <span key={i}>{x}</span>))}
+    </>
+  );
+};
+/** Titulo que entra palabra a palabra, cada una subiendo desde detras de una mascara. */
+const Palabrea: React.FC<{t: number; children: string}> = ({t, children}) => {
+  const es = useEstilo();
+  const c = es.tinta ?? AM;
+  const toks: {w: string; r: boolean}[] = [];
+  String(children).split(/(\*[^*]+\*)/g).filter(Boolean).forEach((seg) => {
+    const r = seg.startsWith('*');
+    (r ? seg.slice(1, -1) : seg).split(/(\s+)/).filter((x) => x.length).forEach((w) => toks.push({w, r}));
+  });
+  let k = 0;
+  return (
+    <>
+      {toks.map((o, i) => {
+        if (/^\s+$/.test(o.w)) return <span key={i}>{o.w}</span>;
+        const e = sal(tr(t, k++ * 3, 11));
+        return (
+          <span key={i} style={{display: 'inline-block', overflow: 'hidden', verticalAlign: 'bottom', paddingBottom: '0.08em', marginBottom: '-0.08em'}}>
+            <span style={{display: 'inline-block', transform: `translateY(${(1 - e) * 105}%)`, ...(o.r ? (es.resalta === 'subraya' ? {color: c, textDecoration: 'underline', textDecorationThickness: '0.09em', textUnderlineOffset: '0.14em'} : es.resalta === 'marcador' ? {color: '#111318', background: c, padding: '0 0.12em'} : {color: c}) : {})}}>{o.w}</span>
+          </span>
+        );
+      })}
     </>
   );
 };
@@ -95,8 +119,9 @@ const V: React.FC<{n: string; op: number; children: React.ReactNode}> = ({n, op,
   <span data-v={n} data-op={op} style={{display: 'inline-block'}}>{children}</span>
 );
 
-const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
+const PiezaBase: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
   const {p, dur} = ep;
+  const es = useEstilo();
   const t = p(it.p ?? 0) - (it.dt ?? 0);
   if (t < 0) return null;
   const op = (it.op ?? 1) * (it.sale !== undefined ? 1 - tr(p(it.sale), -4, 8) : 1);
@@ -139,7 +164,7 @@ const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
       return (
         <T x={x} y={y + (1 - sal(t / 12)) * 28} ancla={an} op={c01(t / 6) * op}>
           <Cabe max={max} ancla={an}>
-            <V n={'tit:' + it.t} op={op}><Serif tam={it.tam ?? 78} peso={600} color={it.color}><Mayus><Resalta>{it.t}</Resalta></Mayus></Serif></V>
+            <V n={'tit:' + it.t} op={op}><Serif tam={it.tam ?? 78} peso={600} color={it.color}><Mayus>{(it.palabras ?? es.titulo === 'palabras') ? <Palabrea t={t}>{it.t}</Palabrea> : <Resalta>{it.t}</Resalta>}</Mayus></Serif></V>
           </Cabe>
         </T>
       );
@@ -367,9 +392,9 @@ const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
         if (tq < 0) return null;
         return (
           <div style={{display: 'flex', alignItems: 'baseline', opacity: tr(tq, 0, 5), transform: `translateY(${(1 - sal(tr(tq, 0, 8))) * 14}px)`, borderTop: total ? '4px dashed #2A2D33' : undefined, paddingTop: total ? 16 : 0, marginTop: total ? 12 : 0}}>
-            <div style={{flex: 1, font: `${total ? 700 : 400} ${tam}px/1.5 'C Mono'`, color: '#1B1D22', whiteSpace: 'nowrap', overflow: 'hidden'}}>{q.t}</div>
+            <div style={{flex: 1, font: `${total ? 700 : 400} ${tam}px/1.5 'C Mono'`, color: (it.oscuro ? '#F4F5F7' : '#1B1D22'), whiteSpace: 'nowrap', overflow: 'hidden'}}>{q.t}</div>
             {(q.v ?? []).map((v: string, j: number) => (
-              <div key={j} style={{width: cw || undefined, textAlign: 'right', font: `700 ${tam}px/1.5 'C Mono'`, color: q.gana === j ? '#0A8F4E' : q.pierde === j ? '#C4161C' : '#1B1D22'}}>
+              <div key={j} style={{width: cw || undefined, textAlign: 'right', font: `700 ${tam}px/1.5 'C Mono'`, color: q.gana === j ? '#0A8F4E' : q.pierde === j ? '#C4161C' : (it.oscuro ? '#F4F5F7' : '#1B1D22')}}>
                 <span style={{background: q.gana === j ? 'rgba(43,227,138,0.28)' : undefined, padding: '0 6px'}}>{v}</span>
               </div>
             ))}
@@ -378,13 +403,13 @@ const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
       };
       return (
         <div style={{position: 'absolute', left: x, top: y + sube, width: w, opacity: op * tr(t, 0, 6), transform: `rotate(${it.rot ?? -1.5}deg)`, filter: 'drop-shadow(0 30px 50px rgba(0,0,0,0.5))'}}>
-          <div style={{background: '#FBFAF5', padding: '40px 46px 34px', clipPath: 'polygon(0 0,100% 0,100% calc(100% - 14px),95% 100%,90% calc(100% - 14px),85% 100%,80% calc(100% - 14px),75% 100%,70% calc(100% - 14px),65% 100%,60% calc(100% - 14px),55% 100%,50% calc(100% - 14px),45% 100%,40% calc(100% - 14px),35% 100%,30% calc(100% - 14px),25% 100%,20% calc(100% - 14px),15% 100%,10% calc(100% - 14px),5% 100%,0 calc(100% - 14px))'}}>
-            {it.titulo && <div style={{font: `700 ${tam * 0.9}px/1.3 'C Mono'`, color: '#1B1D22', textAlign: 'center', letterSpacing: 4, marginBottom: 10}}>{it.titulo}</div>}
+          <div style={{background: it.oscuro ? '#121318' : '#FBFAF5', boxShadow: it.oscuro ? `inset 0 0 0 3px ${it.borde ?? '#FFB800'}, 0 0 40px ${it.borde ?? '#FFB800'}55` : undefined, padding: '40px 46px 34px', clipPath: 'polygon(0 0,100% 0,100% calc(100% - 14px),95% 100%,90% calc(100% - 14px),85% 100%,80% calc(100% - 14px),75% 100%,70% calc(100% - 14px),65% 100%,60% calc(100% - 14px),55% 100%,50% calc(100% - 14px),45% 100%,40% calc(100% - 14px),35% 100%,30% calc(100% - 14px),25% 100%,20% calc(100% - 14px),15% 100%,10% calc(100% - 14px),5% 100%,0 calc(100% - 14px))'}}>
+            {it.titulo && <div style={{font: `700 ${tam * 0.9}px/1.3 'C Mono'`, color: (it.oscuro ? '#F4F5F7' : '#1B1D22'), textAlign: 'center', letterSpacing: 4, marginBottom: 10}}>{it.titulo}</div>}
             {cols.length > 0 && (
-              <div style={{display: 'flex', borderBottom: '3px solid #1B1D22', paddingBottom: 8, marginBottom: 10}}>
+              <div style={{display: 'flex', borderBottom: `3px solid ${it.oscuro ? '#F4F5F7' : '#1B1D22'}`, paddingBottom: 8, marginBottom: 10}}>
                 <div style={{flex: 1}} />
                 {cols.map((c, j) => (
-                  <div key={j} style={{width: cw, textAlign: 'right', font: `700 ${tam * 0.72}px/1.2 'C Mono'`, color: '#1B1D22', letterSpacing: 1}}>{c}</div>
+                  <div key={j} style={{width: cw, textAlign: 'right', font: `700 ${tam * 0.72}px/1.2 'C Mono'`, color: (it.oscuro ? '#F4F5F7' : '#1B1D22'), letterSpacing: 1}}>{c}</div>
                 ))}
               </div>
             )}
@@ -458,10 +483,182 @@ const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = ({it, ep, cam}) => {
         </T>
       );
     }
+    case 'neon': {
+      // rotulo de neon: parpadea al encenderse y luego brilla
+      const c = it.color ?? '#FF3EA5';
+      const on = t < 4 ? 0.2 : t < 7 ? 1 : t < 9 ? 0.35 : 1;
+      const zumbido = 0.92 + 0.08 * Math.sin(t / 3.1) * Math.sin(t / 7.3);
+      return (
+        <T x={x} y={y} ancla={an} rot={it.rot ?? 0} op={op * on * zumbido}>
+          <Cabe max={max} ancla={an}>
+            <V n={'neon:' + it.t} op={op}>
+              <span style={{font: `${it.tam ?? 110}px/1 '${it.fuente ?? 'M Black'}'`, color: '#fff', textShadow: `0 0 6px #fff, 0 0 18px ${c}, 0 0 40px ${c}, 0 0 80px ${c}, 0 0 120px ${c}`, WebkitTextStroke: `2px ${c}`, letterSpacing: 2}}>{it.t}</span>
+            </V>
+          </Cabe>
+        </T>
+      );
+    }
+    case 'panel': {
+      // panel de aeropuerto de letras que giran (split-flap): filas [{c: [col1, col2, ...], p}]
+      const filas: Item[] = it.filas ?? [];
+      const anchos: number[] = it.anchos ?? [260, 520, 220];
+      const tam = it.tam ?? 44;
+      const AB = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+      const ficha = (ch: string, tq: number, k: number) => {
+        const fin = tq - k * 1.2;
+        const mostrado = fin >= 10 || ch === ' ' ? ch : fin < 0 ? ' ' : AB[(Math.floor(fin * 2.3) + k * 7) % AB.length];
+        const giro = fin >= 0 && fin < 10 ? (fin % 1) * 0.5 : 0;
+        return (
+          <span key={k} style={{display: 'inline-block', verticalAlign: 'top', width: tam * 0.72, height: tam * 1.25, margin: '0 2px', background: 'linear-gradient(180deg,#26282E 0%,#26282E 49%,#0E0F12 50%,#1B1D22 100%)', borderRadius: 4, textAlign: 'center', font: `${tam}px/${tam * 1.25}px 'C Mono'`, color: it.color ?? '#FFD23F', transform: `scaleY(${1 - giro})`, boxShadow: 'inset 0 -1px 0 rgba(255,255,255,0.06)'}}>{mostrado}</span>
+        );
+      };
+      return (
+        <div style={{position: 'absolute', left: x, top: y, opacity: op * tr(t, 0, 6), background: '#0A0B0E', padding: 22, borderRadius: 14, boxShadow: '0 30px 80px rgba(0,0,0,0.6), inset 0 0 0 3px #2B2E36'}}>
+          {it.cab && (
+            <div style={{display: 'flex', gap: 18, marginBottom: 12}}>
+              {it.cab.map((h: string, j: number) => <div key={j} style={{width: anchos[j], font: `700 ${tam * 0.5}px 'D Sans'`, letterSpacing: 3, color: '#9AA0AC'}}>{h}</div>)}
+            </div>
+          )}
+          {filas.map((f, r) => {
+            const tq = f.p !== undefined ? p(f.p) - (f.dt ?? 0) : t - r * 6;
+            return (
+              <div key={r} style={{display: 'flex', gap: 18, marginBottom: 10}}>
+                {f.c.map((txt: string, j: number) => (
+                  <div key={j} style={{width: anchos[j], whiteSpace: 'nowrap', overflow: 'hidden'}}>{String(txt).toUpperCase().split('').map((ch, k) => ficha(ch, tq - j * 4, k))}</div>
+                ))}
+              </div>
+            );
+          })}
+        </div>
+      );
+    }
+    case 'calendario': {
+      // rejilla de dias (mapa de calor o agenda): v = lista de valores 0..1, cols columnas
+      const v: number[] = it.v ?? [];
+      const cols = it.cols ?? 7;
+      const s = it.s ?? 56;
+      const g = it.g ?? 8;
+      const c1 = it.color ?? '#2BE38A';
+      return (
+        <div style={{position: 'absolute', left: x, top: y, opacity: op}}>
+          {it.cab && it.cab.map((h: string, j: number) => <div key={'c' + j} style={{position: 'absolute', left: j * (s + g), top: -38, width: s, textAlign: 'center', font: `700 ${s * 0.36}px 'D Sans'`, color: '#9AA0AC'}}>{h}</div>)}
+          {v.map((q, i) => {
+            const e = pop(t - i * (it.ritmo ?? 0.6), 8, 1.6);
+            const col = i % cols;
+            const row = Math.floor(i / cols);
+            return (
+              <div key={i} style={{position: 'absolute', left: col * (s + g), top: row * (s + g), width: s, height: s, borderRadius: s * 0.2, background: q < 0 ? 'transparent' : `color-mix(in srgb, ${c1} ${Math.round(q * 100)}%, #2A2E38)`, border: q < 0 ? '2px dashed rgba(255,255,255,0.15)' : undefined, transform: `scale(${Math.max(0, e)})`, boxShadow: q > 0.75 ? `0 0 22px ${c1}88` : undefined, font: `700 ${s * 0.34}px/${s}px 'D Sans'`, color: '#fff', textAlign: 'center'}}>{it.etiquetas?.[i] ?? ''}</div>
+            );
+          })}
+        </div>
+      );
+    }
+    case 'movil': {
+      // telefono con un feed de imagenes que se desliza solo
+      const w = it.w ?? 420;
+      const h = w * 2.05;
+      const fotos: string[] = it.fotos ?? [];
+      const fila = w * 0.52;
+      const desp = (t * (it.vel ?? 3)) % Math.max(1, Math.ceil(fotos.length / 2) * fila);
+      return (
+        <div style={{position: 'absolute', left: x - w / 2, top: y - h / 2 + (1 - sal(tr(t, 0, 14))) * 200, width: w, height: h, borderRadius: w * 0.13, background: '#0B0C10', padding: w * 0.035, boxShadow: '0 40px 100px rgba(0,0,0,0.65), inset 0 0 0 3px #3A3D46', opacity: op, transform: `rotate(${it.rot ?? 0}deg)`}}>
+          <div style={{width: '100%', height: '100%', borderRadius: w * 0.1, overflow: 'hidden', background: it.fondo ?? '#F4F5F7', position: 'relative'}}>
+            <div style={{position: 'absolute', left: 0, right: 0, top: -desp, display: 'flex', flexWrap: 'wrap', gap: w * 0.025, padding: w * 0.025}}>
+              {[...fotos, ...fotos, ...fotos].map((f, i) => (
+                <div key={i} style={{width: (w * 0.93 - w * 0.075) / 2, height: fila - w * 0.025, borderRadius: 14, background: ['#FFE3EC', '#E3F1FF', '#FFF3D6', '#E6FFE9'][i % 4], display: 'flex', alignItems: 'flex-end', justifyContent: 'center', overflow: 'hidden', position: 'relative'}}>
+                  <img src={staticFile('vox/media/' + f + '.webp')} style={{maxWidth: '86%', maxHeight: '78%', marginBottom: 26}} />
+                  {it.precios && <div style={{position: 'absolute', left: 8, bottom: 4, font: `800 ${w * 0.05}px 'D Sans'`, color: '#111'}}>{it.precios[i % it.precios.length]}</div>}
+                </div>
+              ))}
+            </div>
+            {it.barra && <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: w * 0.16, background: it.barra, font: `900 ${w * 0.07}px/${w * 0.16}px 'M Black'`, color: '#fff', textAlign: 'center'}}>{it.titulo ?? ''}</div>}
+          </div>
+        </div>
+      );
+    }
+    case 'carrusel': {
+      // fila de tarjetas (posters, productos) que se desliza
+      const fotos: string[] = it.fotos ?? [];
+      const w = it.w ?? 300;
+      const h = it.h ?? w * 1.45;
+      const desp = t * (it.vel ?? 2.2);
+      return (
+        <div style={{position: 'absolute', left: 0, right: 0, top: y, height: h + 60, overflow: 'visible', opacity: op}}>
+          {it.titulo && <div style={{position: 'absolute', left: x, top: -54, font: `800 40px 'D Sans'`, color: '#fff'}}>{it.titulo}</div>}
+          {[...fotos, ...fotos].map((f, i) => {
+            const e = sal(tr(t - i * 3, 0, 12));
+            const foco = it.foco === i;
+            return (
+              <div key={i} style={{position: 'absolute', left: x + i * (w + 26) - desp, top: (1 - e) * 80, width: w, height: h, borderRadius: 16, overflow: 'hidden', background: it.colores?.[i % it.colores.length] ?? '#1B1D24', opacity: e, boxShadow: foco ? `0 0 0 5px ${it.color ?? '#E50914'}, 0 30px 70px rgba(0,0,0,0.7)` : '0 24px 60px rgba(0,0,0,0.6)', transform: `scale(${foco ? 1.08 : 1})`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+                {f && <img src={staticFile('vox/media/' + f + '.webp')} style={{maxWidth: '88%', maxHeight: '80%'}} />}
+                {it.textos?.[i % it.textos.length] && <div style={{position: 'absolute', left: 14, right: 14, bottom: 12, font: `800 ${w * 0.09}px 'M Black'`, color: '#fff', textShadow: '0 3px 10px rgba(0,0,0,0.8)'}}>{it.textos[i % it.textos.length]}</div>}
+              </div>
+            );
+          })}
+        </div>
+      );
+    }
+    case 'ruta': {
+      // plano de ciudad dibujado con una ruta que se traza y un punto que la recorre
+      const pts: number[][] = it.pts ?? [[300, 800], [700, 800], [700, 400], [1300, 400], [1300, 250]];
+      const u = io(tr(t, it.dt0 ?? 6, it.dur ?? 70));
+      const L = pts.slice(1).reduce((a, q, i) => a + Math.hypot(q[0] - pts[i][0], q[1] - pts[i][1]), 0);
+      let rest = L * u;
+      let pos = pts[0];
+      for (let i = 1; i < pts.length; i++) {
+        const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+        if (rest <= d) { pos = [lerp(pts[i - 1][0], pts[i][0], rest / d), lerp(pts[i - 1][1], pts[i][1], rest / d)]; break; }
+        rest -= d; pos = pts[i];
+      }
+      const c = it.color ?? '#FFC244';
+      return (
+        <svg width={1920} height={1080} style={{position: 'absolute', opacity: op * tr(t, 0, 8)}}>
+          <rect x={0} y={0} width={1920} height={1080} fill={it.fondo ?? '#14171E'} opacity={0.82} />
+          {Array.from({length: 14}, (_, i) => <line key={'a' + i} x1={0} y1={60 + i * 75 + (i % 3) * 9} x2={1920} y2={40 + i * 75} stroke="#2A2F3B" strokeWidth={i % 4 ? 10 : 22} />)}
+          {Array.from({length: 22}, (_, i) => <line key={'b' + i} x1={50 + i * 90 + (i % 4) * 11} y1={0} x2={70 + i * 90} y2={1080} stroke="#2A2F3B" strokeWidth={i % 5 ? 10 : 24} />)}
+          <polyline points={pts.map((q) => q.join(',')).join(' ')} fill="none" stroke={c} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={L} strokeDashoffset={L * (1 - u)} style={{filter: `drop-shadow(0 0 12px ${c})`}} />
+          <circle cx={pts[0][0]} cy={pts[0][1]} r={22} fill="#fff" stroke={c} strokeWidth={8} />
+          <circle cx={pts[pts.length - 1][0]} cy={pts[pts.length - 1][1]} r={22} fill={c} />
+          <circle cx={pos[0]} cy={pos[1]} r={18 + 4 * Math.sin(t / 3)} fill={c} stroke="#fff" strokeWidth={6} />
+        </svg>
+      );
+    }
     case 'velo':
       return <AbsoluteFill style={{background: it.color ?? 'rgba(8,9,12,0.55)', opacity: tr(t, 0, 10) * op}} />;
   }
   return null;
+};
+
+/** Entrada y salida de cada pieza segun el estilo del video (o `en` en la pieza). */
+const SIN_ENTRADA = new Set(['velo', 'mapa', 'rejilla', 'serie', 'cita']);
+const Pieza: React.FC<{it: Item; ep: EP; cam: any}> = (props) => {
+  const {it, ep} = props;
+  const es = useEstilo();
+  const tipo: string = it.en ?? es.entrada ?? 'sube';
+  if (tipo === 'sube' || SIN_ENTRADA.has(it.k)) return <PiezaBase {...props} />;
+  const t = ep.p(it.p ?? 0) - (it.dt ?? 0);
+  if (t < 0) return null;
+  const ts = it.sale !== undefined ? ep.p(it.sale) : -1;
+  const e = sal(c01(t / 14));
+  const v = ts >= 0 ? io(c01(ts / 9)) : 0;
+  const ox = it.k === 'flecha' ? (it.x0 + it.x1) / 2 : it.k === 'par' || it.k === 'ticket' || it.k === 'cita' ? (it.x ?? 960) + (it.w ?? 600) / 2 : (it.x ?? 960);
+  const oy = it.k === 'flecha' ? (it.y0 + it.y1) / 2 : it.k === 'im' ? (it.y ?? 540) - (it.w ?? 400) * 0.4 : (it.y ?? 540);
+  const q = 1 - e;
+  let tf = '';
+  let fl = '';
+  let clip: string | undefined;
+  if (tipo === 'flip') tf = `perspective(1400px) rotateX(${q * 78}deg)`;
+  else if (tipo === 'enfoque') { tf = `scale(${1.14 - 0.14 * e})`; fl = `blur(${(q * 16).toFixed(1)}px)`; }
+  else if (tipo === 'elastico') tf = `scale(${t < 0 ? 0 : 0.2 + 0.8 * rebote(t / 13, 1.7)})`;
+  else if (tipo === 'barrido') { tf = `translateX(${q * 280}px) skewX(${-q * 14}deg)`; fl = `blur(${(q * 9).toFixed(1)}px)`; }
+  else if (tipo === 'giro') tf = `rotate(${-q * 16}deg) scale(${0.78 + 0.22 * e})`;
+  else if (tipo === 'mascara') { const der = ox - 520 + 1100 * e; clip = `inset(-200px ${Math.max(0, 1920 - der)}px -200px -200px)`; tf = `translateX(${q * 40}px)`; }
+  if (v > 0) { tf += ` translateX(${-v * 240}px)`; fl += ` blur(${(v * 10).toFixed(1)}px)`; }
+  return (
+    <div style={{position: 'absolute', inset: 0, transformOrigin: `${ox}px ${oy}px`, transform: tf || undefined, filter: fl.trim() || undefined, clipPath: clip, opacity: (tipo === 'enfoque' ? 0.2 + 0.8 * e : 1) * (1 - v)}}>
+      <PiezaBase {...props} />
+    </div>
+  );
 };
 
 /** Avisa por consola de los rotulos que se salen del cuadro o se pisan. */
@@ -507,12 +704,66 @@ export const Libre: React.FC<EP> = (ep) => {
       continueRender(h);
     };
   });
+  const es = useEstilo();
+  const marca = useMarca();
+  const idx = useContext(IdxCtx);
+  const camaras = es.camaras ?? [];
+  const tipoCam = d.camara ?? (camaras.length ? camaras[idx % camaras.length] : 'fija');
+  const u = c01(t / Math.max(1, dur));
+  const uc = io(u);
+  const camTf =
+    tipoCam === 'empuje' ? `scale(${1 + 0.07 * uc})` :
+    tipoCam === 'paneo' ? `translateX(${36 - 72 * uc}px) scale(1.03)` :
+    tipoCam === 'grua' ? `translateY(${26 - 52 * uc}px) scale(1.03)` :
+    tipoCam === 'orbita' ? `perspective(2200px) rotateY(${3.5 - 7 * uc}deg) scale(1.04)` :
+    tipoCam === 'alejar' ? `scale(${1.09 - 0.09 * uc})` : undefined;
+  const fondo = d.fondo ?? es.fondo ?? 'clip';
+  const F = <Fondo ep={ep} luz={d.luz ?? 0.86} blur={d.blur ?? 5} arriba={d.arriba ?? 0.5} abajo={d.abajo ?? 0.4} />;
   return (
     <AbsoluteFill ref={raiz}>
-      {!mapa && <Fondo ep={ep} luz={d.luz ?? 0.86} blur={d.blur ?? 5} arriba={d.arriba ?? 0.5} abajo={d.abajo ?? 0.4} />}
-      {items.map((it, i) => (
-        <Pieza key={i} it={it} ep={ep} cam={cam} />
-      ))}
+      {!mapa && fondo === 'clip' && F}
+      {!mapa && fondo === 'duotono' && (
+        <AbsoluteFill>
+          <AbsoluteFill style={{filter: 'grayscale(1) contrast(1.15)'}}>{F}</AbsoluteFill>
+          <AbsoluteFill style={{background: `linear-gradient(135deg, ${marca.oscuro} 0%, ${marca.color} 100%)`, mixBlendMode: 'color', opacity: 0.85}} />
+          <AbsoluteFill style={{background: `linear-gradient(180deg, ${marca.oscuro}AA 0%, transparent 40%, ${marca.oscuro}CC 100%)`}} />
+        </AbsoluteFill>
+      )}
+      {!mapa && fondo === 'marco' && (
+        <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 40%, ${marca.color}55 0%, ${marca.oscuro} 70%, #07080B 100%)`}}>
+          <div style={{position: 'absolute', left: 70, top: 60, right: 70, bottom: 60, borderRadius: 34, overflow: 'hidden', boxShadow: '0 50px 120px rgba(0,0,0,0.65), inset 0 0 0 2px rgba(255,255,255,0.12)', transform: `perspective(2400px) rotateX(${2 - 2 * u}deg) scale(${0.97 + 0.02 * u})`}}>{F}</div>
+        </AbsoluteFill>
+      )}
+      {!mapa && fondo === 'partido' && (
+        <AbsoluteFill style={{background: marca.oscuro}}>
+          <div style={{position: 'absolute', top: 0, bottom: 0, left: 760, right: 0, overflow: 'hidden', clipPath: 'polygon(14% 0, 100% 0, 100% 100%, 0 100%)'}}>{F}</div>
+          <div style={{position: 'absolute', top: 0, bottom: 0, left: 760, width: 12, background: marca.acento, transform: 'skewX(-7.6deg)', transformOrigin: '0 100%', opacity: 0.9}} />
+        </AbsoluteFill>
+      )}
+      {!mapa && fondo === 'rejilla' && (
+        <AbsoluteFill>
+          {F}
+          <AbsoluteFill style={{background: `linear-gradient(180deg, ${marca.oscuro}55, ${marca.oscuro}AA)`}} />
+          <svg width={1920} height={1080} style={{position: 'absolute', opacity: 0.35}}>
+            {Array.from({length: 23}, (_, i) => <line key={'v' + i} x1={960 + (i - 11) * 60} y1={560} x2={960 + (i - 11) * 300} y2={1080} stroke={marca.acento} strokeWidth={1.5} />)}
+            {Array.from({length: 9}, (_, i) => { const yy = 560 + Math.pow((i + ((t / 30) % 1)) / 9, 2) * 520; return <line key={'h' + i} x1={0} y1={yy} x2={1920} y2={yy} stroke={marca.acento} strokeWidth={1.5} />; })}
+          </svg>
+          <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 52%, ${marca.acento}33 0%, transparent 45%)`}} />
+        </AbsoluteFill>
+      )}
+      {es.particulas && (
+        <svg width={1920} height={1080} style={{position: 'absolute', opacity: 0.5}}>
+          {Array.from({length: 38}, (_, i) => { const a = (i * 7919) % 1920; const b = (i * 3571) % 1080; const r = 1.5 + (i % 4); const y2 = (b - (t + i * 13) * (0.4 + (i % 5) * 0.15)) % 1080; return <circle key={i} cx={a + Math.sin((t + i * 20) / 40) * 20} cy={y2 < 0 ? y2 + 1080 : y2} r={r} fill={i % 3 ? '#fff' : marca.acento} opacity={0.25 + (i % 4) * 0.12} />; })}
+        </svg>
+      )}
+      <AbsoluteFill style={{transform: camTf, transformOrigin: '50% 55%'}}>
+        {items.map((it, i) => (
+          <Pieza key={i} it={it} ep={ep} cam={cam} />
+        ))}
+      </AbsoluteFill>
+      {es.luces && (
+        <AbsoluteFill style={{pointerEvents: 'none', mixBlendMode: 'screen', opacity: 0.55, background: `radial-gradient(ellipse 40% 70% at ${-30 + 160 * ((t + idx * 37) % 160) / 160}% 30%, ${marca.acento}66 0%, transparent 70%)`}} />
+      )}
     </AbsoluteFill>
   );
 };

@@ -31,6 +31,15 @@ export type Estilo = {
   vineta?: number;
   filtro?: string; // CSS filter de todo el cuadro
   tinta?: string; // color de las palabras resaltadas
+  // ---- capa «pro» (dic. 2026)
+  entrada?: 'sube' | 'mascara' | 'flip' | 'enfoque' | 'elastico' | 'barrido' | 'giro'; // como entra cada pieza
+  camaras?: ('empuje' | 'paneo' | 'grua' | 'orbita' | 'alejar' | 'fija')[]; // se reparten por planos
+  cortes?: ('whip' | 'whipv' | 'zoom' | 'flash' | 'giro' | 'corte')[]; // transicion en cada corte, se reparten
+  fondo?: 'clip' | 'duotono' | 'marco' | 'partido' | 'rejilla'; // como se trata el metraje de fondo
+  titulo?: 'bloque' | 'palabras'; // titulos de golpe o palabra a palabra
+  luces?: boolean; // destellos de luz que cruzan el cuadro
+  particulas?: boolean;
+  cine?: boolean; // bandas negras de cine arriba y abajo
 };
 export type Marca = {nombre: string; color: string; claro: string; oscuro: string; acento: string; estilo?: Estilo};
 export const MarcaCtx = createContext<Marca>({nombre: 'MARCA', color: '#12B25E', claro: '#1FD877', oscuro: '#053D22', acento: '#FF7A1A'});

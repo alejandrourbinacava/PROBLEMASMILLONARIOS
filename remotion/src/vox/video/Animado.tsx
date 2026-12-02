@@ -274,8 +274,25 @@ export const Animado: React.FC<{spec: Spec}> = ({spec}) => {
           const claro = e.d?.claro;
           // empujon de entrada: el corte seco se nota menos y cada plano «aterriza»
           const g = es.golpe && idx > 0 && e.tipo !== 'capitulo' ? 1 - sal(c01(t / 7)) : 0;
+          // transicion propia en cada corte (estilo.cortes, repartidas por planos)
+          const L = 8;
+          const cs = es.cortes ?? [];
+          const tin = cs.length && idx > 0 ? cs[idx % cs.length] : 'corte';
+          const tout = cs.length && idx + 1 < spec.escenas.length ? cs[(idx + 1) % cs.length] : 'corte';
+          const a = tin !== 'corte' && t < L ? 1 - sal(c01(t / L)) : 0; // entra
+          const b = tout !== 'corte' && t > dur - L ? io(c01((t - (dur - L)) / L)) : 0; // sale
+          const efecto = (k: string, q: number, dir: number) =>
+            k === 'whip' ? {tf: `translateX(${dir * q * 12}%) scale(${1 + 0.3 * q})`, fl: `blur(${(q * 18).toFixed(1)}px)`} :
+            k === 'whipv' ? {tf: `translateY(${dir * q * 12}%) scale(${1 + 0.3 * q})`, fl: `blur(${(q * 16).toFixed(1)}px)`} :
+            k === 'zoom' ? {tf: `scale(${dir > 0 ? 1 + 0.35 * q : 1 + 0.6 * q})`, fl: `blur(${(q * 12).toFixed(1)}px)`} :
+            k === 'giro' ? {tf: `perspective(1600px) rotateY(${dir * q * 22}deg) scale(${1 + 0.25 * q})`, fl: `blur(${(q * 6).toFixed(1)}px)`} :
+            k === 'flash' ? {tf: '', fl: `brightness(${(1 + q * 3).toFixed(2)})`} : {tf: '', fl: ''};
+          const ea = a ? efecto(tin, a, 1) : {tf: '', fl: ''};
+          const eb = b ? efecto(tout, b, -1) : {tf: '', fl: ''};
+          const tfc = [g ? `scale(${1 + 0.045 * g})` : '', ea.tf, eb.tf].join(' ').trim();
+          const flc = [g ? `blur(${(5 * g).toFixed(2)}px)` : '', ea.fl, eb.fl].join(' ').trim();
           return (
-            <AbsoluteFill key={e.id} style={{background: FONDO, transform: g ? `scale(${1 + 0.045 * g})` : undefined, filter: g ? `blur(${(5 * g).toFixed(2)}px)` : undefined}}>
+            <AbsoluteFill key={e.id} style={{background: FONDO, transform: tfc || undefined, filter: flc || undefined}}>
               <IdxCtx.Provider value={idx}>
                 <FondoCtx.Provider value={e.tipo === 'anim' && e.fondoClip ? <FondoReal ctx={ep.ctx} t={t} dur={dur} blur={13} luz={0.3} /> : null}>
                   {e.tipo === 'broll' ? <Broll {...ep} e={e} f={f} fps={fps} /> : C ? <C {...ep} /> : null}
@@ -290,6 +307,12 @@ export const Animado: React.FC<{spec: Spec}> = ({spec}) => {
           );
         })}
         <Transiciones spec={spec} f={f} es={es} />
+        {es.cine && (
+          <>
+            <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 92, background: '#000'}} />
+            <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 92, background: '#000'}} />
+          </>
+        )}
         <AbsoluteFill style={{background: `radial-gradient(ellipse at center, rgba(0,0,0,0) 62%, rgba(0,0,0,${es.vineta ?? 0.26}) 100%)`, pointerEvents: 'none'}} />
         {/* grano de pelicula, igual en todo el video: quita el aspecto de vector limpio */}
         <AbsoluteFill style={{overflow: 'hidden', mixBlendMode: 'overlay', opacity: es.grano ?? 0.17, pointerEvents: 'none'}}>

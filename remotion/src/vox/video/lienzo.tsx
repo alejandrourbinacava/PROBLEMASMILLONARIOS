@@ -308,7 +308,7 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
     case 'nota':
       return (
         <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%) rotate(${it.rot ?? -3}deg)`, font: `600 ${it.tam ?? 60}px/1.1 'C Mano'`, color: col(it.color, P.rojo), whiteSpace: 'nowrap',
-                     clipPath: `inset(-30% ${((1 - c01(t / 18)) * 100).toFixed(1)}% -30% 0)`}}>
+                     clipPath: `inset(-30% ${((1 - c01(t / 18)) * 110 - 10).toFixed(1)}% -30% -4%)`}}>
           {it.t}
         </div>
       );

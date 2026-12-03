@@ -1,0 +1,9031 @@
+{
+ "fps": 25,
+ "total": 13617,
+ "marca": {
+  "nombre": "NETFLIX",
+  "color": "#E50914",
+  "claro": "#F5F5F1",
+  "oscuro": "#141414",
+  "acento": "#E50914",
+  "estilo": {
+   "nombre": "vox_jh_netflix",
+   "cortes": [
+    "corte"
+   ],
+   "grano": 0.06,
+   "vineta": 0.2
+  }
+ },
+ "escenas": [
+  {
+   "id": "e00_anim",
+   "f0": 0,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, 08-02-2023",
+   "pasos": [
+    0,
+    197
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Febrero de 2023",
+      "x": 120,
+      "y": 900,
+      "tam": 76,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        122,
+        952
+       ],
+       [
+        572,
+        952
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "fijo": true,
+      "k": "traza",
+      "dt": 16
+     },
+     {
+      "t": "Netflix: se acabó compartir la contraseña",
+      "x": 124,
+      "y": 994,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "dt": 20
+     },
+     {
+      "t": "Si sigues compartiendo, pagas",
+      "x": 124,
+      "y": 780,
+      "color": "rojo",
+      "tam": 42,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 1
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 266,
+   "fondoClip": [
+    {
+     "src": "smartphone_app_scrolling_hands_65.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e01_anim",
+   "f0": 266,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Kantar vía Bloomberg Línea, 26-04-2023 · Kantar vía Xataka Móvil",
+   "pasos": [
+    4,
+    50,
+    198,
+    242,
+    304
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "#2A2A30",
+      "k": "mancha",
+      "sale": 3
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "#2A2A30",
+      "k": "mancha",
+      "sale": 3
+     },
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 50,
+      "k": "traza",
+      "sale": 3
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "dt": 30,
+      "sale": 3
+     },
+     {
+      "t": "España",
+      "x": 700,
+      "y": 330,
+      "tam": 60,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 10,
+      "sale": 3
+     },
+     {
+      "t": "≈ 1 millón",
+      "x": 700,
+      "y": 560,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "sale": 3
+     },
+     {
+      "t": "de usuarios menos en 3 meses · según Kantar",
+      "x": 700,
+      "y": 660,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 8,
+      "sale": 3
+     },
+     {
+      "t": "Bajas × 3",
+      "x": 700,
+      "y": 780,
+      "color": "ama",
+      "tam": 48,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 2,
+      "sale": 3
+     },
+     {
+      "src": "g_movil",
+      "x": 1650,
+      "y": 1000,
+      "w": 420,
+      "k": "foto"
+     },
+     {
+      "pts": [
+       [
+        1496.7,
+        311.7799769850403
+       ],
+       [
+        1675.2,
+        311.7799769850403
+       ],
+       [
+        1675.2,
+        730.3880322209436
+       ],
+       [
+        1496.7,
+        730.3880322209436
+       ]
+      ],
+      "color": "#0E0F13",
+      "k": "mancha",
+      "dt": 3
+     },
+     {
+      "t": "Baja",
+      "x": 1585.95,
+      "y": 491.08400460299197,
+      "tam": 50,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "confirmar",
+      "x": 1585.95,
+      "y": 561.084004602992,
+      "tam": 18,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "Sube el precio",
+      "x": 2150,
+      "y": 900,
+      "color": "rojo",
+      "tam": 50,
+      "a": "c",
+      "k": "pildora",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        2150,
+        860
+       ],
+       [
+        2150,
+        760
+       ],
+       [
+        2450,
+        760
+       ]
+      ],
+      "color": "texto",
+      "w": 4,
+      "dur": 18,
+      "k": "traza",
+      "p": 4
+     },
+     {
+      "t": "Otra vez",
+      "x": 2450,
+      "y": 760,
+      "color": "rojo",
+      "tam": 50,
+      "a": "c",
+      "k": "pildora",
+      "p": 4,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        2450,
+        720
+       ],
+       [
+        2450,
+        620
+       ],
+       [
+        2750,
+        620
+       ]
+      ],
+      "color": "texto",
+      "w": 4,
+      "dur": 18,
+      "k": "traza",
+      "p": 4,
+      "dt": 14
+     },
+     {
+      "t": "Y otra",
+      "x": 2750,
+      "y": 620,
+      "color": "rojo",
+      "tam": 50,
+      "a": "c",
+      "k": "pildora",
+      "p": 4,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 600,
+      "z": 0.95
+     },
+     {
+      "p": 3,
+      "x": 2080,
+      "y": 700,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 607
+  },
+  {
+   "id": "e02_anim",
+   "f0": 607,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, carta a los accionistas, 20-01-2026",
+   "pasos": [
+    4,
+    184,
+    208
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_globo",
+      "x": 500,
+      "y": 1000,
+      "w": 500,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "t": "> 325 M",
+      "x": 1250,
+      "y": 390,
+      "tam": 200,
+      "a": "c",
+      "color": "tinta",
+      "k": "cifra",
+      "dt": 6
+     },
+     {
+      "t": "suscripciones de pago en todo el mundo · finales de 2025",
+      "x": 1250,
+      "y": 520,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "t": "Más que nunca",
+      "x": 1250,
+      "y": 640,
+      "color": "rojo",
+      "tam": 50,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "Y con el *mayor margen* de su historia",
+      "x": 1250,
+      "y": 830,
+      "tam": 62,
+      "a": "c",
+      "marca": 2,
+      "dtMarca": 20,
+      "k": "titulo",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 590,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 859
+  },
+  {
+   "id": "e03_anim",
+   "f0": 859,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    32,
+    53,
+    98
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Prohíbe compartir",
+      "x": 340,
+      "y": 300,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "t": "Sube precios",
+      "x": 920,
+      "y": 300,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "Y la gente paga más",
+      "x": 1530,
+      "y": 300,
+      "color": "ama",
+      "tam": 40,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "x": 1530,
+      "y": 600,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "¿Cómo es *posible*?",
+      "x": 620,
+      "y": 640,
+      "tam": 110,
+      "a": "c",
+      "marca": 3,
+      "dtMarca": 14,
+      "k": "titulo",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 986,
+   "fondoClip": [
+    {
+     "src": "smartphone_payment_hand_37.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e04_anim",
+   "f0": 986,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 1",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "papel",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Una reunión *en Dallas*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Año 2000 · una empresa que castigaba a sus clientes",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 1153,
+   "fondoClip": [
+    {
+     "src": "city_skyline_night_lights_aerial_45.mp4",
+     "desde": 0.38,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e05_anim",
+   "f0": 1153,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Fundadores y exdirectivo de Blockbuster, a Variety (2013)",
+   "pasos": [
+    4,
+    125,
+    163
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Año 2000",
+      "x": 260,
+      "y": 170,
+      "tam": 64,
+      "a": "i",
+      "color": "ama",
+      "k": "rotulo"
+     },
+     {
+      "t": "Reed Hastings",
+      "x": 470,
+      "y": 400,
+      "color": "azul",
+      "tam": 46,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "dt": 6
+     },
+     {
+      "t": "Marc Randolph",
+      "x": 470,
+      "y": 500,
+      "color": "azul",
+      "tam": 46,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "dt": 12
+     },
+     {
+      "t": "fundadores de una empresa pequeña",
+      "x": 470,
+      "y": 590,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        760,
+        450
+       ],
+       [
+        1130,
+        450
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "t": "Dallas (Texas)",
+      "x": 1170,
+      "y": 450,
+      "tam": 60,
+      "a": "i",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "Sede de Blockbuster",
+      "x": 1420,
+      "y": 560,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "el gigante del alquiler de películas",
+      "x": 1420,
+      "y": 640,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "x": 1420,
+      "y": 870,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 1428,
+   "fondoClip": [
+    {
+     "src": "official_archive_folders_32.mp4",
+     "desde": 0.06,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e06_anim",
+   "f0": 1428,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Fundadores y exdirectivo de Blockbuster, a Variety (2013)",
+   "pasos": [
+    4,
+    65,
+    89,
+    135
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Le ofrecen su propia empresa: *Netflix*",
+      "x": 960,
+      "y": 200,
+      "tam": 76,
+      "a": "c",
+      "marca": 1,
+      "dtMarca": 4,
+      "k": "titulo"
+     },
+     {
+      "src": "g_escritura",
+      "x": 600,
+      "y": 800,
+      "w": 640,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "t": "El precio",
+      "x": 1380,
+      "y": 420,
+      "tam": 60,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "≈ 54 M€",
+      "x": 1380,
+      "y": 600,
+      "tam": 170,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 3
+     },
+     {
+      "t": "al cambio de entonces",
+      "x": 1380,
+      "y": 720,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 1654
+  },
+  {
+   "id": "e07_anim",
+   "f0": 1654,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Fortune, 14-04-2023 · Newsweek",
+   "pasos": [
+    4,
+    137,
+    173,
+    236
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Blockbuster dijo que no",
+      "x": 960,
+      "y": 150,
+      "tam": 64,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        960,
+        240
+       ],
+       [
+        960,
+        700
+       ]
+      ],
+      "color": "texto",
+      "w": 3,
+      "dur": 20,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "t": "Randolph, en su libro",
+      "x": 560,
+      "y": 280,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "el jefe de Blockbuster, John Antioco…",
+      "x": 560,
+      "y": 380,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "«se aguantaba la risa»",
+      "x": 560,
+      "y": 500,
+      "tam": 64,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 1
+     },
+     {
+      "t": "Antioco",
+      "x": 1360,
+      "y": 280,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "confirma la visita",
+      "x": 1360,
+      "y": 380,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "niega negociaciones serias",
+      "x": 1360,
+      "y": 450,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 3
+     },
+     {
+      "x": 1360,
+      "y": 450,
+      "rx": 260,
+      "ry": 50,
+      "color": "rojo",
+      "k": "circulo",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 960,
+      "y": 860,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 1949,
+   "fondoClip": [
+    {
+     "src": "investors_discussing_documents_office_152.mp4",
+     "desde": 0.0,
+     "rate": 0.941,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e08_anim",
+   "f0": 1949,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Variety, 2013",
+   "pasos": [
+    4,
+    118
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "un exdirectivo de Blockbuster, años después, a la revista Variety",
+      "x": 960,
+      "y": 150,
+      "tam": 26,
+      "a": "c",
+      "k": "texto"
+     },
+     {
+      "src": "g_periodico",
+      "x": 520,
+      "y": 1000,
+      "w": 760,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "titular": "«Teníamos la opción de comprar Netflix (…) y *no lo hicimos*»",
+      "x": 1150,
+      "y": 470,
+      "w": 1000,
+      "marca": 1,
+      "tam": 58,
+      "dtMarca": 50,
+      "rot": -1.0,
+      "cabecera": "Problemas Millonarios · Hemeroteca",
+      "fecha": "2013",
+      "fuente": "Variety, 2013",
+      "lineas": 2,
+      "k": "recorte",
+      "p": 1
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1020,
+      "y": 540,
+      "z": 1.04,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 2169
+  },
+  {
+   "id": "e09_anim",
+   "f0": 2169,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "AP vía HeraldNet · CNN Money, 20-12-2004",
+   "pasos": [
+    4,
+    96,
+    121,
+    187,
+    357
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Su negocio funcionaba",
+      "x": 600,
+      "y": 200,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "Y una parte: *las multas*",
+      "x": 600,
+      "y": 320,
+      "tam": 84,
+      "a": "c",
+      "marca": 1,
+      "dtMarca": 16,
+      "k": "titulo",
+      "p": 1
+     },
+     {
+      "src": "g_reloj",
+      "x": 1450,
+      "y": 520,
+      "w": 260,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "t": "Devolver tarde = recargo",
+      "x": 1450,
+      "y": 610,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        260,
+        780
+       ],
+       [
+        1660,
+        780
+       ],
+       [
+        1660,
+        880
+       ],
+       [
+        260,
+        880
+       ]
+      ],
+      "color": "#2A2B33",
+      "k": "mancha",
+      "p": 3
+     },
+     {
+      "x": 260,
+      "y": 830,
+      "w": 266,
+      "color": "rojo",
+      "h": 100,
+      "dur": 30,
+      "k": "barra",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "19 %",
+      "x": 640,
+      "y": 830,
+      "tam": 66,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 30
+     },
+     {
+      "t": "de los ingresos de Blockbuster en 2000 · según AP",
+      "x": 960,
+      "y": 930,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "t": "otras estimaciones: bastante menos",
+      "x": 1250,
+      "y": 1010,
+      "tam": 50,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 460,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 600,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 2653
+  },
+  {
+   "id": "e10_anim",
+   "f0": 2653,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Blockbuster, documento ante la SEC, diciembre de 2004",
+   "pasos": [
+    4,
+    103,
+    180,
+    300
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Enero de 2005",
+      "x": 560,
+      "y": 200,
+      "color": "rojo",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "t": "Blockbuster quita las multas en EE. UU.",
+      "x": 560,
+      "y": 290,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "t": "y hace la cuenta ante el regulador de la bolsa",
+      "x": 560,
+      "y": 340,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 1440,
+      "y": 290,
+      "w": 560,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "x": 200,
+      "y": 540,
+      "cols": 2,
+      "filas": 2,
+      "cw": 620,
+      "ch": 150,
+      "color": "texto",
+      "w": 3,
+      "k": "tabla",
+      "p": 2
+     },
+     {
+      "t": "Ingresos a los que renuncia",
+      "x": 510,
+      "y": 615,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "345–390 M€",
+      "x": 1130,
+      "y": 615,
+      "tam": 76,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "Beneficio",
+      "x": 510,
+      "y": 765,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 3
+     },
+     {
+      "t": "215–260 M€",
+      "x": 1130,
+      "y": 765,
+      "tam": 76,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "en un solo año",
+      "x": 1600,
+      "y": 700,
+      "tam": 58,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 3,
+      "dt": 30
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 3037,
+   "fondoClip": [
+    {
+     "src": "stamping_papers_office_desk_d10.mp4",
+     "desde": 0.0,
+     "rate": 0.731,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e11_anim",
+   "f0": 3037,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    33,
+    180
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_tele",
+      "x": 740,
+      "y": 880,
+      "w": 1000,
+      "k": "foto"
+     },
+     {
+      "pts": [
+       [
+        280.0,
+        222.0
+       ],
+       [
+        1200.0,
+        222.0
+       ],
+       [
+        1200.0,
+        838.0
+       ],
+       [
+        280.0,
+        838.0
+       ]
+      ],
+      "color": "#0E0F13",
+      "k": "mancha",
+      "dt": 3
+     },
+     {
+      "t": "Netflix, hoy",
+      "x": 740,
+      "y": 120,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "Nada que devolver",
+      "x": 740.0,
+      "y": 530.0,
+      "tam": 58,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "veinte años después de Dallas",
+      "x": 1580,
+      "y": 360,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "t": "Su propio recargo",
+      "x": 1580,
+      "y": 450,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 3261
+  },
+  {
+   "id": "e12_anim",
+   "f0": 3261,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 2",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "papel",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Un solo *hogar*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "8-2-2023 · Canadá, Nueva Zelanda, Portugal y España",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 3458,
+   "fondoClip": [
+    {
+     "src": "harbour_town_night_aerial_d26.mp4",
+     "desde": 0.0,
+     "rate": 0.866,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e13_anim",
+   "f0": 3458,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, 08-02-2023",
+   "pasos": [
+    4,
+    78,
+    125,
+    215,
+    314,
+    347
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "titular": "Cada cuenta de Netflix está diseñada para *un solo hogar*",
+      "x": 760,
+      "y": 470,
+      "w": 1000,
+      "marca": 1,
+      "tam": 62,
+      "dtMarca": 10,
+      "rot": -1.0,
+      "cabecera": "Comunicado de Netflix",
+      "fecha": "8-2-2023",
+      "fuente": "Netflix, 08-02-2023",
+      "lineas": 2,
+      "k": "recorte"
+     },
+     {
+      "src": "g_casa",
+      "x": 2300,
+      "y": 1060,
+      "w": 400,
+      "k": "foto",
+      "dt": 10
+     },
+     {
+      "t": "Titular",
+      "x": 2300,
+      "y": 440,
+      "color": "azul",
+      "tam": 46,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "dt": 20
+     },
+     {
+      "t": "Alguien de fuera de tu casa",
+      "x": 3150,
+      "y": 560,
+      "color": "rojo",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "tenía que hacerse su cuenta…",
+      "x": 3150,
+      "y": 650,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        2800,
+        780
+       ],
+       [
+        2530,
+        780
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 3
+     },
+     {
+      "t": "…o miembro extra: 5,99 € al mes",
+      "x": 3150,
+      "y": 780,
+      "color": "ama",
+      "tam": 40,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "x": 2300,
+      "y": 440,
+      "rx": 150,
+      "ry": 56,
+      "color": "rojo",
+      "k": "circulo",
+      "p": 4
+     },
+     {
+      "t": "lo paga el titular",
+      "x": 2300,
+      "y": 1110,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 4,
+      "dt": 6
+     },
+     {
+      "t": "Solo en Estándar y Premium",
+      "x": 3150,
+      "y": 920,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 5
+     }
+    ],
+    "cam": [
+     {
+      "x": 840,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 2760,
+      "y": 760,
+      "z": 0.9,
+      "dur": 34
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 3866
+  },
+  {
+   "id": "e14_anim",
+   "f0": 3866,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Kantar vía Xataka Móvil",
+   "pasos": [
+    4,
+    76
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 540,
+      "y": 520,
+      "w": 760,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "En España",
+      "x": 1380,
+      "y": 240,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "1 de cada 10",
+      "x": 1380,
+      "y": 420,
+      "tam": 130,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "de los que seguían suscritos pensaba darse de baja",
+      "x": 1380,
+      "y": 540,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "según Kantar",
+      "x": 1380,
+      "y": 590,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "x": 1020,
+      "y": 720,
+      "r": 18,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "x": 1100,
+      "y": 720,
+      "r": 18,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 17
+     },
+     {
+      "x": 1180,
+      "y": 720,
+      "r": 18,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "x": 1260,
+      "y": 720,
+      "r": 18,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 23
+     },
+     {
+      "x": 1340,
+      "y": 720,
+      "r": 18,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 26
+     },
+     {
+      "x": 1420,
+      "y": 720,
+      "r": 18,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 29
+     },
+     {
+      "x": 1500,
+      "y": 720,
+      "r": 18,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 32
+     },
+     {
+      "x": 1580,
+      "y": 720,
+      "r": 18,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 35
+     },
+     {
+      "x": 1660,
+      "y": 720,
+      "r": 18,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 38
+     },
+     {
+      "x": 1740,
+      "y": 720,
+      "r": 18,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 41
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 980,
+      "y": 520,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 4045,
+   "fondoClip": [
+    {
+     "src": "woman_phone_stairs_d30.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e15_anim",
+   "f0": 4045,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Kantar, 1.er trimestre de 2023",
+   "pasos": [
+    4,
+    69,
+    188
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Los rivales lo aprovecharon",
+      "x": 960,
+      "y": 170,
+      "tam": 62,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "altas nuevas en España, 1.er trimestre de 2023",
+      "x": 960,
+      "y": 290,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        260,
+        380
+       ],
+       [
+        1660,
+        380
+       ],
+       [
+        1660,
+        480
+       ],
+       [
+        260,
+        480
+       ]
+      ],
+      "color": "#2A2B33",
+      "k": "mancha",
+      "p": 1
+     },
+     {
+      "x": 260,
+      "y": 430,
+      "w": 456,
+      "color": "azul",
+      "h": 100,
+      "dur": 30,
+      "k": "barra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "32,6 %",
+      "x": 840,
+      "y": 430,
+      "tam": 64,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "t": "SkyShowtime",
+      "x": 260,
+      "y": 530,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "Prime Video: la que más creció",
+      "x": 1260,
+      "y": 680,
+      "color": "ama",
+      "tam": 42,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "x": 520,
+      "y": 790,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 4298,
+   "fondoClip": [
+    {
+     "src": "b3_website_screen_scrolling_32.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e16_anim",
+   "f0": 4298,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "CNBC, 23-01-2024 · CBS",
+   "pasos": [
+    4,
+    38,
+    171
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 3",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "papel",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4,
+      "sale": 1
+     },
+     {
+      "t": "El manual *se equivocaba*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8,
+      "sale": 1
+     },
+     {
+      "t": "+13,1 M",
+      "x": 116,
+      "y": 760,
+      "tam": 170,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "suscriptores netos en el mundo · 4.º trimestre de 2023",
+      "x": 124,
+      "y": 870,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "El mejor 4.º trimestre de su historia",
+      "x": 120,
+      "y": 960,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "fijo": true,
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 2
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 4529,
+   "fondoClip": [
+    {
+     "src": "phone_screen_shopping_35.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e17_anim",
+   "f0": 4529,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "CNBC, 23-01-2024 · CBS",
+   "pasos": [
+    4,
+    97
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        300,
+        880
+       ],
+       [
+        1250,
+        880
+       ]
+      ],
+      "color": "texto",
+      "w": 3,
+      "dur": 16,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        880.0,
+        286
+       ],
+       [
+        1120.0,
+        286
+       ],
+       [
+        1120.0,
+        876
+       ],
+       [
+        880.0,
+        876
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha"
+     },
+     {
+      "t": "13,1 M",
+      "x": 1000,
+      "y": 240,
+      "tam": 80,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "dt": 6
+     },
+     {
+      "t": "4.º trim. 2023",
+      "x": 1000,
+      "y": 930,
+      "tam": 42,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        480.0,
+        530
+       ],
+       [
+        720.0,
+        530
+       ],
+       [
+        720.0,
+        876
+       ],
+       [
+        480.0,
+        876
+       ]
+      ],
+      "color": "texto",
+      "k": "mancha",
+      "dt": 14
+     },
+     {
+      "t": "7,7 M",
+      "x": 600,
+      "y": 480,
+      "tam": 80,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 20
+     },
+     {
+      "t": "4.º trim. 2022",
+      "x": 600,
+      "y": 930,
+      "tam": 42,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 20
+     },
+     {
+      "x": 1530,
+      "y": 480,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     },
+     {
+      "t": "la empresa lo atribuye, en parte,",
+      "x": 1530,
+      "y": 760,
+      "tam": 46,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 1
+     },
+     {
+      "t": "a cobrar por compartir",
+      "x": 1530,
+      "y": 830,
+      "tam": 46,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 1,
+      "dt": 16
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 4717,
+   "fondoClip": [
+    {
+     "src": "smartphone_payment_hand_37.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e18_anim",
+   "f0": 4717,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    27,
+    131
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_tele",
+      "x": 700,
+      "y": 900,
+      "w": 900,
+      "k": "foto"
+     },
+     {
+      "pts": [
+       [
+        286.0,
+        307.8
+       ],
+       [
+        1114.0,
+        307.8
+       ],
+       [
+        1114.0,
+        862.1999999999999
+       ],
+       [
+        286.0,
+        862.1999999999999
+       ]
+      ],
+      "color": "#0E0F13",
+      "k": "mancha",
+      "dt": 3
+     },
+     {
+      "t": "contraseña",
+      "x": 700.0,
+      "y": 480,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "• • • • • • • •",
+      "x": 700.0,
+      "y": 570,
+      "tam": 64,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "la de su cuñado",
+      "x": 700.0,
+      "y": 700,
+      "tam": 52,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "No quería dejar de verlo",
+      "x": 1540,
+      "y": 420,
+      "tam": 38,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "t": "Quería *no pagarlo*",
+      "x": 1540,
+      "y": 600,
+      "tam": 86,
+      "a": "c",
+      "marca": 2,
+      "dtMarca": 14,
+      "k": "titulo",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 4892
+  },
+  {
+   "id": "e19_anim",
+   "f0": 4892,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    57
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Le cerraron la puerta",
+      "x": 120,
+      "y": 900,
+      "tam": 76,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 6,
+      "sale": 1
+     },
+     {
+      "t": "No se fue: *sacó la tarjeta*",
+      "x": 116,
+      "y": 900,
+      "tam": 100,
+      "a": "i",
+      "marca": 1,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 14,
+      "k": "titulo",
+      "p": 1,
+      "dt": 4
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 4978,
+   "fondoClip": [
+    {
+     "src": "door_opening_closing_entrance_83.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    },
+    {
+     "src": "laptop_online_purchase_36.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 57
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e20_anim",
+   "f0": 4978,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    29
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "No eran clientes perdidos",
+      "x": 120,
+      "y": 900,
+      "tam": 76,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 6,
+      "sale": 1
+     },
+     {
+      "t": "Eran clientes *en espera*",
+      "x": 116,
+      "y": 900,
+      "tam": 110,
+      "a": "i",
+      "marca": 1,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 10,
+      "k": "titulo",
+      "p": 1
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 5072,
+   "fondoClip": [
+    {
+     "src": "people_sitting_waiting_hall_dark_20.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e21_anim",
+   "f0": 5072,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 4",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "papel",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Subir *el precio*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "El siguiente paso es evidente",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 5165,
+   "fondoClip": [
+    {
+     "src": "card_terminal_shop_counter_c22.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e22_anim",
+   "f0": 5165,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Xataka",
+   "pasos": [
+    4,
+    87,
+    270,
+    332,
+    382
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Netflix en España",
+      "x": 660,
+      "y": 170,
+      "tam": 56,
+      "a": "c",
+      "color": "ama",
+      "k": "rotulo"
+     },
+     {
+      "x": 200,
+      "y": 260,
+      "cols": 3,
+      "filas": 5,
+      "cw": 360,
+      "ch": 120,
+      "color": "texto",
+      "w": 3,
+      "k": "tabla"
+     },
+     {
+      "t": "Plan",
+      "x": 380,
+      "y": 320,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 4
+     },
+     {
+      "t": "Oct. 2025",
+      "x": 740,
+      "y": 320,
+      "tam": 44,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 4
+     },
+     {
+      "t": "Básico",
+      "x": 380,
+      "y": 422,
+      "tam": 36,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "7,99 €",
+      "x": 380,
+      "y": 466,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        250,
+        440
+       ],
+       [
+        510,
+        440
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 12,
+      "k": "traza",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "Eliminado",
+      "x": 740,
+      "y": 426,
+      "color": "rojo",
+      "tam": 30,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 22
+     },
+     {
+      "t": "oct. 2023",
+      "x": 740,
+      "y": 474,
+      "tam": 26,
+      "a": "c",
+      "color": "rojo",
+      "k": "texto",
+      "p": 1,
+      "dt": 26
+     },
+     {
+      "t": "Con anuncios",
+      "x": 380,
+      "y": 560,
+      "tam": 34,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "6,99 €",
+      "x": 740,
+      "y": 560,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "Estándar",
+      "x": 380,
+      "y": 680,
+      "tam": 34,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "t": "13,99 €",
+      "x": 740,
+      "y": 680,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "Premium",
+      "x": 380,
+      "y": 800,
+      "tam": 34,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 4
+     },
+     {
+      "t": "19,99 €",
+      "x": 740,
+      "y": 800,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "p": 4,
+      "dt": 6
+     },
+     {
+      "x": 1600,
+      "y": 540,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 940,
+      "y": 560,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 5621,
+   "fondoClip": [
+    {
+     "src": "monthly_subscription_payment_phone_41.mp4",
+     "desde": 0.0,
+     "rate": 0.605,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e23_anim",
+   "f0": 5621,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "MuyComputer, 21-04-2026 · El Independiente, 20-04-2026",
+   "pasos": [
+    4,
+    79,
+    158,
+    199,
+    268,
+    331
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Netflix en España",
+      "x": 660,
+      "y": 170,
+      "tam": 56,
+      "a": "c",
+      "color": "ama",
+      "k": "rotulo"
+     },
+     {
+      "x": 200,
+      "y": 260,
+      "cols": 3,
+      "filas": 5,
+      "cw": 360,
+      "ch": 120,
+      "color": "texto",
+      "w": 3,
+      "k": "tabla"
+     },
+     {
+      "t": "Plan",
+      "x": 380,
+      "y": 320,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 4
+     },
+     {
+      "t": "Oct. 2025",
+      "x": 740,
+      "y": 320,
+      "tam": 44,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 4
+     },
+     {
+      "t": "Básico",
+      "x": 380,
+      "y": 422,
+      "tam": 36,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "7,99 €",
+      "x": 380,
+      "y": 466,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        250,
+        440
+       ],
+       [
+        510,
+        440
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 12,
+      "k": "traza",
+      "dt": 16
+     },
+     {
+      "t": "Eliminado",
+      "x": 740,
+      "y": 426,
+      "color": "rojo",
+      "tam": 30,
+      "a": "c",
+      "k": "pildora",
+      "dt": 22
+     },
+     {
+      "t": "oct. 2023",
+      "x": 740,
+      "y": 474,
+      "tam": 26,
+      "a": "c",
+      "color": "rojo",
+      "k": "texto",
+      "dt": 26
+     },
+     {
+      "t": "Con anuncios",
+      "x": 380,
+      "y": 560,
+      "tam": 34,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "6,99 €",
+      "x": 740,
+      "y": 560,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 6
+     },
+     {
+      "t": "Estándar",
+      "x": 380,
+      "y": 680,
+      "tam": 34,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "13,99 €",
+      "x": 740,
+      "y": 680,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 6
+     },
+     {
+      "t": "Premium",
+      "x": 380,
+      "y": 800,
+      "tam": 34,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "19,99 €",
+      "x": 740,
+      "y": 800,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 6
+     },
+     {
+      "t": "20-4-2026",
+      "x": 1100,
+      "y": 320,
+      "tam": 44,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "t": "8,99 €",
+      "x": 1100,
+      "y": 560,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "+29 %",
+      "x": 1310,
+      "y": 560,
+      "color": "rojo",
+      "tam": 32,
+      "a": "i",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "14,99 €",
+      "x": 1100,
+      "y": 680,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 3
+     },
+     {
+      "t": "21,99 €",
+      "x": 1100,
+      "y": 800,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 4
+     },
+     {
+      "x": 1100,
+      "y": 800,
+      "rx": 150,
+      "ry": 52,
+      "color": "ama",
+      "k": "circulo",
+      "p": 5
+     },
+     {
+      "x": 1620,
+      "y": 300,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "t": "Más de 20 €",
+      "x": 1310,
+      "y": 800,
+      "color": "ama",
+      "tam": 32,
+      "a": "i",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 5,
+      "dt": 6
+     },
+     {
+      "t": "por primera vez",
+      "x": 1310,
+      "y": 860,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 5,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 940,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 4,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 6019,
+   "fondoClip": [
+    {
+     "src": "laptop_online_purchase_36.mp4",
+     "desde": 0.0,
+     "rate": 0.683,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e24_anim",
+   "f0": 6019,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "MuyComputer, 21-04-2026",
+   "pasos": [
+    4,
+    138
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Premium con dos miembros extra, sin anuncios",
+      "x": 960,
+      "y": 180,
+      "tam": 50,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "21,99 €",
+      "x": 330,
+      "y": 400,
+      "tam": 80,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "Premium",
+      "x": 330,
+      "y": 480,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "t": "+",
+      "x": 560,
+      "y": 400,
+      "tam": 80,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 10
+     },
+     {
+      "t": "5,99 €",
+      "x": 780,
+      "y": 400,
+      "tam": 80,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 14
+     },
+     {
+      "t": "miembro extra",
+      "x": 780,
+      "y": 480,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 18
+     },
+     {
+      "t": "+",
+      "x": 1000,
+      "y": 400,
+      "tam": 80,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 20
+     },
+     {
+      "t": "5,99 €",
+      "x": 1220,
+      "y": 400,
+      "tam": 80,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 24
+     },
+     {
+      "t": "miembro extra",
+      "x": 1220,
+      "y": 480,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 28
+     },
+     {
+      "t": "=",
+      "x": 1430,
+      "y": 400,
+      "tam": 80,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 30
+     },
+     {
+      "t": "35,97 €",
+      "x": 1660,
+      "y": 400,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "dt": 34
+     },
+     {
+      "t": "al mes",
+      "x": 1660,
+      "y": 480,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 38
+     },
+     {
+      "x": 1660,
+      "y": 400,
+      "rx": 200,
+      "ry": 84,
+      "color": "ama",
+      "k": "circulo",
+      "dt": 44
+     },
+     {
+      "pts": [
+       [
+        1660,
+        540
+       ],
+       [
+        1660,
+        650
+       ]
+      ],
+      "color": "texto",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "t": "× 12",
+      "x": 1760,
+      "y": 595,
+      "tam": 48,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "431,64 €",
+      "x": 1560,
+      "y": 770,
+      "tam": 110,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "al año",
+      "x": 1560,
+      "y": 870,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "src": "g_monedas",
+      "x": 360,
+      "y": 1000,
+      "w": 170,
+      "k": "foto",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 600,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 6231
+  },
+  {
+   "id": "e25_anim",
+   "f0": 6231,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, carta del 3.er trimestre de 2026",
+   "pasos": [
+    4,
+    71,
+    154
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Y la reacción de sus clientes?",
+      "x": 760,
+      "y": 160,
+      "tam": 58,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "titular": "Una reacción «coherente con ajustes anteriores y con *nuestras expectativas*»",
+      "x": 760,
+      "y": 470,
+      "w": 1050,
+      "marca": 1,
+      "tam": 56,
+      "dtMarca": 40,
+      "rot": -1.0,
+      "cabecera": "Carta a los accionistas",
+      "fecha": "3.er trim. 2026",
+      "fuente": "Netflix, carta del 3.er trimestre de 2026",
+      "lineas": 2,
+      "k": "recorte",
+      "p": 1
+     },
+     {
+      "t": "traducido: ya contábamos con ello",
+      "x": 760,
+      "y": 840,
+      "tam": 60,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 2
+     },
+     {
+      "x": 1600,
+      "y": 560,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 6476,
+   "fondoClip": [
+    {
+     "src": "open_plan_office_people_working_72.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e26_anim",
+   "f0": 6476,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 5",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "papel",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "La otra mitad *del truco*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "El plan con anuncios",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 6538,
+   "fondoClip": [
+    {
+     "src": "city_skyline_sunset_towers_10.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e27_anim",
+   "f0": 6538,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Axios · NBC",
+   "pasos": [
+    4,
+    66,
+    163
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Nov. 2022: nace el plan con anuncios",
+      "x": 660,
+      "y": 170,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "pts": [
+       [
+        300,
+        880
+       ],
+       [
+        1150,
+        880
+       ]
+      ],
+      "color": "texto",
+      "w": 3,
+      "dur": 16,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        380.0,
+        846
+       ],
+       [
+        620.0,
+        846
+       ],
+       [
+        620.0,
+        876
+       ],
+       [
+        380.0,
+        876
+       ]
+      ],
+      "color": "texto",
+      "k": "mancha",
+      "p": 1
+     },
+     {
+      "t": "≈ 5 M",
+      "x": 500,
+      "y": 790,
+      "tam": 70,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "a los 200 días",
+      "x": 500,
+      "y": 930,
+      "tam": 40,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        780.0,
+        312
+       ],
+       [
+        1020.0,
+        312
+       ],
+       [
+        1020.0,
+        876
+       ],
+       [
+        780.0,
+        876
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 2
+     },
+     {
+      "t": "94 M",
+      "x": 900,
+      "y": 260,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "mayo de 2025",
+      "x": 900,
+      "y": 930,
+      "tam": 40,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "usuarios activos al mes",
+      "x": 700,
+      "y": 995,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "src": "g_tele",
+      "x": 1560,
+      "y": 860,
+      "w": 560,
+      "k": "foto"
+     },
+     {
+      "pts": [
+       [
+        1302.4,
+        491.52
+       ],
+       [
+        1817.6,
+        491.52
+       ],
+       [
+        1817.6,
+        836.48
+       ],
+       [
+        1302.4,
+        836.48
+       ]
+      ],
+      "color": "#0E0F13",
+      "k": "mancha",
+      "dt": 3
+     },
+     {
+      "t": "Anuncio",
+      "x": 1560.0,
+      "y": 664.0,
+      "color": "ama",
+      "tam": 44,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 6773
+  },
+  {
+   "id": "e28_anim",
+   "f0": 6773,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, carta del 3.er trimestre de 2026",
+   "pasos": [
+    4,
+    33,
+    96,
+    204,
+    254
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_valla",
+      "x": 520,
+      "y": 800,
+      "w": 760,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "t": "Tu atención",
+      "x": 522,
+      "y": 338,
+      "tam": 66,
+      "a": "c",
+      "color": "#1B1B1B",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "publicidad de Netflix en el mundo",
+      "x": 1380,
+      "y": 160,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1000,
+        900
+       ],
+       [
+        1780,
+        900
+       ]
+      ],
+      "color": "texto",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1000.0,
+        772
+       ],
+       [
+        1200.0,
+        772
+       ],
+       [
+        1200.0,
+        896
+       ],
+       [
+        1000.0,
+        896
+       ]
+      ],
+      "color": "texto",
+      "k": "mancha",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "2024",
+      "x": 1100,
+      "y": 950,
+      "tam": 40,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        1280.0,
+        586
+       ],
+       [
+        1480.0,
+        586
+       ],
+       [
+        1480.0,
+        896
+       ],
+       [
+        1280.0,
+        896
+       ]
+      ],
+      "color": "azul",
+      "k": "mancha",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "2025",
+      "x": 1380,
+      "y": 950,
+      "tam": 40,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "> 1.290 M€",
+      "x": 1380,
+      "y": 540,
+      "tam": 56,
+      "a": "c",
+      "color": "azul",
+      "fija": true,
+      "k": "cifra",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "t": "× 2,5",
+      "x": 1150,
+      "y": 690,
+      "tam": 60,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        1560.0,
+        339
+       ],
+       [
+        1760.0,
+        339
+       ],
+       [
+        1760.0,
+        896
+       ],
+       [
+        1560.0,
+        896
+       ]
+      ],
+      "color": "rojo",
+      "op": 0.55,
+      "k": "mancha",
+      "p": 4
+     },
+     {
+      "t": "2026",
+      "x": 1660,
+      "y": 950,
+      "tam": 40,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 4
+     },
+     {
+      "t": "≈ 2.320 M€",
+      "x": 1660,
+      "y": 290,
+      "tam": 56,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 4,
+      "dt": 8
+     },
+     {
+      "t": "previsión, rebajada en octubre",
+      "x": 1520,
+      "y": 1010,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 4,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 7172
+  },
+  {
+   "id": "e29_anim",
+   "f0": 7172,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Axios, 18-04-2024",
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 6",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "papel",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Dejar *de contar*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Abril de 2024: adiós al número trimestral",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 7350,
+   "fondoClip": [
+    {
+     "src": "official_archive_folders_32.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e30_anim",
+   "f0": 7350,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Axios, 18-04-2024 · Variety",
+   "pasos": [
+    4,
+    38,
+    99
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "2024",
+      "x": 600,
+      "y": 300,
+      "tam": 60,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "x": 260,
+      "y": 360,
+      "cols": 4,
+      "filas": 1,
+      "cw": 170,
+      "ch": 150,
+      "color": "texto",
+      "w": 3,
+      "k": "tabla"
+     },
+     {
+      "t": "T1",
+      "x": 345,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 6
+     },
+     {
+      "t": "T2",
+      "x": 515,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 9
+     },
+     {
+      "t": "T3",
+      "x": 685,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "t": "T4",
+      "x": 855,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 15
+     },
+     {
+      "x": 345,
+      "y": 460,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "dt": 10
+     },
+     {
+      "x": 515,
+      "y": 460,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "dt": 13
+     },
+     {
+      "x": 685,
+      "y": 460,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "dt": 16
+     },
+     {
+      "x": 855,
+      "y": 460,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "dt": 19
+     },
+     {
+      "t": "publicado",
+      "x": 600,
+      "y": 560,
+      "tam": 26,
+      "a": "c",
+      "color": "azul",
+      "k": "texto",
+      "dt": 20
+     },
+     {
+      "t": "2025",
+      "x": 1380,
+      "y": 300,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 10
+     },
+     {
+      "x": 1040,
+      "y": 360,
+      "cols": 4,
+      "filas": 1,
+      "cw": 170,
+      "ch": 150,
+      "color": "rojo",
+      "w": 3,
+      "k": "tabla",
+      "dt": 10
+     },
+     {
+      "t": "T1",
+      "x": 1125,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "t": "T2",
+      "x": 1295,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 19
+     },
+     {
+      "t": "T3",
+      "x": 1465,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 22
+     },
+     {
+      "t": "T4",
+      "x": 1635,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 25
+     },
+     {
+      "t": "—",
+      "x": 1125,
+      "y": 465,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 20
+     },
+     {
+      "t": "—",
+      "x": 1295,
+      "y": 465,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 23
+     },
+     {
+      "t": "—",
+      "x": 1465,
+      "y": 465,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 26
+     },
+     {
+      "t": "—",
+      "x": 1635,
+      "y": 465,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 29
+     },
+     {
+      "t": "Solo hitos",
+      "x": 1380,
+      "y": 590,
+      "color": "ama",
+      "tam": 44,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "≈ 301 M",
+      "x": 600,
+      "y": 730,
+      "tam": 110,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "última cifra trimestral · finales de 2024",
+      "x": 600,
+      "y": 830,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "x": 1500,
+      "y": 840,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 7596,
+   "fondoClip": [
+    {
+     "src": "stamping_papers_office_desk_d10.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e31_anim",
+   "f0": 7596,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    64,
+    77
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Por qué dejar de contar algo que *le va bien*?",
+      "x": 960,
+      "y": 160,
+      "tam": 62,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 40,
+      "k": "titulo"
+     },
+     {
+      "src": "g_balanza",
+      "x": 960,
+      "y": 1010,
+      "w": 800,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "t": "Cuánta gente entra",
+      "x": 680,
+      "y": 790,
+      "color": "azul",
+      "tam": 26,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        490,
+        790
+       ],
+       [
+        870,
+        790
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 12,
+      "k": "traza",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "t": "Cuánto paga cada uno",
+      "x": 1240,
+      "y": 790,
+      "color": "rojo",
+      "tam": 26,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 560,
+      "z": 1.02,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 7770
+  },
+  {
+   "id": "e32_anim",
+   "f0": 7770,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, resultados 2025 (Yahoo Finance, S&P)",
+   "pasos": [
+    4,
+    138,
+    179
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Netflix · 2025",
+      "x": 480,
+      "y": 170,
+      "tam": 52,
+      "a": "c",
+      "color": "ama",
+      "k": "rotulo"
+     },
+     {
+      "t": "≈ 38.900 M€",
+      "x": 480,
+      "y": 320,
+      "tam": 110,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "de ingresos",
+      "x": 480,
+      "y": 410,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "+16 %",
+      "x": 480,
+      "y": 500,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "x": 480,
+      "y": 790,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     },
+     {
+      "t": "margen operativo",
+      "x": 1350,
+      "y": 200,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1000,
+        800
+       ],
+       [
+        1700,
+        800
+       ]
+      ],
+      "color": "texto",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1100,
+        532
+       ],
+       [
+        1600,
+        420
+       ]
+      ],
+      "color": "rojo",
+      "w": 6,
+      "dur": 20,
+      "k": "traza",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "x": 1100,
+      "y": 532,
+      "r": 14,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "x": 1600,
+      "y": 420,
+      "r": 14,
+      "color": "rojo",
+      "k": "punto",
+      "p": 2,
+      "dt": 28
+     },
+     {
+      "t": "26,7 %",
+      "x": 1100,
+      "y": 610,
+      "tam": 50,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "29,5 %",
+      "x": 1600,
+      "y": 340,
+      "tam": 70,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 28
+     },
+     {
+      "t": "2024",
+      "x": 1100,
+      "y": 850,
+      "tam": 40,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "2025",
+      "x": 1600,
+      "y": 850,
+      "tam": 40,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "eje recortado",
+      "x": 1350,
+      "y": 900,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 8053,
+   "fondoClip": [
+    {
+     "src": "stock_exchange_trading_floor_screens_31.mp4",
+     "desde": 0.0,
+     "rate": 0.978,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e33_anim",
+   "f0": 8053,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, resultados 2025 (Yahoo Finance, S&P)",
+   "pasos": [
+    4,
+    76
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_monedas",
+      "x": 420,
+      "y": 980,
+      "w": 210,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "t": "≈ 9.440 M€",
+      "x": 1150,
+      "y": 360,
+      "tam": 130,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra"
+     },
+     {
+      "t": "de beneficio en 2025",
+      "x": 1150,
+      "y": 470,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "t": "≈ 8.140 M€",
+      "x": 1150,
+      "y": 690,
+      "tam": 130,
+      "a": "c",
+      "color": "azul",
+      "fija": true,
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "libres en caja",
+      "x": 1150,
+      "y": 800,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 20
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 8216
+  },
+  {
+   "id": "e34_anim",
+   "f0": 8216,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, carta a los accionistas, 20-01-2026",
+   "pasos": [
+    4,
+    83,
+    182
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "titular": "Más de *325 millones* de suscripciones de pago",
+      "x": 720,
+      "y": 400,
+      "w": 1000,
+      "marca": 1,
+      "tam": 64,
+      "dtMarca": 30,
+      "rot": -1.0,
+      "cabecera": "Carta a los accionistas",
+      "fecha": "20-1-2026",
+      "fuente": "Netflix, carta a los accionistas, 20-01-2026",
+      "lineas": 2,
+      "k": "recorte"
+     },
+     {
+      "x": 1520,
+      "y": 360,
+      "w": 520,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "≈ 1.000 M",
+      "x": 1300,
+      "y": 760,
+      "tam": 120,
+      "a": "c",
+      "color": "azul",
+      "fija": true,
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "de personas de audiencia, según la empresa",
+      "x": 1300,
+      "y": 860,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 8471,
+   "fondoClip": [
+    {
+     "src": "crowd_walking_aerial_white_plaza_45.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e35_anim",
+   "f0": 8471,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, carta a los accionistas, 20-01-2026",
+   "pasos": [
+    4,
+    119
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Suscripciones de pago",
+      "x": 700,
+      "y": 170,
+      "tam": 54,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        260,
+        860
+       ],
+       [
+        1560,
+        860
+       ]
+      ],
+      "color": "texto",
+      "w": 3,
+      "dur": 16,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        400,
+        608
+       ],
+       [
+        1000,
+        320
+       ]
+      ],
+      "color": "rojo",
+      "w": 6,
+      "dur": 20,
+      "k": "traza",
+      "dt": 10
+     },
+     {
+      "x": 400,
+      "y": 608,
+      "r": 14,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "dt": 8
+     },
+     {
+      "x": 1000,
+      "y": 320,
+      "r": 14,
+      "color": "rojo",
+      "k": "punto",
+      "dt": 28
+     },
+     {
+      "t": "≈ 301 M",
+      "x": 400,
+      "y": 540,
+      "tam": 54,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "t": "> 325 M",
+      "x": 1000,
+      "y": 250,
+      "tam": 66,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 28
+     },
+     {
+      "t": "fin 2024",
+      "x": 400,
+      "y": 910,
+      "tam": 40,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "fin 2025",
+      "x": 1000,
+      "y": 910,
+      "tam": 40,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "eje recortado",
+      "x": 330,
+      "y": 960,
+      "tam": 26,
+      "a": "i",
+      "k": "texto"
+     },
+     {
+      "pts": [
+       [
+        1000,
+        320
+       ],
+       [
+        1080,
+        320
+       ],
+       [
+        1110,
+        320
+       ],
+       [
+        1190,
+        320
+       ],
+       [
+        1220,
+        320
+       ],
+       [
+        1300,
+        320
+       ]
+      ],
+      "color": "texto",
+      "w": 3,
+      "dur": 16,
+      "k": "traza",
+      "p": 1
+     },
+     {
+      "t": "?",
+      "x": 1400,
+      "y": 330,
+      "tam": 150,
+      "a": "c",
+      "color": "ama",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "2026",
+      "x": 1400,
+      "y": 910,
+      "tam": 40,
+      "a": "c",
+      "color": "ama",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "no ha vuelto a dar el número",
+      "x": 1300,
+      "y": 520,
+      "tam": 48,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "src": "g_globo",
+      "x": 1720,
+      "y": 960,
+      "w": 300,
+      "k": "foto",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 8692
+  },
+  {
+   "id": "e36_anim",
+   "f0": 8692,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, carta del 3.er trimestre de 2026 · Advanced Television, 20-10-2026",
+   "pasos": [
+    4,
+    153,
+    188,
+    323
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "3.er trimestre de 2026",
+      "x": 500,
+      "y": 170,
+      "tam": 56,
+      "a": "c",
+      "color": "ama",
+      "k": "rotulo"
+     },
+     {
+      "t": "≈ 11.070 M€",
+      "x": 500,
+      "y": 320,
+      "tam": 110,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "de ingresos en tres meses",
+      "x": 500,
+      "y": 410,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "+12 %",
+      "x": 500,
+      "y": 500,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "x": 500,
+      "y": 790,
+      "w": 460,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     },
+     {
+      "t": "margen operativo",
+      "x": 1300,
+      "y": 300,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "x": 1050,
+      "y": 420,
+      "w": 507,
+      "etiqueta": "3T 2025",
+      "valor": "28,2 %",
+      "color": "texto",
+      "h": 90,
+      "tamE": 34,
+      "tamV": 56,
+      "k": "barra",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "x": 1050,
+      "y": 560,
+      "w": 623,
+      "etiqueta": "3T 2026",
+      "valor": "34,6 %",
+      "color": "rojo",
+      "h": 90,
+      "tamE": 34,
+      "tamV": 56,
+      "k": "barra",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "en parte, por gastos que cambiaron de trimestre",
+      "x": 1330,
+      "y": 720,
+      "tam": 44,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 920,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 9126,
+   "fondoClip": [
+    {
+     "src": "investors_discussing_documents_office_152.mp4",
+     "desde": 0.0,
+     "rate": 0.651,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e37_anim",
+   "f0": 9126,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, previsión 2026",
+   "pasos": [
+    4,
+    129,
+    158
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Previsión de ingresos",
+      "x": 960,
+      "y": 170,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "x": 520,
+      "y": 330,
+      "w": 778,
+      "etiqueta": "2025",
+      "valor": "≈ 38.900 M€",
+      "color": "texto",
+      "h": 100,
+      "tamE": 36,
+      "tamV": 60,
+      "k": "barra",
+      "dt": 4
+     },
+     {
+      "x": 520,
+      "y": 480,
+      "w": 878,
+      "etiqueta": "2026 · previsión",
+      "valor": "≈ 43.900 M€",
+      "color": "rojo",
+      "h": 100,
+      "tamE": 36,
+      "tamV": 60,
+      "k": "barra",
+      "dt": 16
+     },
+     {
+      "t": "+13 %",
+      "x": 1180,
+      "y": 600,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "x": 500,
+      "y": 810,
+      "w": 460,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     },
+     {
+      "t": "31,5 %",
+      "x": 1300,
+      "y": 790,
+      "tam": 110,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "margen previsto para 2026",
+      "x": 1300,
+      "y": 890,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 9355,
+   "fondoClip": [
+    {
+     "src": "stock_exchange_trading_floor_screens_31.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e38_anim",
+   "f0": 9355,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 7",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "papel",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Difícil *de dejar*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Y aquí entra España",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 9487,
+   "fondoClip": [
+    {
+     "src": "spanish_town_street_shops_38.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e39_anim",
+   "f0": 9487,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, notas de prensa",
+   "pasos": [
+    4,
+    110,
+    264,
+    356
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        130,
+        372
+       ],
+       [
+        128,
+        296
+       ],
+       [
+        96,
+        264
+       ],
+       [
+        104,
+        233
+       ],
+       [
+        176,
+        197
+       ],
+       [
+        224,
+        176
+       ],
+       [
+        280,
+        197
+       ],
+       [
+        376,
+        192
+       ],
+       [
+        480,
+        212
+       ],
+       [
+        536,
+        207
+       ],
+       [
+        600,
+        218
+       ],
+       [
+        696,
+        214
+       ],
+       [
+        728,
+        249
+       ],
+       [
+        784,
+        270
+       ],
+       [
+        896,
+        270
+       ],
+       [
+        956,
+        311
+       ],
+       [
+        1016,
+        313
+       ],
+       [
+        1094,
+        313
+       ],
+       [
+        1096,
+        368
+       ],
+       [
+        1016,
+        431
+       ],
+       [
+        920,
+        457
+       ],
+       [
+        912,
+        493
+       ],
+       [
+        840,
+        566
+       ],
+       [
+        816,
+        618
+       ],
+       [
+        856,
+        696
+       ],
+       [
+        800,
+        743
+       ],
+       [
+        780,
+        816
+       ],
+       [
+        712,
+        852
+       ],
+       [
+        672,
+        906
+       ],
+       [
+        600,
+        904
+       ],
+       [
+        488,
+        909
+       ],
+       [
+        440,
+        935
+       ],
+       [
+        392,
+        982
+       ],
+       [
+        360,
+        951
+       ],
+       [
+        328,
+        899
+       ],
+       [
+        248,
+        857
+       ],
+       [
+        240,
+        816
+       ],
+       [
+        280,
+        774
+       ],
+       [
+        264,
+        712
+       ],
+       [
+        280,
+        670
+       ],
+       [
+        240,
+        608
+       ],
+       [
+        288,
+        545
+       ],
+       [
+        296,
+        462
+       ],
+       [
+        344,
+        400
+       ],
+       [
+        312,
+        363
+       ],
+       [
+        248,
+        374
+       ],
+       [
+        192,
+        353
+       ],
+       [
+        130,
+        372
+       ]
+      ],
+      "color": "#2A2A30",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        1028,
+        608
+       ],
+       [
+        1088,
+        571
+       ],
+       [
+        1116,
+        597
+       ],
+       [
+        1080,
+        639
+       ],
+       [
+        1048,
+        618
+       ],
+       [
+        1028,
+        608
+       ]
+      ],
+      "color": "#2A2A30",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        130,
+        372
+       ],
+       [
+        128,
+        296
+       ],
+       [
+        96,
+        264
+       ],
+       [
+        104,
+        233
+       ],
+       [
+        176,
+        197
+       ],
+       [
+        224,
+        176
+       ],
+       [
+        280,
+        197
+       ],
+       [
+        376,
+        192
+       ],
+       [
+        480,
+        212
+       ],
+       [
+        536,
+        207
+       ],
+       [
+        600,
+        218
+       ],
+       [
+        696,
+        214
+       ],
+       [
+        728,
+        249
+       ],
+       [
+        784,
+        270
+       ],
+       [
+        896,
+        270
+       ],
+       [
+        956,
+        311
+       ],
+       [
+        1016,
+        313
+       ],
+       [
+        1094,
+        313
+       ],
+       [
+        1096,
+        368
+       ],
+       [
+        1016,
+        431
+       ],
+       [
+        920,
+        457
+       ],
+       [
+        912,
+        493
+       ],
+       [
+        840,
+        566
+       ],
+       [
+        816,
+        618
+       ],
+       [
+        856,
+        696
+       ],
+       [
+        800,
+        743
+       ],
+       [
+        780,
+        816
+       ],
+       [
+        712,
+        852
+       ],
+       [
+        672,
+        906
+       ],
+       [
+        600,
+        904
+       ],
+       [
+        488,
+        909
+       ],
+       [
+        440,
+        935
+       ],
+       [
+        392,
+        982
+       ],
+       [
+        360,
+        951
+       ],
+       [
+        328,
+        899
+       ],
+       [
+        248,
+        857
+       ],
+       [
+        240,
+        816
+       ],
+       [
+        280,
+        774
+       ],
+       [
+        264,
+        712
+       ],
+       [
+        280,
+        670
+       ],
+       [
+        240,
+        608
+       ],
+       [
+        288,
+        545
+       ],
+       [
+        296,
+        462
+       ],
+       [
+        344,
+        400
+       ],
+       [
+        312,
+        363
+       ],
+       [
+        248,
+        374
+       ],
+       [
+        192,
+        353
+       ],
+       [
+        130,
+        372
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 50,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        1028,
+        608
+       ],
+       [
+        1088,
+        571
+       ],
+       [
+        1116,
+        597
+       ],
+       [
+        1080,
+        639
+       ],
+       [
+        1048,
+        618
+       ],
+       [
+        1028,
+        608
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "dt": 30
+     },
+     {
+      "t": "2018",
+      "x": 1220,
+      "y": 260,
+      "tam": 56,
+      "a": "i",
+      "color": "ama",
+      "k": "rotulo"
+     },
+     {
+      "t": "primer centro de producción en Europa",
+      "x": 1220,
+      "y": 315,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 6
+     },
+     {
+      "x": 544,
+      "y": 503,
+      "r": 14,
+      "color": "rojo",
+      "k": "punto",
+      "p": 1
+     },
+     {
+      "t": "Tres Cantos",
+      "x": 574,
+      "y": 453,
+      "tam": 46,
+      "a": "i",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "2019",
+      "x": 1220,
+      "y": 420,
+      "tam": 56,
+      "a": "i",
+      "color": "ama",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "lo abre a las afueras de Madrid",
+      "x": 1220,
+      "y": 475,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "Ciudad de la Tele · Grupo Secuoya",
+      "x": 1220,
+      "y": 520,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "2022",
+      "x": 1220,
+      "y": 620,
+      "tam": 56,
+      "a": "i",
+      "color": "ama",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "de 5 a 10 platós, con postproducción",
+      "x": 1220,
+      "y": 675,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "Hoy",
+      "x": 1220,
+      "y": 780,
+      "tam": 56,
+      "a": "i",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "t": "su mayor superficie de rodaje en la UE",
+      "x": 1220,
+      "y": 835,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "x": 1500,
+      "y": 1000,
+      "w": 400,
+      "c": 0,
+      "k": "archivo",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 560,
+      "z": 0.96
+     },
+     {
+      "p": 2,
+      "x": 1010,
+      "y": 580,
+      "z": 0.94,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 9907,
+   "fondoClip": [
+    {
+     "src": "concrete_frame_building_construction_131.mp4",
+     "desde": 0.0,
+     "rate": 0.671,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e40_anim",
+   "f0": 9907,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Variety",
+   "pasos": [
+    4,
+    92,
+    210
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "La historia que mejor lo explica",
+      "x": 680,
+      "y": 130,
+      "tam": 50,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "src": "g_tele",
+      "x": 680,
+      "y": 900,
+      "w": 900,
+      "k": "foto"
+     },
+     {
+      "pts": [
+       [
+        266.0,
+        307.8
+       ],
+       [
+        1094.0,
+        307.8
+       ],
+       [
+        1094.0,
+        862.1999999999999
+       ],
+       [
+        266.0,
+        862.1999999999999
+       ]
+      ],
+      "color": "#0E0F13",
+      "k": "mancha",
+      "dt": 3
+     },
+     {
+      "t": "La casa de papel",
+      "x": 680.0,
+      "y": 585.0,
+      "tam": 84,
+      "a": "c",
+      "k": "titulo",
+      "p": 1
+     },
+     {
+      "t": "2017 · Antena 3",
+      "x": 1500,
+      "y": 400,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "audiencias flojas",
+      "x": 1500,
+      "y": 490,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        1500,
+        550
+       ],
+       [
+        1500,
+        660
+       ]
+      ],
+      "color": "texto",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 2
+     },
+     {
+      "t": "Netflix la compra",
+      "x": 1500,
+      "y": 730,
+      "color": "rojo",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "ese mismo año",
+      "x": 1500,
+      "y": 810,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 10168
+  },
+  {
+   "id": "e41_anim",
+   "f0": 10168,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Variety · Netflix Top 10",
+   "pasos": [
+    4,
+    108,
+    170,
+    305
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 960,
+      "y": 210,
+      "w": 380,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "34,3 M",
+      "x": 500,
+      "y": 470,
+      "tam": 140,
+      "a": "c",
+      "color": "tinta",
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "cuentas en su primera semana · parte 3",
+      "x": 500,
+      "y": 570,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "Récord de una serie de habla no inglesa",
+      "x": 500,
+      "y": 660,
+      "color": "rojo",
+      "tam": 30,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "106 M",
+      "x": 1420,
+      "y": 470,
+      "tam": 140,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "visualizaciones · parte 4",
+      "x": 1420,
+      "y": 570,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "El tipo de serie que hace que *no canceles*",
+      "x": 960,
+      "y": 850,
+      "tam": 72,
+      "a": "c",
+      "marca": 3,
+      "dtMarca": 12,
+      "k": "titulo",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 10546,
+   "fondoClip": [
+    {
+     "src": "person_rating_stars_phone_screen_122.mp4",
+     "desde": 0.0,
+     "rate": 0.743,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e42_anim",
+   "f0": 10546,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix · La Moncloa, 10-06-2025",
+   "pasos": [
+    4,
+    99
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "10 años en España",
+      "x": 680,
+      "y": 280,
+      "color": "azul",
+      "tam": 48,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora"
+     },
+     {
+      "pts": [
+       [
+        260,
+        400
+       ],
+       [
+        1100,
+        400
+       ]
+      ],
+      "color": "texto",
+      "w": 4,
+      "dur": 20,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "x": 300,
+      "y": 400,
+      "r": 14,
+      "color": "texto",
+      "pulso": false,
+      "k": "punto",
+      "dt": 6
+     },
+     {
+      "t": "2015",
+      "x": 300,
+      "y": 470,
+      "tam": 46,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 6
+     },
+     {
+      "x": 1060,
+      "y": 400,
+      "r": 14,
+      "color": "rojo",
+      "k": "punto",
+      "dt": 24
+     },
+     {
+      "t": "2025",
+      "x": 1060,
+      "y": 470,
+      "tam": 46,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 24
+     },
+     {
+      "t": "> 1.000 M€",
+      "x": 680,
+      "y": 660,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "de inversión en España, 2025–2028",
+      "x": 680,
+      "y": 760,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "anunciada por su codirector, Ted Sarandos",
+      "x": 680,
+      "y": 810,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "x": 1500,
+      "y": 540,
+      "w": 600,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 10822,
+   "fondoClip": [
+    {
+     "src": "harbour_town_night_aerial_d26.mp4",
+     "desde": 0.0,
+     "rate": 0.632,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e43_anim",
+   "f0": 10822,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, 10-06-2025",
+   "pasos": [
+    4,
+    114,
+    175
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 560,
+      "y": 500,
+      "w": 760,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "según la propia empresa",
+      "x": 560,
+      "y": 780,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "> 1.000",
+      "x": 1360,
+      "y": 260,
+      "tam": 110,
+      "a": "c",
+      "color": "tinta",
+      "k": "cifra"
+     },
+     {
+      "t": "títulos españoles desde 2017",
+      "x": 1360,
+      "y": 350,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "t": "> 200",
+      "x": 1360,
+      "y": 520,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "municipios de rodaje",
+      "x": 1360,
+      "y": 610,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "> 5.000 M",
+      "x": 1360,
+      "y": 780,
+      "tam": 110,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "de horas vistas de títulos españoles en 2024",
+      "x": 1360,
+      "y": 870,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 11124,
+   "fondoClip": [
+    {
+     "src": "illuminated_lettering_building_top_109.mp4",
+     "desde": 0.0,
+     "rate": 0.92,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e44_anim",
+   "f0": 11124,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Netflix, 10-06-2025",
+   "pasos": [
+    4,
+    58
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_tele",
+      "x": 900,
+      "y": 900,
+      "w": 1100,
+      "k": "foto"
+     },
+     {
+      "pts": [
+       [
+        394.0,
+        176.2
+       ],
+       [
+        1406.0,
+        176.2
+       ],
+       [
+        1406.0,
+        853.8
+       ],
+       [
+        394.0,
+        853.8
+       ]
+      ],
+      "color": "#0E0F13",
+      "k": "mancha",
+      "dt": 3
+     },
+     {
+      "pts": [
+       [
+        415,
+        230
+       ],
+       [
+        885,
+        230
+       ],
+       [
+        885,
+        490
+       ],
+       [
+        415,
+        490
+       ]
+      ],
+      "color": "#2A2B33",
+      "k": "mancha",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        915,
+        230
+       ],
+       [
+        1385,
+        230
+       ],
+       [
+        1385,
+        490
+       ],
+       [
+        915,
+        490
+       ]
+      ],
+      "color": "#2A2B33",
+      "k": "mancha",
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        415,
+        540
+       ],
+       [
+        885,
+        540
+       ],
+       [
+        885,
+        800
+       ],
+       [
+        415,
+        800
+       ]
+      ],
+      "color": "#2A2B33",
+      "k": "mancha",
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        915,
+        540
+       ],
+       [
+        1385,
+        540
+       ],
+       [
+        1385,
+        800
+       ],
+       [
+        915,
+        800
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 1,
+      "dt": 26
+     },
+     {
+      "t": "Las chicas del cable",
+      "x": 650,
+      "y": 360,
+      "tam": 28,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 12
+     },
+     {
+      "t": "Élite",
+      "x": 1150,
+      "y": 360,
+      "tam": 28,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 18
+     },
+     {
+      "t": "Berlín",
+      "x": 650,
+      "y": 670,
+      "tam": 28,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 24
+     },
+     {
+      "t": "La sociedad de la nieve",
+      "x": 1150,
+      "y": 650,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "t": "12 Goyas",
+      "x": 1150,
+      "y": 720,
+      "color": "ama",
+      "tam": 34,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "x": 1680,
+      "y": 620,
+      "w": 400,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 540,
+      "z": 1.0,
+      "dur": 20
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 11259,
+   "fondoClip": [
+    {
+     "src": "snowy_trees_winter_mountain_65.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e45_anim",
+   "f0": 11259,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Variety",
+   "pasos": [
+    4,
+    189,
+    227
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "≈ 17.200 M€",
+      "x": 600,
+      "y": 300,
+      "tam": 120,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "en contenido en 2026, en todo el mundo · según Variety",
+      "x": 600,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "+10 %",
+      "x": 600,
+      "y": 490,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "una parte de cada euro que te suben…",
+      "x": 1300,
+      "y": 520,
+      "tam": 48,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 2
+     },
+     {
+      "src": "g_monedas",
+      "x": 1150,
+      "y": 960,
+      "w": 150,
+      "k": "foto",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1260,
+        800
+       ],
+       [
+        1380,
+        740
+       ],
+       [
+        1500,
+        780
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "src": "g_tele",
+      "x": 1700,
+      "y": 940,
+      "w": 360,
+      "k": "foto",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        1534.4,
+        703.12
+       ],
+       [
+        1865.6,
+        703.12
+       ],
+       [
+        1865.6,
+        924.88
+       ],
+       [
+        1534.4,
+        924.88
+       ]
+      ],
+      "color": "#0E0F13",
+      "k": "mancha",
+      "p": 2,
+      "dt": 23
+     },
+     {
+      "t": "Series",
+      "x": 1700.0,
+      "y": 814.0,
+      "tam": 44,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 30
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1040,
+      "y": 600,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 11560
+  },
+  {
+   "id": "e46_anim",
+   "f0": 11560,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 8",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "papel",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "La compra *que no hizo*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Con toda esa caja",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 11670,
+   "fondoClip": [
+    {
+     "src": "glass_skyscrapers_facade_city_64.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e47_anim",
+   "f0": 11670,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "CNBC",
+   "pasos": [
+    4,
+    193
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "titular": "Netflix acuerda comprar los estudios y la plataforma de Warner Bros. Discovery, *incluido HBO Max*",
+      "x": 760,
+      "y": 420,
+      "w": 1100,
+      "marca": 0,
+      "tam": 54,
+      "dtMarca": 70,
+      "rot": -1.0,
+      "cabecera": "Problemas Millonarios · Hemeroteca",
+      "fecha": "5-12-2025",
+      "fuente": "CNBC",
+      "lineas": 2,
+      "k": "recorte"
+     },
+     {
+      "t": "≈ 71.400 M€",
+      "x": 760,
+      "y": 820,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "x": 1600,
+      "y": 760,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 11927,
+   "fondoClip": [
+    {
+     "src": "investors_discussing_documents_office_152.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e48_anim",
+   "f0": 11927,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "NPR, 26-02-2026",
+   "pasos": [
+    4,
+    43,
+    105,
+    201
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Pero apareció otro comprador",
+      "x": 960,
+      "y": 130,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        960,
+        210
+       ],
+       [
+        960,
+        640
+       ]
+      ],
+      "color": "texto",
+      "w": 3,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "t": "Netflix",
+      "x": 560,
+      "y": 260,
+      "color": "rojo",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "t": "Paramount Skydance",
+      "x": 1360,
+      "y": 260,
+      "color": "azul",
+      "tam": 46,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "ofrece más por cada acción",
+      "x": 1360,
+      "y": 340,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "x": 1360,
+      "y": 520,
+      "w": 420,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "26-2-2026",
+      "x": 560,
+      "y": 420,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "Se retira",
+      "x": 560,
+      "y": 520,
+      "color": "ama",
+      "tam": 46,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "titular": "A ese precio, la compra ya no tenía *sentido financiero*",
+      "x": 960,
+      "y": 820,
+      "w": 1000,
+      "marca": 3,
+      "tam": 50,
+      "dtMarca": 40,
+      "rot": -0.8,
+      "cabecera": "Netflix, al retirarse",
+      "fecha": "26-2-2026",
+      "fuente": "NPR, 26-02-2026",
+      "lineas": 1,
+      "k": "recorte",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 460,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 12219,
+   "fondoClip": [
+    {
+     "src": "city_skyline_night_lights_aerial_45.mp4",
+     "desde": 0.0,
+     "rate": 0.625,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e49_anim",
+   "f0": 12219,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "CNBC · NPR · cambio nuestro",
+   "pasos": [
+    4,
+    123
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "La operación",
+      "x": 960,
+      "y": 190,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "x": 520,
+      "y": 400,
+      "w": 714,
+      "etiqueta": "Netflix ofrecía",
+      "valor": "≈ 71.400 M€",
+      "color": "texto",
+      "h": 100,
+      "tamE": 36,
+      "tamV": 60,
+      "k": "barra",
+      "dt": 4
+     },
+     {
+      "x": 520,
+      "y": 580,
+      "w": 940,
+      "etiqueta": "Paramount pagó",
+      "valor": "> 94.000 M€",
+      "color": "rojo",
+      "h": 100,
+      "tamE": 36,
+      "tamV": 60,
+      "k": "barra",
+      "p": 1
+     },
+     {
+      "t": "cierra la compra en octubre de 2026",
+      "x": 990,
+      "y": 690,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "src": "g_escritura",
+      "x": 1500,
+      "y": 1000,
+      "w": 380,
+      "k": "foto",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 20
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 12401
+  },
+  {
+   "id": "e50_anim",
+   "f0": 12401,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Así que…",
+      "x": 124,
+      "y": 700,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "dt": 4
+     },
+     {
+      "t": "¿Prohibir, subir precios… y tener *más suscriptores que nunca*?",
+      "x": 116,
+      "y": 850,
+      "tam": 84,
+      "a": "i",
+      "marca": 0,
+      "ancho": 1500,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 40,
+      "k": "titulo",
+      "dt": 10
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 12545,
+   "fondoClip": [
+    {
+     "src": "light_rain_window_night_136.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e51_anim",
+   "f0": 12545,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "CNBC · Axios · Variety · Netflix, resultados 2025",
+   "pasos": [
+    4,
+    68,
+    184,
+    263
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_tele",
+      "x": 960,
+      "y": 1000,
+      "w": 1300,
+      "k": "foto"
+     },
+     {
+      "pts": [
+       [
+        362.0,
+        144.6
+       ],
+       [
+        1558.0,
+        144.6
+       ],
+       [
+        1558.0,
+        945.4
+       ],
+       [
+        362.0,
+        945.4
+       ]
+      ],
+      "color": "#0E0F13",
+      "k": "mancha",
+      "dt": 3
+     },
+     {
+      "pts": [
+       [
+        380,
+        155
+       ],
+       [
+        940,
+        155
+       ],
+       [
+        940,
+        525
+       ],
+       [
+        380,
+        525
+       ]
+      ],
+      "color": "#2A2B33",
+      "k": "mancha",
+      "dt": 4
+     },
+     {
+      "t": "Quien compartía, paga",
+      "x": 660,
+      "y": 240,
+      "tam": 30,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "t": "+13,1 M",
+      "x": 660,
+      "y": 350,
+      "tam": 80,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 12
+     },
+     {
+      "t": "4.º trim. 2023",
+      "x": 660,
+      "y": 450,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        980,
+        155
+       ],
+       [
+        1540,
+        155
+       ],
+       [
+        1540,
+        525
+       ],
+       [
+        980,
+        525
+       ]
+      ],
+      "color": "#2A2B33",
+      "k": "mancha",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "Plan con anuncios",
+      "x": 1260,
+      "y": 240,
+      "tam": 30,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "94 M",
+      "x": 1260,
+      "y": 350,
+      "tam": 80,
+      "a": "c",
+      "color": "azul",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "t": "usuarios al mes, mayo de 2025",
+      "x": 1260,
+      "y": 450,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        380,
+        565
+       ],
+       [
+        940,
+        565
+       ],
+       [
+        940,
+        935
+       ],
+       [
+        380,
+        935
+       ]
+      ],
+      "color": "#2A2B33",
+      "k": "mancha",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "Cada subida, en series",
+      "x": 660,
+      "y": 650,
+      "tam": 30,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "≈ 17.200 M€",
+      "x": 660,
+      "y": 760,
+      "tam": 80,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "contenido en 2026",
+      "x": 660,
+      "y": 860,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        980,
+        565
+       ],
+       [
+        1540,
+        565
+       ],
+       [
+        1540,
+        935
+       ],
+       [
+        980,
+        935
+       ]
+      ],
+      "color": "#2A2B33",
+      "k": "mancha",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "t": "Cuánto paga cada uno",
+      "x": 1260,
+      "y": 650,
+      "tam": 30,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "t": "29,5 %",
+      "x": 1260,
+      "y": 760,
+      "tam": 80,
+      "a": "c",
+      "color": "ama",
+      "fija": true,
+      "k": "cifra",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "t": "margen operativo de 2025",
+      "x": 1260,
+      "y": 860,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 16
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 530,
+      "z": 0.97
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 550,
+      "z": 1.02,
+      "dur": 60
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 12921
+  },
+  {
+   "id": "e52_anim",
+   "f0": 12921,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    95
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        960,
+        140
+       ],
+       [
+        960,
+        940
+       ]
+      ],
+      "color": "texto",
+      "w": 3,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "t": "Blockbuster",
+      "x": 520,
+      "y": 190,
+      "color": "rojo",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "x": 520,
+      "y": 450,
+      "w": 600,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "t": "castigaba a clientes",
+      "x": 520,
+      "y": 690,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "que podían irse a otra tienda",
+      "x": 520,
+      "y": 740,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "t": "Netflix",
+      "x": 1400,
+      "y": 190,
+      "color": "azul",
+      "tam": 48,
+      "a": "c",
+      "tinta": "papel",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "x": 1400,
+      "y": 450,
+      "w": 600,
+      "c": 1,
+      "k": "archivo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "cobra a clientes",
+      "x": 1400,
+      "y": 690,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "que no quieren irse",
+      "x": 1400,
+      "y": 740,
+      "tam": 26,
+      "a": "c",
+      "color": "rojo",
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 980,
+      "y": 500,
+      "z": 1.0,
+      "dur": 20
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 13078,
+   "fondoClip": [
+    {
+     "src": "official_archive_folders_32.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    },
+    {
+     "src": "people_sitting_waiting_hall_dark_20.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 95
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e53_anim",
+   "f0": 13078,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Variety, 2013 · CNBC · NPR, 26-02-2026",
+   "pasos": [
+    4,
+    121
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "2000",
+      "x": 520,
+      "y": 200,
+      "tam": 64,
+      "a": "c",
+      "color": "ama",
+      "k": "rotulo"
+     },
+     {
+      "t": "≈ 54 M€",
+      "x": 520,
+      "y": 380,
+      "tam": 120,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        300,
+        380
+       ],
+       [
+        740,
+        380
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 12,
+      "k": "traza",
+      "dt": 40
+     },
+     {
+      "t": "Blockbuster no compra Netflix",
+      "x": 520,
+      "y": 490,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "src": "g_escritura",
+      "x": 520,
+      "y": 880,
+      "w": 440,
+      "k": "foto",
+      "dt": 12
+     },
+     {
+      "t": "2026",
+      "x": 1400,
+      "y": 200,
+      "tam": 64,
+      "a": "c",
+      "color": "ama",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "≈ 71.400 M€",
+      "x": 1400,
+      "y": 380,
+      "tam": 110,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        1110,
+        380
+       ],
+       [
+        1690,
+        380
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 12,
+      "k": "traza",
+      "p": 1,
+      "dt": 40
+     },
+     {
+      "t": "Netflix no compra Warner",
+      "x": 1400,
+      "y": 490,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "no le compensaba",
+      "x": 1400,
+      "y": 600,
+      "tam": 56,
+      "a": "c",
+      "color": "ama",
+      "k": "nota",
+      "p": 1,
+      "dt": 50
+     },
+     {
+      "src": "g_escritura",
+      "x": 1400,
+      "y": 880,
+      "w": 440,
+      "k": "foto",
+      "p": 1,
+      "dt": 12
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 980,
+      "y": 540,
+      "z": 1.0,
+      "dur": 20
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    },
+    "claro": false
+   },
+   "f1": 13346
+  },
+  {
+   "id": "e54_anim",
+   "f0": 13346,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    98,
+    171
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Acuérdate de aquella reunión en Dallas",
+      "x": 120,
+      "y": 820,
+      "tam": 54,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 6,
+      "sale": 2
+     },
+     {
+      "t": "según uno de sus fundadores, Blockbuster se rio de la idea",
+      "x": 124,
+      "y": 900,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "p": 1,
+      "sale": 2
+     },
+     {
+      "t": "Tú la pagas *cada mes*",
+      "x": 116,
+      "y": 900,
+      "tam": 120,
+      "a": "i",
+      "marca": 2,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 20,
+      "k": "titulo",
+      "p": 2
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#17171A",
+     "tinta": "#EDE9E3",
+     "texto": "#A9A39A",
+     "rojo": "#E0483E",
+     "azul": "#6F93B8",
+     "ama": "#E9C46A",
+     "fibra": "0.22",
+     "oscuro": "1",
+     "tintaMarca": "#1B1B1B",
+     "serif": "C Old",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 13617,
+   "fondoClip": [
+    {
+     "src": "monthly_subscription_payment_phone_41.mp4",
+     "desde": 0.0,
+     "rate": 0.995,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  }
+ ],
+ "tiempos_reales": true,
+ "medios": {
+  "smartphone_app_scrolling_hands_65.mp4": "parallax2/proyecto/stock_gimnasio/smartphone_app_scrolling_hands_65.mp4",
+  "smartphone_payment_hand_37.mp4": "parallax2/proyecto/stock_loteria/smartphone_payment_hand_37.mp4",
+  "city_skyline_night_lights_aerial_45.mp4": "parallax2/proyecto/stock_hotel/city_skyline_night_lights_aerial_45.mp4",
+  "official_archive_folders_32.mp4": "parallax2/proyecto/stock_loteria/official_archive_folders_32.mp4",
+  "investors_discussing_documents_office_152.mp4": "parallax2/proyecto/stock_aeropuerto/investors_discussing_documents_office_152.mp4",
+  "stamping_papers_office_desk_d10.mp4": "parallax2/proyecto/stock_loteria/stamping_papers_office_desk_d10.mp4",
+  "harbour_town_night_aerial_d26.mp4": "parallax2/proyecto/stock_loteria/harbour_town_night_aerial_d26.mp4",
+  "woman_phone_stairs_d30.mp4": "parallax2/proyecto/stock_loteria/woman_phone_stairs_d30.mp4",
+  "b3_website_screen_scrolling_32.mp4": "parallax2/proyecto/stock_loteria/b3_website_screen_scrolling_32.mp4",
+  "phone_screen_shopping_35.mp4": "parallax2/proyecto/stock_loteria/phone_screen_shopping_35.mp4",
+  "door_opening_closing_entrance_83.mp4": "parallax2/proyecto/stock_gimnasio/door_opening_closing_entrance_83.mp4",
+  "laptop_online_purchase_36.mp4": "parallax2/proyecto/stock_loteria/laptop_online_purchase_36.mp4",
+  "people_sitting_waiting_hall_dark_20.mp4": "parallax2/proyecto/stock_loteria/people_sitting_waiting_hall_dark_20.mp4",
+  "card_terminal_shop_counter_c22.mp4": "parallax2/proyecto/stock_loteria/card_terminal_shop_counter_c22.mp4",
+  "monthly_subscription_payment_phone_41.mp4": "parallax2/proyecto/stock_gimnasio/monthly_subscription_payment_phone_41.mp4",
+  "open_plan_office_people_working_72.mp4": "parallax2/proyecto/stock_hotel/open_plan_office_people_working_72.mp4",
+  "city_skyline_sunset_towers_10.mp4": "parallax2/proyecto/stock_aeropuerto/city_skyline_sunset_towers_10.mp4",
+  "stock_exchange_trading_floor_screens_31.mp4": "parallax2/proyecto/stock_aerolinea/stock_exchange_trading_floor_screens_31.mp4",
+  "crowd_walking_aerial_white_plaza_45.mp4": "parallax2/proyecto/stock_loteria/crowd_walking_aerial_white_plaza_45.mp4",
+  "spanish_town_street_shops_38.mp4": "parallax2/proyecto/stock_loteria/spanish_town_street_shops_38.mp4",
+  "concrete_frame_building_construction_131.mp4": "parallax2/proyecto/stock_mercadona/concrete_frame_building_construction_131.mp4",
+  "person_rating_stars_phone_screen_122.mp4": "parallax2/proyecto/stock_hotel/person_rating_stars_phone_screen_122.mp4",
+  "illuminated_lettering_building_top_109.mp4": "parallax2/proyecto/stock_hotel/illuminated_lettering_building_top_109.mp4",
+  "snowy_trees_winter_mountain_65.mp4": "parallax2/proyecto/stock_aeropuerto/snowy_trees_winter_mountain_65.mp4",
+  "glass_skyscrapers_facade_city_64.mp4": "parallax2/proyecto/stock_hotel/glass_skyscrapers_facade_city_64.mp4",
+  "light_rain_window_night_136.mp4": "parallax2/proyecto/stock_farmacia/light_rain_window_night_136.mp4",
+  "grano.jpg": "vox/media/comun/grano.jpg",
+  "plato_0.jpg": "vox/media/comun/plato_0.jpg",
+  "plato_1.jpg": "vox/media/comun/plato_1.jpg",
+  "plato_2.jpg": "vox/media/comun/plato_2.jpg",
+  "plato_3.jpg": "vox/media/comun/plato_3.jpg",
+  "plato_4.jpg": "vox/media/comun/plato_4.jpg",
+  "plato_5.jpg": "vox/media/comun/plato_5.jpg",
+  "g_balanza.webp": "vox/media/netflix/g_balanza.webp",
+  "g_casa.webp": "vox/media/netflix/g_casa.webp",
+  "g_escritura.webp": "vox/media/netflix/g_escritura.webp",
+  "g_fajos.webp": "vox/media/netflix/g_fajos.webp",
+  "g_globo.webp": "vox/media/netflix/g_globo.webp",
+  "g_monedas.webp": "vox/media/netflix/g_monedas.webp",
+  "g_movil.webp": "vox/media/netflix/g_movil.webp",
+  "g_periodico.webp": "vox/media/netflix/g_periodico.webp",
+  "g_reloj.webp": "vox/media/netflix/g_reloj.webp",
+  "g_tele.webp": "vox/media/netflix/g_tele.webp",
+  "g_valla.webp": "vox/media/netflix/g_valla.webp"
+ },
+ "tema": "netflix",
+ "piel": "anim"
+}

@@ -1,0 +1,11451 @@
+{
+ "fps": 25,
+ "total": 13348,
+ "marca": {
+  "nombre": "IKEA",
+  "color": "#0058A3",
+  "claro": "#FFF8D6",
+  "oscuro": "#002B52",
+  "acento": "#FFDA1A",
+  "estilo": {
+   "nombre": "vox_jh_ikea",
+   "cortes": [
+    "corte"
+   ],
+   "grano": 0.06,
+   "vineta": 0.2
+  }
+ },
+ "escenas": [
+  {
+   "id": "e00_anim",
+   "f0": 0,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    0,
+    50,
+    90
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "400 €",
+      "x": 110,
+      "y": 640,
+      "tam": 200,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "cifra",
+      "dt": 6
+     },
+     {
+      "t": "Un armario",
+      "x": 124,
+      "y": 760,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "t": "En cajas · sin montar",
+      "x": 124,
+      "y": 870,
+      "color": "ama",
+      "tam": 44,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "Instrucciones sin una sola palabra",
+      "x": 124,
+      "y": 970,
+      "color": "azul",
+      "tam": 44,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 2
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 182,
+   "fondoClip": [
+    {
+     "src": "stock_inventory_counting_boxes_19.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e01_anim",
+   "f0": 182,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    50,
+    101
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 620,
+      "y": 420,
+      "w": 900,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "Domingo · el suelo del salón",
+      "x": 620,
+      "y": 720,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "t": "2",
+      "x": 1420,
+      "y": 300,
+      "tam": 170,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "tornillos que sobran",
+      "x": 1420,
+      "y": 420,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1318,
+        520
+       ],
+       [
+        1362,
+        520
+       ]
+      ],
+      "color": "tinta",
+      "w": 8,
+      "dur": 6,
+      "k": "traza",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        1340,
+        520
+       ],
+       [
+        1330,
+        532
+       ],
+       [
+        1350,
+        544
+       ],
+       [
+        1330,
+        556
+       ],
+       [
+        1350,
+        568
+       ],
+       [
+        1330,
+        580
+       ],
+       [
+        1350,
+        592
+       ],
+       [
+        1330,
+        604
+       ],
+       [
+        1350,
+        616
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 12,
+      "k": "traza",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        1478,
+        520
+       ],
+       [
+        1522,
+        520
+       ]
+      ],
+      "color": "tinta",
+      "w": 8,
+      "dur": 6,
+      "k": "traza",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        1500,
+        520
+       ],
+       [
+        1490,
+        532
+       ],
+       [
+        1510,
+        544
+       ],
+       [
+        1490,
+        556
+       ],
+       [
+        1510,
+        568
+       ],
+       [
+        1490,
+        580
+       ],
+       [
+        1510,
+        592
+       ],
+       [
+        1490,
+        604
+       ],
+       [
+        1510,
+        616
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 12,
+      "k": "traza",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "t": "…y te gusta *más*",
+      "x": 1240,
+      "y": 880,
+      "tam": 110,
+      "a": "c",
+      "marca": 2,
+      "dtMarca": 30,
+      "k": "titulo",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1040,
+      "y": 620,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 402,
+   "fondoClip": [
+    {
+     "src": "interior_renovation_work_room_42.mp4",
+     "desde": 0.0,
+     "rate": 0.799,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e02_anim",
+   "f0": 402,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Norton, Mochon y Ariely, Journal of Consumer Psychology, 2012",
+   "pasos": [
+    4,
+    55,
+    180
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "No es una impresión: *está medido*",
+      "x": 960,
+      "y": 190,
+      "tam": 84,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 36,
+      "k": "titulo"
+     },
+     {
+      "x": 560,
+      "y": 600,
+      "w": 780,
+      "c": 0,
+      "k": "archivo",
+      "p": 1
+     },
+     {
+      "t": "3 investigadores en Estados Unidos",
+      "x": 560,
+      "y": 880,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "La montaron",
+      "x": 1220,
+      "y": 420,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "Ya montada",
+      "x": 1670,
+      "y": 420,
+      "color": "tinta",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        1440,
+        380
+       ],
+       [
+        1440,
+        470
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "+63 %",
+      "x": 1440,
+      "y": 640,
+      "tam": 210,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "más ofrecían quienes la montaban",
+      "x": 1440,
+      "y": 780,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1060,
+      "y": 560,
+      "z": 1.04,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 681,
+   "fondoClip": [
+    {
+     "src": "hands_table_notes_topdown_84.mp4",
+     "desde": 0.0,
+     "rate": 0.992,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e03_anim",
+   "f0": 681,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    39,
+    113
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Trabajas *gratis* para Ikea",
+      "x": 960,
+      "y": 300,
+      "tam": 104,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 12,
+      "k": "titulo",
+      "sale": 2
+     },
+     {
+      "t": "…y encima lo valoras más",
+      "x": 960,
+      "y": 450,
+      "tam": 64,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1,
+      "sale": 2
+     },
+     {
+      "t": "¿Por qué la cuenta sale *más alta* de lo que pensabas?",
+      "x": 760,
+      "y": 850,
+      "tam": 78,
+      "a": "c",
+      "marca": 2,
+      "ancho": 1100,
+      "dtMarca": 50,
+      "k": "titulo",
+      "p": 2
+     },
+     {
+      "src": "g_tique",
+      "x": 1560,
+      "y": 1090,
+      "w": 330,
+      "k": "foto",
+      "p": 2,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 420,
+      "z": 1.05
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 820,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 916
+  },
+  {
+   "id": "e04_anim",
+   "f0": 916,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 1",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "La mesa *que no cabía*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Abrir la caja plana",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 1035,
+   "fondoClip": [
+    {
+     "src": "packaging_conveyor_rollers_cardboard_113.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e05_anim",
+   "f0": 1035,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Irish Times · Dezeen, 22-07-2013",
+   "pasos": [
+    4,
+    91,
+    181
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Suecia · años cincuenta",
+      "x": 120,
+      "y": 900,
+      "tam": 76,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        122,
+        952
+       ],
+       [
+        812,
+        952
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "fijo": true,
+      "k": "traza",
+      "dt": 16
+     },
+     {
+      "t": "Gillis Lundgren, diseñador de la casa",
+      "x": 124,
+      "y": 994,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "Una sesión de fotos para el catálogo",
+      "x": 124,
+      "y": 790,
+      "color": "ama",
+      "tam": 42,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "p": 2
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 1261,
+   "fondoClip": [
+    {
+     "src": "hands_drawing_paper_desk_d5.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    },
+    {
+     "src": "paper_roll_printing_press_d34.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 181
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e06_anim",
+   "f0": 1261,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "La historia que cuenta Ikea (Irish Times · Dezeen)",
+   "pasos": [
+    4,
+    71,
+    95,
+    124,
+    166
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Mesita auxiliar · forma de hoja · tres patas",
+      "x": 650,
+      "y": 200,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        900,
+        450
+       ],
+       [
+        897,
+        460
+       ],
+       [
+        888,
+        469
+       ],
+       [
+        873,
+        477
+       ],
+       [
+        852,
+        485
+       ],
+       [
+        827,
+        491
+       ],
+       [
+        797,
+        495
+       ],
+       [
+        763,
+        498
+       ],
+       [
+        727,
+        499
+       ],
+       [
+        689,
+        498
+       ],
+       [
+        650,
+        496
+       ],
+       [
+        611,
+        494
+       ],
+       [
+        573,
+        490
+       ],
+       [
+        537,
+        485
+       ],
+       [
+        503,
+        480
+       ],
+       [
+        473,
+        475
+       ],
+       [
+        448,
+        470
+       ],
+       [
+        427,
+        465
+       ],
+       [
+        412,
+        460
+       ],
+       [
+        403,
+        455
+       ],
+       [
+        400,
+        450
+       ],
+       [
+        403,
+        445
+       ],
+       [
+        412,
+        440
+       ],
+       [
+        427,
+        435
+       ],
+       [
+        448,
+        430
+       ],
+       [
+        473,
+        425
+       ],
+       [
+        503,
+        420
+       ],
+       [
+        537,
+        415
+       ],
+       [
+        573,
+        410
+       ],
+       [
+        611,
+        406
+       ],
+       [
+        650,
+        404
+       ],
+       [
+        689,
+        402
+       ],
+       [
+        727,
+        401
+       ],
+       [
+        763,
+        402
+       ],
+       [
+        797,
+        405
+       ],
+       [
+        827,
+        409
+       ],
+       [
+        852,
+        415
+       ],
+       [
+        873,
+        423
+       ],
+       [
+        888,
+        431
+       ],
+       [
+        897,
+        440
+       ],
+       [
+        900,
+        450
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 26,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        470,
+        470
+       ],
+       [
+        455,
+        760
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 18,
+      "k": "traza",
+      "dt": 26,
+      "sale": 3
+     },
+     {
+      "pts": [
+       [
+        830,
+        470
+       ],
+       [
+        845,
+        760
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 18,
+      "k": "traza",
+      "dt": 30,
+      "sale": 3
+     },
+     {
+      "pts": [
+       [
+        650,
+        505
+       ],
+       [
+        650,
+        800
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 18,
+      "k": "traza",
+      "dt": 34,
+      "sale": 3
+     },
+     {
+      "t": "LÖVET",
+      "x": 650,
+      "y": 900,
+      "tam": 96,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "x": 1450,
+      "y": 330,
+      "w": 640,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     },
+     {
+      "t": "No cabía en el coche",
+      "x": 1450,
+      "y": 590,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1120,
+        800
+       ],
+       [
+        1560,
+        800
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 3,
+      "dt": 2
+     },
+     {
+      "pts": [
+       [
+        1120,
+        830
+       ],
+       [
+        1560,
+        830
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1120,
+        860
+       ],
+       [
+        1560,
+        860
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        1570,
+        760
+       ],
+       [
+        1567,
+        765
+       ],
+       [
+        1559,
+        769
+       ],
+       [
+        1545,
+        773
+       ],
+       [
+        1526,
+        777
+       ],
+       [
+        1503,
+        780
+       ],
+       [
+        1475,
+        782
+       ],
+       [
+        1444,
+        783
+       ],
+       [
+        1411,
+        784
+       ],
+       [
+        1376,
+        783
+       ],
+       [
+        1340,
+        782
+       ],
+       [
+        1304,
+        781
+       ],
+       [
+        1269,
+        779
+       ],
+       [
+        1236,
+        777
+       ],
+       [
+        1205,
+        775
+       ],
+       [
+        1177,
+        772
+       ],
+       [
+        1154,
+        770
+       ],
+       [
+        1135,
+        767
+       ],
+       [
+        1121,
+        765
+       ],
+       [
+        1113,
+        762
+       ],
+       [
+        1110,
+        760
+       ],
+       [
+        1113,
+        758
+       ],
+       [
+        1121,
+        755
+       ],
+       [
+        1135,
+        753
+       ],
+       [
+        1154,
+        750
+       ],
+       [
+        1177,
+        748
+       ],
+       [
+        1205,
+        745
+       ],
+       [
+        1236,
+        743
+       ],
+       [
+        1269,
+        741
+       ],
+       [
+        1304,
+        739
+       ],
+       [
+        1340,
+        738
+       ],
+       [
+        1376,
+        737
+       ],
+       [
+        1411,
+        736
+       ],
+       [
+        1444,
+        737
+       ],
+       [
+        1475,
+        738
+       ],
+       [
+        1503,
+        740
+       ],
+       [
+        1526,
+        743
+       ],
+       [
+        1545,
+        747
+       ],
+       [
+        1559,
+        751
+       ],
+       [
+        1567,
+        755
+       ],
+       [
+        1570,
+        760
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "traza",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "t": "le quitaron las patas",
+      "x": 1340,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        1080,
+        700
+       ],
+       [
+        1600,
+        700
+       ],
+       [
+        1600,
+        900
+       ],
+       [
+        1080,
+        900
+       ],
+       [
+        1080,
+        700
+       ]
+      ],
+      "color": "azul",
+      "w": 6,
+      "dur": 22,
+      "k": "traza",
+      "p": 4
+     },
+     {
+      "t": "¿y si la vendemos así?",
+      "x": 1340,
+      "y": 1020,
+      "tam": 62,
+      "a": "c",
+      "k": "nota",
+      "p": 4,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 1120,
+      "y": 640,
+      "z": 1.02,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 1487,
+   "fondoClip": [
+    {
+     "src": "hands_drawing_paper_desk_d5.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e07_anim",
+   "f0": 1487,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Dezeen, 22-07-2013 · ficha de producto de Ikea",
+   "pasos": [
+    4,
+    31,
+    93
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 560,
+      "y": 440,
+      "w": 820,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "Una *buena historia*",
+      "x": 1400,
+      "y": 220,
+      "tam": 80,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 20,
+      "k": "titulo"
+     },
+     {
+      "t": "2013",
+      "x": 1400,
+      "y": 410,
+      "tam": 120,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "Ikea reedita la mesa: LÖVBACKEN",
+      "x": 1400,
+      "y": 510,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "x": 960,
+      "y": 620,
+      "cols": 1,
+      "filas": 1,
+      "cw": 880,
+      "ch": 250,
+      "color": "tinta",
+      "w": 3,
+      "sobra": 0,
+      "k": "tabla",
+      "p": 2
+     },
+     {
+      "t": "Ficha de producto · hoy",
+      "x": 1400,
+      "y": 665,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "«El primer mueble en *paquete plano*»",
+      "x": 1400,
+      "y": 770,
+      "tam": 50,
+      "a": "c",
+      "marca": 2,
+      "dtMarca": 30,
+      "k": "titulo",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1060,
+      "y": 560,
+      "z": 1.04,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 1692,
+   "fondoClip": [
+    {
+     "src": "online_shopping_phone_hands_parcel_62.mp4",
+     "desde": 0.0,
+     "rate": 0.753,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e08_anim",
+   "f0": 1692,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "IKEA Museum (web)",
+   "pasos": [
+    4,
+    26
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Pero hay *un giro*",
+      "x": 960,
+      "y": 220,
+      "tam": 104,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 14,
+      "k": "titulo"
+     },
+     {
+      "x": 600,
+      "y": 620,
+      "w": 760,
+      "c": 0,
+      "k": "archivo",
+      "p": 1
+     },
+     {
+      "t": "Museo de Ikea",
+      "x": 1400,
+      "y": 470,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "LÖVET",
+      "x": 1400,
+      "y": 630,
+      "tam": 120,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        1230,
+        640
+       ],
+       [
+        1570,
+        610
+       ]
+      ],
+      "color": "rojo",
+      "w": 10,
+      "dur": 10,
+      "k": "traza",
+      "p": 1,
+      "dt": 26
+     },
+     {
+      "t": "ni siquiera la menciona",
+      "x": 1400,
+      "y": 760,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 30
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.04
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 1781,
+   "fondoClip": [
+    {
+     "src": "folder_archive_documents_shelves_51.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e09_anim",
+   "f0": 1781,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "IKEA Museum (web)",
+   "pasos": [
+    4,
+    89,
+    135,
+    188,
+    248
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        3300,
+        700
+       ],
+       [
+        250,
+        700
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 60,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        2100,
+        678
+       ],
+       [
+        2100,
+        722
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 18,
+      "k": "traza",
+      "dt": 4
+     },
+     {
+      "t": "1953",
+      "x": 2100,
+      "y": 780,
+      "tam": 72,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 4
+     },
+     {
+      "t": "Catálogo de Ikea",
+      "x": 2100,
+      "y": 840,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "x": 2100,
+      "y": 330,
+      "w": 600,
+      "c": 0,
+      "k": "archivo",
+      "sale": 2
+     },
+     {
+      "t": "3 mesas para montar en casa",
+      "x": 2100,
+      "y": 580,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        2900,
+        678
+       ],
+       [
+        2900,
+        722
+       ]
+      ],
+      "color": "gris",
+      "w": 4,
+      "dur": 18,
+      "k": "traza",
+      "dt": 8,
+      "sale": 2
+     },
+     {
+      "t": "Años 50 · LÖVET",
+      "x": 2900,
+      "y": 780,
+      "tam": 52,
+      "a": "c",
+      "color": "gris",
+      "k": "rotulo",
+      "dt": 8,
+      "sale": 2
+     },
+     {
+      "t": "la leyenda",
+      "x": 2900,
+      "y": 610,
+      "tam": 56,
+      "a": "c",
+      "k": "nota",
+      "dt": 20,
+      "sale": 2
+     },
+     {
+      "t": "el mueble plano ya existía",
+      "x": 1000,
+      "y": 430,
+      "tam": 58,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        720,
+        678
+       ],
+       [
+        720,
+        722
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 18,
+      "k": "traza",
+      "p": 3
+     },
+     {
+      "t": "Siglo XIX",
+      "x": 720,
+      "y": 780,
+      "tam": 64,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "t": "sillas que viajaban desmontadas",
+      "x": 720,
+      "y": 840,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        640,
+        610
+       ],
+       [
+        640,
+        470
+       ],
+       [
+        660,
+        330
+       ],
+       [
+        720,
+        300
+       ]
+      ],
+      "color": "azul",
+      "w": 5,
+      "dur": 16,
+      "k": "traza",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        640,
+        520
+       ],
+       [
+        810,
+        520
+       ],
+       [
+        820,
+        640
+       ]
+      ],
+      "color": "azul",
+      "w": 5,
+      "dur": 14,
+      "k": "traza",
+      "p": 3,
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        650,
+        520
+       ],
+       [
+        640,
+        640
+       ]
+      ],
+      "color": "azul",
+      "w": 5,
+      "dur": 8,
+      "k": "traza",
+      "p": 3,
+      "dt": 18
+     },
+     {
+      "pts": [
+       [
+        1350,
+        678
+       ],
+       [
+        1350,
+        722
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 18,
+      "k": "traza",
+      "p": 4
+     },
+     {
+      "t": "1944",
+      "x": 1350,
+      "y": 780,
+      "tam": 72,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 4
+     },
+     {
+      "t": "Suecia: muebles para montar",
+      "x": 1350,
+      "y": 840,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 4,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 2450,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1350,
+      "y": 560,
+      "z": 0.95,
+      "dur": 36
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 2136,
+   "fondoClip": [
+    {
+     "src": "paper_roll_printing_press_d34.mp4",
+     "desde": 0.0,
+     "rate": 0.35,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e10_anim",
+   "f0": 2136,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "IKEA Museum (web)",
+   "pasos": [
+    4,
+    56,
+    91,
+    142,
+    283
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Ikea no inventó el paquete plano: lo hizo *sistema*",
+      "x": 960,
+      "y": 170,
+      "tam": 72,
+      "a": "c",
+      "marca": 1,
+      "dtMarca": 10,
+      "k": "titulo"
+     },
+     {
+      "x": 520,
+      "y": 560,
+      "w": 760,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "Y al principio no le salió gratis",
+      "x": 520,
+      "y": 870,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "Años 60 y 70 · según su propio museo",
+      "x": 1450,
+      "y": 290,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3
+     },
+     {
+      "x": 1130,
+      "y": 350,
+      "cols": 2,
+      "filas": 2,
+      "cw": 320,
+      "ch": 270,
+      "color": "tinta",
+      "w": 3,
+      "sobra": 0,
+      "k": "tabla",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "t": "1",
+      "x": 1190,
+      "y": 400,
+      "tam": 50,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 1190,
+      "y": 402,
+      "rx": 31.0,
+      "ry": 31.0,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "t": "2",
+      "x": 1510,
+      "y": 400,
+      "tam": 50,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 14
+     },
+     {
+      "x": 1510,
+      "y": 402,
+      "rx": 31.0,
+      "ry": 31.0,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "p": 3,
+      "dt": 20
+     },
+     {
+      "t": "3",
+      "x": 1190,
+      "y": 670,
+      "tam": 50,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 18
+     },
+     {
+      "x": 1190,
+      "y": 672,
+      "rx": 31.0,
+      "ry": 31.0,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "p": 3,
+      "dt": 24
+     },
+     {
+      "t": "4",
+      "x": 1510,
+      "y": 670,
+      "tam": 50,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 22
+     },
+     {
+      "x": 1510,
+      "y": 672,
+      "rx": 31.0,
+      "ry": 31.0,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "p": 3,
+      "dt": 28
+     },
+     {
+      "pts": [
+       [
+        1220,
+        520
+       ],
+       [
+        1360,
+        520
+       ],
+       [
+        1360,
+        580
+       ],
+       [
+        1220,
+        580
+       ],
+       [
+        1220,
+        520
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 12,
+      "k": "traza",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        1400,
+        500
+       ],
+       [
+        1400,
+        600
+       ]
+      ],
+      "color": "rojo",
+      "w": 4,
+      "dur": 8,
+      "k": "traza",
+      "p": 3,
+      "dt": 20
+     },
+     {
+      "t": "falta una pieza",
+      "x": 1290,
+      "y": 470,
+      "tam": 36,
+      "a": "c",
+      "k": "nota",
+      "p": 3,
+      "dt": 26
+     },
+     {
+      "t": "?",
+      "x": 1610,
+      "y": 520,
+      "tam": 120,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 4
+     },
+     {
+      "t": "?",
+      "x": 1290,
+      "y": 790,
+      "tam": 120,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 4,
+      "dt": 6
+     },
+     {
+      "t": "?",
+      "x": 1610,
+      "y": 790,
+      "tam": 120,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 4,
+      "dt": 12
+     },
+     {
+      "t": "instrucciones que nadie entendía",
+      "x": 1450,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 4,
+      "dt": 16
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 28
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 2469,
+   "fondoClip": [
+    {
+     "src": "cardboard_boxes_stacked_48.mp4",
+     "desde": 0.0,
+     "rate": 0.597,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e11_anim",
+   "f0": 2469,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 2",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "El enemigo *es el aire*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Por qué la caja es plana",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 2579,
+   "fondoClip": [
+    {
+     "src": "trucks_highway_47.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e12_anim",
+   "f0": 2579,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ikea, «Our packaging journey»",
+   "pasos": [
+    4,
+    84,
+    196
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "titular": "Ikea no le ve sentido a *transportar aire*",
+      "x": 820,
+      "y": 380,
+      "w": 1080,
+      "marca": 0,
+      "tam": 66,
+      "dtMarca": 40,
+      "rot": -1,
+      "cabecera": "Problemas Millonarios · Hemeroteca",
+      "fecha": "Web de Ikea",
+      "fuente": "Ikea, «Our packaging journey»",
+      "lineas": 2,
+      "k": "recorte",
+      "sale": 2
+     },
+     {
+      "t": "Eficiente",
+      "x": 1640,
+      "y": 250,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "sale": 2
+     },
+     {
+      "t": "Ajustada",
+      "x": 1640,
+      "y": 370,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 8,
+      "sale": 2
+     },
+     {
+      "t": "Plana",
+      "x": 1640,
+      "y": 490,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 16,
+      "sale": 2
+     },
+     {
+      "x": 640,
+      "y": 1000,
+      "w": 700,
+      "c": 0,
+      "k": "archivo",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1180,
+        960
+       ],
+       [
+        1720,
+        960
+       ]
+      ],
+      "color": "tinta",
+      "w": 8,
+      "dur": 12,
+      "k": "traza",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1200,
+        970
+       ],
+       [
+        1200,
+        1030
+       ]
+      ],
+      "color": "tinta",
+      "w": 14,
+      "dur": 6,
+      "k": "traza",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        1370,
+        970
+       ],
+       [
+        1370,
+        1030
+       ]
+      ],
+      "color": "tinta",
+      "w": 14,
+      "dur": 6,
+      "k": "traza",
+      "p": 2,
+      "dt": 15
+     },
+     {
+      "pts": [
+       [
+        1540,
+        970
+       ],
+       [
+        1540,
+        1030
+       ]
+      ],
+      "color": "tinta",
+      "w": 14,
+      "dur": 6,
+      "k": "traza",
+      "p": 2,
+      "dt": 18
+     },
+     {
+      "pts": [
+       [
+        1710,
+        970
+       ],
+       [
+        1710,
+        1030
+       ]
+      ],
+      "color": "tinta",
+      "w": 14,
+      "dur": 6,
+      "k": "traza",
+      "p": 2,
+      "dt": 21
+     },
+     {
+      "pts": [
+       [
+        1180,
+        1040
+       ],
+       [
+        1720,
+        1040
+       ]
+      ],
+      "color": "tinta",
+      "w": 8,
+      "dur": 12,
+      "k": "traza",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "t": "Palés de papel",
+      "x": 1450,
+      "y": 860,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "para ganar unos centímetros",
+      "x": 1450,
+      "y": 1130,
+      "tam": 50,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 24
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 820,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 2841,
+   "fondoClip": [
+    {
+     "src": "packaging_conveyor_rollers_cardboard_113.mp4",
+     "desde": 0.0,
+     "rate": 0.638,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e13_anim",
+   "f0": 2841,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Furniture World (revista del sector)",
+   "pasos": [
+    4,
+    69,
+    164
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        330,
+        220
+       ],
+       [
+        710,
+        220
+       ],
+       [
+        710,
+        820
+       ],
+       [
+        330,
+        820
+       ],
+       [
+        330,
+        220
+       ]
+      ],
+      "color": "tinta",
+      "w": 6,
+      "dur": 22,
+      "k": "traza",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        330,
+        370.0
+       ],
+       [
+        710,
+        370.0
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 10,
+      "k": "traza",
+      "dt": 17
+     },
+     {
+      "pts": [
+       [
+        330,
+        520.0
+       ],
+       [
+        710,
+        520.0
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 10,
+      "k": "traza",
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        330,
+        670.0
+       ],
+       [
+        710,
+        670.0
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 10,
+      "k": "traza",
+      "dt": 23
+     },
+     {
+      "pts": [
+       [
+        336,
+        226
+       ],
+       [
+        704,
+        226
+       ],
+       [
+        704,
+        814
+       ],
+       [
+        336,
+        814
+       ]
+      ],
+      "color": "azul",
+      "op": 0.16,
+      "k": "mancha",
+      "dt": 30
+     },
+     {
+      "t": "hueco",
+      "x": 520,
+      "y": 445,
+      "tam": 70,
+      "a": "c",
+      "k": "nota",
+      "dt": 36
+     },
+     {
+      "t": "Sobre todo, *hueco*",
+      "x": 520,
+      "y": 150,
+      "tam": 64,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 40,
+      "k": "titulo"
+     },
+     {
+      "src": "g_camion",
+      "x": 540,
+      "y": 1000,
+      "w": 460,
+      "k": "foto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "Volumen que hay que transportar y almacenar",
+      "x": 950,
+      "y": 300,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "Mesas y estanterías montadas",
+      "x": 950,
+      "y": 380,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 950,
+      "y": 440,
+      "w": 820,
+      "color": "tinta",
+      "h": 60,
+      "k": "barra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "En paquete plano",
+      "x": 950,
+      "y": 540,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "x": 950,
+      "y": 600,
+      "w": 250,
+      "color": "azul",
+      "h": 60,
+      "k": "barra",
+      "p": 1,
+      "dt": 22
+     },
+     {
+      "t": "−70 %",
+      "x": 1360,
+      "y": 790,
+      "tam": 180,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "casi · según una revista del sector del mueble",
+      "x": 1360,
+      "y": 905,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 520,
+      "z": 1.04
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 3101
+  },
+  {
+   "id": "e14_anim",
+   "f0": 3101,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "The Hustle, 24-06-2024",
+   "pasos": [
+    4,
+    146,
+    174,
+    250,
+    316
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "titular": "Ikea rediseña la caja del sofá EKTORP y la deja *en la mitad*",
+      "x": 900,
+      "y": 400,
+      "w": 1120,
+      "marca": 1,
+      "tam": 60,
+      "dtMarca": 4,
+      "rot": 1,
+      "cabecera": "Problemas Millonarios · Hemeroteca",
+      "fecha": "24 jun. 2024",
+      "fuente": "The Hustle, 24-06-2024",
+      "lineas": 2,
+      "k": "recorte"
+     },
+     {
+      "x": 200,
+      "y": 790,
+      "cols": 3,
+      "filas": 1,
+      "cw": 380,
+      "ch": 230,
+      "color": "tinta",
+      "w": 3,
+      "k": "tabla",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "Embalaje",
+      "x": 390,
+      "y": 830,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "−50 %",
+      "x": 390,
+      "y": 930,
+      "tam": 100,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "Camiones",
+      "x": 770,
+      "y": 830,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "t": "−7.477",
+      "x": 770,
+      "y": 930,
+      "tam": 100,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "Precio",
+      "x": 1150,
+      "y": 830,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3
+     },
+     {
+      "t": "−14 %",
+      "x": 1150,
+      "y": 930,
+      "tam": 100,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "x": 1650,
+      "y": 900,
+      "w": 460,
+      "c": 0,
+      "k": "archivo",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "lo cuenta la prensa, no es un dato de Ikea",
+      "x": 760,
+      "y": 1110,
+      "tam": 50,
+      "a": "c",
+      "k": "nota",
+      "p": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 470,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 700,
+      "z": 1.0,
+      "dur": 28
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 3547,
+   "fondoClip": [
+    {
+     "src": "truck_highway_bridge_delivery_119.mp4",
+     "desde": 0.0,
+     "rate": 0.634,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e15_anim",
+   "f0": 3547,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    53,
+    134,
+    160
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        200,
+        600
+       ],
+       [
+        2900,
+        600
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 50,
+      "k": "traza"
+     },
+     {
+      "x": 300,
+      "y": 600,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "dt": 4
+     },
+     {
+      "t": "Fábrica",
+      "x": 300,
+      "y": 680,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        380,
+        560
+       ],
+       [
+        880,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 18,
+      "k": "flecha",
+      "dt": 10
+     },
+     {
+      "src": "g_camion",
+      "x": 1050,
+      "y": 560,
+      "w": 420,
+      "k": "foto",
+      "dt": 12
+     },
+     {
+      "x": 1050,
+      "y": 600,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "dt": 12
+     },
+     {
+      "t": "Camión",
+      "x": 1050,
+      "y": 680,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        1270,
+        560
+       ],
+       [
+        1560,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 18,
+      "k": "flecha",
+      "dt": 20
+     },
+     {
+      "src": "g_grande",
+      "x": 1750,
+      "y": 560,
+      "w": 380,
+      "k": "foto",
+      "dt": 22
+     },
+     {
+      "x": 1750,
+      "y": 600,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "dt": 22
+     },
+     {
+      "t": "Tienda",
+      "x": 1750,
+      "y": 680,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 24
+     },
+     {
+      "pts": [
+       [
+        1950,
+        560
+       ],
+       [
+        2250,
+        560
+       ]
+      ],
+      "color": "rojo",
+      "w": 4,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "x": 2550,
+      "y": 330,
+      "w": 560,
+      "c": 0,
+      "k": "archivo",
+      "p": 1
+     },
+     {
+      "x": 2550,
+      "y": 600,
+      "r": 14,
+      "color": "rojo",
+      "k": "punto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "Tu casa",
+      "x": 2550,
+      "y": 680,
+      "tam": 56,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "la llevas · la subes · la montas",
+      "x": 2550,
+      "y": 740,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "Ese eslabón *eres tú*",
+      "x": 2550,
+      "y": 860,
+      "tam": 78,
+      "a": "c",
+      "marca": 2,
+      "dtMarca": 14,
+      "k": "titulo",
+      "p": 2
+     },
+     {
+      "t": "0 €",
+      "x": 2550,
+      "y": 1010,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 3
+     },
+     {
+      "t": "y no cobras",
+      "x": 2650,
+      "y": 1010,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 3,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 1030,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 2250,
+      "y": 600,
+      "z": 1.0,
+      "dur": 34
+     },
+     {
+      "p": 2,
+      "x": 2400,
+      "y": 680,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 3731,
+   "fondoClip": [
+    {
+     "src": "delivery_van_unloading_boxes_street_21.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e16_anim",
+   "f0": 3731,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 3",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "El *efecto Ikea*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Cuatro pruebas de laboratorio",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 3867,
+   "fondoClip": [
+    {
+     "src": "hand_writing_notebook_pen_t3_41.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e17_anim",
+   "f0": 3867,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Norton, Mochon y Ariely, Journal of Consumer Psychology 22(3), 2012",
+   "pasos": [
+    4,
+    79
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "titular": "«El *efecto Ikea*: cuando el trabajo lleva al amor»",
+      "x": 820,
+      "y": 430,
+      "w": 1120,
+      "marca": 1,
+      "tam": 66,
+      "dtMarca": 6,
+      "rot": -1,
+      "cabecera": "Problemas Millonarios · Hemeroteca",
+      "fecha": "2012",
+      "fuente": "Journal of Consumer Psychology 22(3), 2012",
+      "lineas": 3,
+      "k": "recorte"
+     },
+     {
+      "t": "Michael Norton · Daniel Mochon · Dan Ariely",
+      "x": 820,
+      "y": 800,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "Revista de psicología del consumo · 2012",
+      "x": 820,
+      "y": 850,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "x": 1560,
+      "y": 820,
+      "w": 460,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.02
+     },
+     {
+      "p": 1,
+      "x": 920,
+      "y": 530,
+      "z": 1.05,
+      "dur": 40
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 4021,
+   "fondoClip": [
+    {
+     "src": "hand_writing_notebook_pen_t3_41.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e18_anim",
+   "f0": 4021,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Norton, Mochon y Ariely, 2012 · cifras pasadas a euros",
+   "pasos": [
+    4,
+    67,
+    150,
+    236
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "1",
+      "x": 200,
+      "y": 190,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "x": 200,
+      "y": 192,
+      "rx": 68.2,
+      "ry": 68.2,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "dt": 6
+     },
+     {
+      "t": "Cajas de almacenaje *negras*",
+      "x": 310,
+      "y": 190,
+      "tam": 76,
+      "a": "i",
+      "k": "titulo",
+      "dt": 6
+     },
+     {
+      "x": 520,
+      "y": 620,
+      "w": 640,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     },
+     {
+      "t": "Lo que ofrecían por la caja",
+      "x": 1000,
+      "y": 380,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "Quienes la montaban",
+      "x": 1000,
+      "y": 460,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 1000,
+      "y": 520,
+      "w": 600,
+      "valor": "0,72 €",
+      "color": "azul",
+      "h": 62,
+      "k": "barra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "Quienes la recibían hecha",
+      "x": 1000,
+      "y": 620,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "x": 1000,
+      "y": 680,
+      "w": 367,
+      "valor": "0,44 €",
+      "color": "tinta",
+      "h": 62,
+      "k": "barra",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "+63 %",
+      "x": 1400,
+      "y": 880,
+      "tam": 170,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 3
+     },
+     {
+      "x": 1400,
+      "y": 880,
+      "rx": 260,
+      "ry": 100,
+      "k": "circulo",
+      "p": 3,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 1000,
+      "y": 600,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 4312,
+   "fondoClip": [
+    {
+     "src": "stock_inventory_counting_boxes_19.mp4",
+     "desde": 0.0,
+     "rate": 0.898,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e19_anim",
+   "f0": 4312,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Norton, Mochon y Ariely, 2012 (esquema)",
+   "pasos": [
+    4,
+    42,
+    75,
+    234
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "2",
+      "x": 200,
+      "y": 190,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "x": 200,
+      "y": 192,
+      "rx": 68.2,
+      "ry": 68.2,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "dt": 6
+     },
+     {
+      "t": "Papiroflexia",
+      "x": 310,
+      "y": 190,
+      "tam": 76,
+      "a": "i",
+      "k": "titulo",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        380,
+        470
+       ],
+       [
+        520,
+        400
+       ],
+       [
+        660,
+        470
+       ],
+       [
+        520,
+        520
+       ],
+       [
+        380,
+        470
+       ]
+      ],
+      "color": "azul",
+      "w": 5,
+      "dur": 18,
+      "k": "traza",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        520,
+        400
+       ],
+       [
+        470,
+        260
+       ],
+       [
+        600,
+        440
+       ]
+      ],
+      "color": "azul",
+      "w": 5,
+      "dur": 14,
+      "k": "traza",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        380,
+        470
+       ],
+       [
+        300,
+        350
+       ],
+       [
+        270,
+        365
+       ]
+      ],
+      "color": "azul",
+      "w": 5,
+      "dur": 10,
+      "k": "traza",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        660,
+        470
+       ],
+       [
+        740,
+        350
+       ]
+      ],
+      "color": "azul",
+      "w": 5,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "t": "ranas y grullas de papel",
+      "x": 520,
+      "y": 590,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "x": 520,
+      "y": 830,
+      "w": 500,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "Lo que valía la figura para…",
+      "x": 1000,
+      "y": 330,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "t": "quien la dobló",
+      "x": 1000,
+      "y": 410,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "x": 1000,
+      "y": 470,
+      "w": 620,
+      "valor": "≈ ×5",
+      "color": "azul",
+      "h": 62,
+      "k": "barra",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "los demás",
+      "x": 1000,
+      "y": 570,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "x": 1000,
+      "y": 630,
+      "w": 124,
+      "color": "tinta",
+      "h": 62,
+      "k": "barra",
+      "p": 2,
+      "dt": 18
+     },
+     {
+      "t": "figura hecha por un experto",
+      "x": 1000,
+      "y": 730,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 3
+     },
+     {
+      "x": 1000,
+      "y": 790,
+      "w": 600,
+      "color": "gris",
+      "h": 62,
+      "k": "barra",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "t": "casi lo mismo",
+      "x": 1380,
+      "y": 900,
+      "tam": 60,
+      "a": "c",
+      "k": "nota",
+      "p": 3,
+      "dt": 16
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 4618,
+   "fondoClip": [
+    {
+     "src": "hands_table_notes_topdown_84.mp4",
+     "desde": 0.0,
+     "rate": 0.909,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e20_anim",
+   "f0": 4618,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Norton, Mochon y Ariely, 2012",
+   "pasos": [
+    4,
+    42,
+    141
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "3",
+      "x": 200,
+      "y": 190,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "x": 200,
+      "y": 192,
+      "rx": 68.2,
+      "ry": 68.2,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "dt": 6
+     },
+     {
+      "t": "Piezas de Lego",
+      "x": 310,
+      "y": 190,
+      "tam": 76,
+      "a": "i",
+      "k": "titulo",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        420,
+        650
+       ],
+       [
+        570,
+        650
+       ],
+       [
+        570,
+        720
+       ],
+       [
+        420,
+        720
+       ]
+      ],
+      "color": "azul",
+      "k": "mancha",
+      "dt": 8,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        460,
+        570
+       ],
+       [
+        610,
+        570
+       ],
+       [
+        610,
+        640
+       ],
+       [
+        460,
+        640
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "dt": 13,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        420,
+        490
+       ],
+       [
+        570,
+        490
+       ],
+       [
+        570,
+        560
+       ],
+       [
+        420,
+        560
+       ]
+      ],
+      "color": "ama",
+      "k": "mancha",
+      "dt": 18,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        460,
+        410
+       ],
+       [
+        610,
+        410
+       ],
+       [
+        610,
+        480
+       ],
+       [
+        460,
+        480
+       ]
+      ],
+      "color": "azul",
+      "k": "mancha",
+      "dt": 23,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        170,
+        650
+       ],
+       [
+        320,
+        650
+       ],
+       [
+        320,
+        720
+       ],
+       [
+        170,
+        720
+       ]
+      ],
+      "color": "azul",
+      "k": "mancha",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        345,
+        650
+       ],
+       [
+        495,
+        650
+       ],
+       [
+        495,
+        720
+       ],
+       [
+        345,
+        720
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 2,
+      "dt": 9
+     },
+     {
+      "pts": [
+       [
+        520,
+        650
+       ],
+       [
+        670,
+        650
+       ],
+       [
+        670,
+        720
+       ],
+       [
+        520,
+        720
+       ]
+      ],
+      "color": "ama",
+      "k": "mancha",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        695,
+        650
+       ],
+       [
+        845,
+        650
+       ],
+       [
+        845,
+        720
+       ],
+       [
+        695,
+        720
+       ]
+      ],
+      "color": "azul",
+      "k": "mancha",
+      "p": 2,
+      "dt": 19
+     },
+     {
+      "x": 1640,
+      "y": 270,
+      "w": 420,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     },
+     {
+      "t": "Lo que ofrecían por el modelo…",
+      "x": 1000,
+      "y": 450,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "propio",
+      "x": 1000,
+      "y": 520,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 1000,
+      "y": 580,
+      "w": 560,
+      "valor": "×2",
+      "color": "azul",
+      "h": 62,
+      "k": "barra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "del compañero",
+      "x": 1000,
+      "y": 680,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "x": 1000,
+      "y": 740,
+      "w": 280,
+      "color": "tinta",
+      "h": 62,
+      "k": "barra",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "Lo montan y lo desmontan: efecto cero",
+      "x": 1300,
+      "y": 900,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 4849,
+   "fondoClip": [
+    {
+     "src": "people_discussing_plans_table_office_205.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e21_anim",
+   "f0": 4849,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Norton, Mochon y Ariely, 2012",
+   "pasos": [
+    4,
+    40,
+    86,
+    190,
+    218
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "4",
+      "x": 200,
+      "y": 190,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "sale": 3
+     },
+     {
+      "x": 200,
+      "y": 192,
+      "rx": 68.2,
+      "ry": 68.2,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "dt": 6,
+      "sale": 3
+     },
+     {
+      "t": "La más *importante*",
+      "x": 310,
+      "y": 190,
+      "tam": 76,
+      "a": "i",
+      "k": "titulo",
+      "dt": 6,
+      "sale": 3
+     },
+     {
+      "x": 1500,
+      "y": 320,
+      "w": 560,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8,
+      "sale": 3
+     },
+     {
+      "pts": [
+       [
+        300,
+        520
+       ],
+       [
+        620,
+        520
+       ],
+       [
+        620,
+        760
+       ],
+       [
+        300,
+        760
+       ],
+       [
+        300,
+        520
+       ]
+      ],
+      "color": "tinta",
+      "w": 6,
+      "dur": 18,
+      "k": "traza",
+      "p": 1,
+      "sale": 3
+     },
+     {
+      "pts": [
+       [
+        300,
+        520
+       ],
+       [
+        380,
+        420
+       ],
+       [
+        700,
+        420
+       ],
+       [
+        620,
+        520
+       ]
+      ],
+      "color": "tinta",
+      "w": 6,
+      "dur": 14,
+      "k": "traza",
+      "p": 1,
+      "dt": 10,
+      "sale": 3
+     },
+     {
+      "pts": [
+       [
+        620,
+        760
+       ],
+       [
+        700,
+        660
+       ],
+       [
+        700,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 6,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 18,
+      "sale": 3
+     },
+     {
+      "t": "a medias: no hay amor",
+      "x": 470,
+      "y": 860,
+      "tam": 54,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "dt": 20,
+      "sale": 3
+     },
+     {
+      "t": "Quienes la terminaban",
+      "x": 960,
+      "y": 540,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "x": 960,
+      "y": 600,
+      "w": 640,
+      "color": "azul",
+      "h": 62,
+      "k": "barra",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "Quienes se quedaban a medias",
+      "x": 960,
+      "y": 700,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "x": 960,
+      "y": 760,
+      "w": 280,
+      "color": "tinta",
+      "h": 62,
+      "k": "barra",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "Más del doble",
+      "x": 1290,
+      "y": 860,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 26
+     },
+     {
+      "t": "El truco no es el esfuerzo. Es el esfuerzo *terminado*",
+      "x": 960,
+      "y": 1180,
+      "tam": 84,
+      "a": "c",
+      "marca": 4,
+      "ancho": 1500,
+      "dtMarca": 4,
+      "k": "titulo",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 940,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 5129,
+   "fondoClip": [
+    {
+     "src": "machine_rollers_boxes_factory_40.mp4",
+     "desde": 0.0,
+     "rate": 0.663,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e22_anim",
+   "f0": 5129,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Norton, Mochon y Ariely, 2012",
+   "pasos": [
+    4,
+    122,
+    199
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Una advertencia",
+      "x": 960,
+      "y": 180,
+      "tam": 80,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo"
+     },
+     {
+      "t": "Experimentos de laboratorio",
+      "x": 200,
+      "y": 360,
+      "color": "azul",
+      "tam": 42,
+      "a": "i",
+      "k": "pildora",
+      "dt": 8
+     },
+     {
+      "t": "Objetos baratos",
+      "x": 200,
+      "y": 480,
+      "color": "azul",
+      "tam": 42,
+      "a": "i",
+      "k": "pildora",
+      "dt": 16
+     },
+     {
+      "t": "Unos céntimos en juego",
+      "x": 200,
+      "y": 600,
+      "color": "azul",
+      "tam": 42,
+      "a": "i",
+      "k": "pildora",
+      "dt": 24
+     },
+     {
+      "src": "g_monedas",
+      "x": 1750,
+      "y": 780,
+      "w": 150,
+      "k": "foto",
+      "dt": 20
+     },
+     {
+      "t": "no prueba que pagues más en la tienda",
+      "x": 1130,
+      "y": 430,
+      "tam": 52,
+      "a": "c",
+      "k": "nota",
+      "p": 1
+     },
+     {
+      "t": "Pero explica por qué casi nadie termina un armario pensando que le han *tomado el pelo*",
+      "x": 960,
+      "y": 900,
+      "tam": 66,
+      "a": "c",
+      "marca": 2,
+      "ancho": 1500,
+      "dtMarca": 60,
+      "k": "titulo",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.02
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 590,
+      "z": 1.0,
+      "dur": 28
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 5436
+  },
+  {
+   "id": "e23_anim",
+   "f0": 5436,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 4",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "El *laberinto*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Flechas y albóndigas",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 5506,
+   "fondoClip": [
+    {
+     "src": "shopping_carts_supermarket_floor_shoppers_85.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e24_anim",
+   "f0": 5506,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    41,
+    76,
+    92,
+    104,
+    118
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        200,
+        200
+       ],
+       [
+        2900,
+        200
+       ],
+       [
+        2900,
+        1500
+       ],
+       [
+        200,
+        1500
+       ]
+      ],
+      "color": "#CDD3DA",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        200,
+        380
+       ],
+       [
+        200,
+        200
+       ],
+       [
+        2900,
+        200
+       ],
+       [
+        2900,
+        1500
+       ],
+       [
+        2820,
+        1500
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        2530,
+        1500
+       ],
+       [
+        200,
+        1500
+       ],
+       [
+        200,
+        520
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 2
+     },
+     {
+      "pts": [
+       [
+        200,
+        700
+       ],
+       [
+        2500,
+        700
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        600,
+        1100
+       ],
+       [
+        2900,
+        1100
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1100,
+        200
+       ],
+       [
+        1100,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        2000,
+        200
+       ],
+       [
+        2000,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 10
+     },
+     {
+      "t": "Salones",
+      "x": 650,
+      "y": 270,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "Cocinas",
+      "x": 1550,
+      "y": 270,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "t": "Dormitorios",
+      "x": 2450,
+      "y": 270,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 4
+     },
+     {
+      "t": "Restaurante",
+      "x": 2250,
+      "y": 1010,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 99
+     },
+     {
+      "t": "Almacén",
+      "x": 1450,
+      "y": 1440,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 5,
+      "dt": 10
+     },
+     {
+      "t": "Cajas",
+      "x": 2675,
+      "y": 1590,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 99
+     },
+     {
+      "pts": [
+       [
+        40,
+        450
+       ],
+       [
+        420,
+        450
+       ],
+       [
+        560,
+        620
+       ],
+       [
+        800,
+        360
+       ],
+       [
+        980,
+        600
+       ],
+       [
+        1100,
+        640
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        1100,
+        640
+       ],
+       [
+        1300,
+        380
+       ],
+       [
+        1550,
+        600
+       ],
+       [
+        1800,
+        380
+       ],
+       [
+        2000,
+        640
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        2000,
+        640
+       ],
+       [
+        2250,
+        380
+       ],
+       [
+        2500,
+        600
+       ],
+       [
+        2700,
+        400
+       ],
+       [
+        2700,
+        880
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 4
+     },
+     {
+      "pts": [
+       [
+        2700,
+        880
+       ],
+       [
+        2300,
+        900
+       ],
+       [
+        1500,
+        820
+       ],
+       [
+        900,
+        960
+       ],
+       [
+        400,
+        900
+       ],
+       [
+        400,
+        1270
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 5
+     },
+     {
+      "pts": [
+       [
+        400,
+        1270
+       ],
+       [
+        1000,
+        1290
+       ],
+       [
+        1600,
+        1360
+       ],
+       [
+        2200,
+        1280
+       ],
+       [
+        2675,
+        1330
+       ],
+       [
+        2675,
+        1560
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 5,
+      "dt": 14
+     },
+     {
+      "t": "Un único camino",
+      "x": 120,
+      "y": 1030,
+      "color": "rojo",
+      "tam": 42,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "x": 1640,
+      "y": 860,
+      "w": 440,
+      "c": 0,
+      "fijo": true,
+      "k": "archivo",
+      "p": 5,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 1450,
+      "y": 850,
+      "z": 0.62
+     },
+     {
+      "p": 1,
+      "x": 1450,
+      "y": 830,
+      "z": 0.64,
+      "dur": 100
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 5665,
+   "fondoClip": [
+    {
+     "src": "warehouse_racks_aisle_logistics_117.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e25_anim",
+   "f0": 5665,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Prensa, enero de 2011 (RetailWire, Time)",
+   "pasos": [
+    4,
+    143
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Londres · 2011",
+      "x": 120,
+      "y": 900,
+      "tam": 76,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        122,
+        952
+       ],
+       [
+        542,
+        952
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "fijo": true,
+      "k": "traza",
+      "dt": 16
+     },
+     {
+      "t": "Alan Penn, profesor de arquitectura, estudia una tienda de Ikea",
+      "x": 124,
+      "y": 994,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "dt": 20
+     },
+     {
+      "t": "«Un laberinto *deliberado*»",
+      "x": 116,
+      "y": 760,
+      "tam": 96,
+      "a": "i",
+      "marca": 1,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 24,
+      "k": "titulo",
+      "p": 1
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 5866,
+   "fondoClip": [
+    {
+     "src": "shopping_mall_interior_people_65.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e26_anim",
+   "f0": 5866,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Prensa, enero de 2011 (RetailWire, Time)",
+   "pasos": [
+    4,
+    54,
+    109
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "«Ir a Ikea es una *experiencia sumisa*»",
+      "x": 960,
+      "y": 200,
+      "tam": 76,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 36,
+      "k": "titulo"
+     },
+     {
+      "t": "Alan Penn · prensa, enero de 2011",
+      "x": 960,
+      "y": 300,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        460,
+        400
+       ],
+       [
+        860,
+        400
+       ],
+       [
+        860,
+        1000
+       ],
+       [
+        460,
+        1000
+       ]
+      ],
+      "color": "#FBFBF8",
+      "k": "mancha",
+      "p": 1
+     },
+     {
+      "t": "Tu compra",
+      "x": 660,
+      "y": 450,
+      "tam": 40,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        500,
+        520
+       ],
+       [
+        820,
+        520
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        500,
+        566
+       ],
+       [
+        820,
+        566
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        500,
+        612
+       ],
+       [
+        820,
+        612
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        500,
+        658
+       ],
+       [
+        820,
+        658
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        500,
+        704
+       ],
+       [
+        820,
+        704
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        500,
+        750
+       ],
+       [
+        820,
+        750
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        500,
+        796
+       ],
+       [
+        820,
+        796
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "pts": [
+       [
+        500,
+        842
+       ],
+       [
+        820,
+        842
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        500,
+        888
+       ],
+       [
+        820,
+        888
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 22
+     },
+     {
+      "pts": [
+       [
+        500,
+        934
+       ],
+       [
+        820,
+        934
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "pts": [
+       [
+        500,
+        566
+       ],
+       [
+        820,
+        566
+       ]
+      ],
+      "color": "rojo",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        500,
+        612
+       ],
+       [
+        820,
+        612
+       ]
+      ],
+      "color": "rojo",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        500,
+        704
+       ],
+       [
+        820,
+        704
+       ]
+      ],
+      "color": "rojo",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "pts": [
+       [
+        500,
+        750
+       ],
+       [
+        820,
+        750
+       ]
+      ],
+      "color": "rojo",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 2,
+      "dt": 28
+     },
+     {
+      "pts": [
+       [
+        500,
+        842
+       ],
+       [
+        820,
+        842
+       ]
+      ],
+      "color": "rojo",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 2,
+      "dt": 36
+     },
+     {
+      "pts": [
+       [
+        500,
+        934
+       ],
+       [
+        820,
+        934
+       ]
+      ],
+      "color": "rojo",
+      "w": 10,
+      "dur": 8,
+      "k": "traza",
+      "p": 2,
+      "dt": 44
+     },
+     {
+      "t": "≈ 60 %",
+      "x": 1350,
+      "y": 500,
+      "tam": 170,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "de lo que se compra, sin planear",
+      "x": 1350,
+      "y": 615,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "Estimación suya",
+      "x": 1350,
+      "y": 700,
+      "color": "tinta",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "x": 1350,
+      "y": 900,
+      "w": 420,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 6052,
+   "fondoClip": [
+    {
+     "src": "people_walking_shopping_bags_d20.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e27_anim",
+   "f0": 6052,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Prensa, enero de 2011 · respuesta de Ikea",
+   "pasos": [
+    4,
+    102
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        960,
+        160
+       ],
+       [
+        960,
+        980
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "t": "Alan Penn",
+      "x": 500,
+      "y": 220,
+      "color": "rojo",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "t": "«Laberinto *deliberado*»",
+      "x": 500,
+      "y": 380,
+      "tam": 72,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 10,
+      "k": "titulo"
+     },
+     {
+      "t": "estimación recogida por la prensa",
+      "x": 500,
+      "y": 490,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "t": "no un estudio publicado",
+      "x": 500,
+      "y": 540,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 18
+     },
+     {
+      "t": "Ikea",
+      "x": 1420,
+      "y": 220,
+      "color": "azul",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "«No buscan confundir, sino *dar ideas*»",
+      "x": 1420,
+      "y": 400,
+      "tam": 58,
+      "a": "c",
+      "marca": 1,
+      "ancho": 760,
+      "dtMarca": 40,
+      "k": "titulo",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 1420,
+      "y": 750,
+      "w": 600,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 760,
+      "y": 520,
+      "z": 1.08
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 540,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 6253,
+   "fondoClip": [
+    {
+     "src": "hotel_room_bed_window_daylight_16.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e28_anim",
+   "f0": 6253,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    62,
+    91
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        200,
+        200
+       ],
+       [
+        2900,
+        200
+       ],
+       [
+        2900,
+        1500
+       ],
+       [
+        200,
+        1500
+       ]
+      ],
+      "color": "#CDD3DA",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        200,
+        380
+       ],
+       [
+        200,
+        200
+       ],
+       [
+        2900,
+        200
+       ],
+       [
+        2900,
+        1500
+       ],
+       [
+        2820,
+        1500
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        2530,
+        1500
+       ],
+       [
+        200,
+        1500
+       ],
+       [
+        200,
+        520
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 2
+     },
+     {
+      "pts": [
+       [
+        200,
+        700
+       ],
+       [
+        2500,
+        700
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        600,
+        1100
+       ],
+       [
+        2900,
+        1100
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1100,
+        200
+       ],
+       [
+        1100,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        2000,
+        200
+       ],
+       [
+        2000,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 10
+     },
+     {
+      "t": "Salones",
+      "x": 650,
+      "y": 270,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "Cocinas",
+      "x": 1550,
+      "y": 270,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "Dormitorios",
+      "x": 2450,
+      "y": 270,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "Restaurante",
+      "x": 2250,
+      "y": 1010,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "Almacén",
+      "x": 1450,
+      "y": 1440,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 99
+     },
+     {
+      "t": "Cajas",
+      "x": 2675,
+      "y": 1590,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 99
+     },
+     {
+      "pts": [
+       [
+        40,
+        450
+       ],
+       [
+        420,
+        450
+       ],
+       [
+        560,
+        620
+       ],
+       [
+        800,
+        360
+       ],
+       [
+        980,
+        600
+       ],
+       [
+        1100,
+        640
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha"
+     },
+     {
+      "pts": [
+       [
+        1100,
+        640
+       ],
+       [
+        1300,
+        380
+       ],
+       [
+        1550,
+        600
+       ],
+       [
+        1800,
+        380
+       ],
+       [
+        2000,
+        640
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        2000,
+        640
+       ],
+       [
+        2250,
+        380
+       ],
+       [
+        2500,
+        600
+       ],
+       [
+        2700,
+        400
+       ],
+       [
+        2700,
+        880
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        2700,
+        880
+       ],
+       [
+        2300,
+        900
+       ],
+       [
+        1500,
+        820
+       ],
+       [
+        900,
+        960
+       ],
+       [
+        400,
+        900
+       ],
+       [
+        400,
+        1270
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        400,
+        1270
+       ],
+       [
+        1000,
+        1290
+       ],
+       [
+        1600,
+        1360
+       ],
+       [
+        2200,
+        1280
+       ],
+       [
+        2675,
+        1330
+       ],
+       [
+        2675,
+        1560
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 99
+     },
+     {
+      "x": 2250,
+      "y": 960,
+      "rx": 260,
+      "ry": 120,
+      "color": "rojo",
+      "w": 7,
+      "k": "circulo",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "Cuando ya estás cansado",
+      "x": 2250,
+      "y": 780,
+      "color": "tinta",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "dt": 20
+     },
+     {
+      "t": "las albóndigas",
+      "x": 2300,
+      "y": 1170,
+      "tam": 64,
+      "a": "c",
+      "k": "nota",
+      "p": 2
+     },
+     {
+      "x": 1640,
+      "y": 860,
+      "w": 440,
+      "c": 0,
+      "fijo": true,
+      "k": "archivo",
+      "p": 1,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 1450,
+      "y": 850,
+      "z": 0.62
+     },
+     {
+      "p": 0,
+      "dt": 10,
+      "x": 2150,
+      "y": 930,
+      "z": 1.1,
+      "dur": 40
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 6371,
+   "fondoClip": [
+    {
+     "src": "shopping_mall_food_court_8.mp4",
+     "desde": 0.0,
+     "rate": 0.8,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e29_anim",
+   "f0": 6371,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Prensa gastronómica (Mashed, Chowhound) · Wikipedia",
+   "pasos": [
+    4,
+    94
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 500,
+      "y": 420,
+      "w": 660,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "+1.000 millones",
+      "x": 1400,
+      "y": 360,
+      "tam": 104,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra"
+     },
+     {
+      "t": "de albóndigas al año",
+      "x": 1400,
+      "y": 460,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "según la prensa gastronómica",
+      "x": 1400,
+      "y": 510,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "t": "Ventas de Ikea · 2019",
+      "x": 300,
+      "y": 820,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 300,
+      "y": 900,
+      "w": 1300,
+      "color": "tinta",
+      "h": 64,
+      "k": "barra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 300,
+      "y": 900,
+      "w": 65,
+      "color": "rojo",
+      "h": 64,
+      "k": "barra",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "t": "≈ 5 %: la comida",
+      "x": 380,
+      "y": 1000,
+      "tam": 58,
+      "a": "i",
+      "k": "nota",
+      "p": 1,
+      "dt": 30
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 640,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 6555,
+   "fondoClip": [
+    {
+     "src": "family_eating_restaurant_34.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e30_anim",
+   "f0": 6555,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "The Hustle, 2024 (testimonio de un exgerente)",
+   "pasos": [
+    4,
+    31,
+    100,
+    272,
+    318
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Las vende *a pérdida*?",
+      "x": 960,
+      "y": 180,
+      "tam": 90,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 14,
+      "k": "titulo"
+     },
+     {
+      "t": "Ikea no publica cuánto gana o pierde con la comida",
+      "x": 960,
+      "y": 320,
+      "color": "tinta",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "x": 520,
+      "y": 660,
+      "w": 720,
+      "c": 0,
+      "k": "archivo",
+      "p": 2
+     },
+     {
+      "t": "«El margen nunca fue *el objetivo*»",
+      "x": 1380,
+      "y": 560,
+      "tam": 62,
+      "a": "c",
+      "marca": 2,
+      "ancho": 860,
+      "dtMarca": 50,
+      "k": "titulo",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "un antiguo gerente de uno de sus restaurantes",
+      "x": 1380,
+      "y": 690,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "¿A coste?",
+      "x": 1380,
+      "y": 790,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 3
+     },
+     {
+      "t": "¿Perdiendo dinero?",
+      "x": 1380,
+      "y": 870,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "t": "es su testimonio · Ikea no lo comentó",
+      "x": 1380,
+      "y": 990,
+      "tam": 52,
+      "a": "c",
+      "k": "nota",
+      "p": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.02
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 6940,
+   "fondoClip": [
+    {
+     "src": "empty_restaurant_interior_40.mp4",
+     "desde": 0.0,
+     "rate": 0.495,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e31_anim",
+   "f0": 6940,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Estudio italiano de 2012, vía The Hustle",
+   "pasos": [
+    4,
+    129,
+    175,
+    241
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Un estudio italiano · 2012",
+      "x": 760,
+      "y": 180,
+      "tam": 70,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "sale": 2
+     },
+     {
+      "t": "700 clientes",
+      "x": 760,
+      "y": 260,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 8,
+      "sale": 2
+     },
+     {
+      "x": 1560,
+      "y": 420,
+      "w": 500,
+      "c": 0,
+      "k": "archivo",
+      "sale": 2
+     },
+     {
+      "t": "Gasto en muebles de quienes…",
+      "x": 300,
+      "y": 470,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "comían en el restaurante",
+      "x": 300,
+      "y": 550,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 300,
+      "y": 610,
+      "w": 760,
+      "color": "azul",
+      "h": 62,
+      "k": "barra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "no comían",
+      "x": 300,
+      "y": 710,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "x": 300,
+      "y": 770,
+      "w": 330,
+      "color": "tinta",
+      "h": 62,
+      "k": "barra",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "Más del doble",
+      "x": 1200,
+      "y": 610,
+      "color": "rojo",
+      "tam": 42,
+      "a": "i",
+      "k": "pildora",
+      "p": 1,
+      "dt": 26
+     },
+     {
+      "t": "Albóndiga",
+      "x": 460,
+      "y": 1040,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        640,
+        1040
+       ],
+       [
+        1060,
+        1040
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "Compra grande",
+      "x": 1300,
+      "y": 1040,
+      "color": "tinta",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        800,
+        990
+       ],
+       [
+        900,
+        1090
+       ]
+      ],
+      "color": "rojo",
+      "w": 9,
+      "dur": 8,
+      "k": "traza",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "pts": [
+       [
+        900,
+        990
+       ],
+       [
+        800,
+        1090
+       ]
+      ],
+      "color": "rojo",
+      "w": 9,
+      "dur": 8,
+      "k": "traza",
+      "p": 2,
+      "dt": 30
+     },
+     {
+      "t": "no está probado",
+      "x": 850,
+      "y": 940,
+      "tam": 50,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 34
+     },
+     {
+      "pts": [
+       [
+        1300,
+        1110
+       ],
+       [
+        1300,
+        1190
+       ],
+       [
+        460,
+        1190
+       ],
+       [
+        460,
+        1110
+       ]
+      ],
+      "color": "azul",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 3
+     },
+     {
+      "t": "¿o viene a comer quien ya venía a comprar mucho?",
+      "x": 880,
+      "y": 1255,
+      "tam": 46,
+      "a": "c",
+      "k": "nota",
+      "p": 3,
+      "dt": 16
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 830,
+      "z": 1.0,
+      "dur": 28
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 7267,
+   "fondoClip": [
+    {
+     "src": "delivery_truck_unloading_boxes_32.mp4",
+     "desde": 0.0,
+     "rate": 0.853,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e32_anim",
+   "f0": 7267,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 5",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "¿De quién *es Ikea*?",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "La respuesta es rara",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 7355,
+   "fondoClip": [
+    {
+     "src": "executives_meeting_boardroom_table_150.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e33_anim",
+   "f0": 7355,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ingka, «How we are organised»",
+   "pasos": [
+    4,
+    43,
+    112,
+    168
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Ikea no es *una sola empresa*",
+      "x": 960,
+      "y": 170,
+      "tam": 84,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 24,
+      "k": "titulo"
+     },
+     {
+      "t": "Inter Ikea · dueña de la marca y del concepto",
+      "x": 960,
+      "y": 330,
+      "color": "azul",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        960,
+        375
+       ],
+       [
+        960,
+        540
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "p": 2
+     },
+     {
+      "x": 240,
+      "y": 560,
+      "cols": 12,
+      "filas": 1,
+      "cw": 120,
+      "ch": 120,
+      "color": "tinta",
+      "w": 3,
+      "sobra": 0,
+      "k": "tabla",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "12 franquiciados",
+      "x": 960,
+      "y": 760,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "llevan las tiendas",
+      "x": 960,
+      "y": 830,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 18
+     },
+     {
+      "pts": [
+       [
+        243,
+        563
+       ],
+       [
+        357,
+        563
+       ],
+       [
+        357,
+        677
+       ],
+       [
+        243,
+        677
+       ]
+      ],
+      "color": "azul",
+      "op": 0.85,
+      "k": "mancha",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        420,
+        900
+       ],
+       [
+        310,
+        700
+       ]
+      ],
+      "color": "rojo",
+      "w": 4,
+      "dur": 18,
+      "k": "flecha",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "t": "Ingka · el más grande",
+      "x": 430,
+      "y": 950,
+      "color": "rojo",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "src": "g_grande",
+      "x": 1480,
+      "y": 1010,
+      "w": 480,
+      "k": "foto",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.02
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 7571
+  },
+  {
+   "id": "e34_anim",
+   "f0": 7571,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ingka · Inter Ikea, resultados del ejercicio 2025",
+   "pasos": [
+    4,
+    103,
+    133
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Inter Ikea · dueña de la marca y del concepto",
+      "x": 960,
+      "y": 330,
+      "color": "azul",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "sale": 2
+     },
+     {
+      "x": 240,
+      "y": 560,
+      "cols": 12,
+      "filas": 1,
+      "cw": 120,
+      "ch": 120,
+      "color": "tinta",
+      "w": 3,
+      "sobra": 0,
+      "k": "tabla",
+      "dt": 6,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        243,
+        563
+       ],
+       [
+        357,
+        563
+       ],
+       [
+        357,
+        677
+       ],
+       [
+        243,
+        677
+       ]
+      ],
+      "color": "azul",
+      "op": 0.85,
+      "k": "mancha",
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        300,
+        550
+       ],
+       [
+        729.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 10,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        420,
+        550
+       ],
+       [
+        771.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 12,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        540,
+        550
+       ],
+       [
+        813.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 14,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        660,
+        550
+       ],
+       [
+        855.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 16,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        780,
+        550
+       ],
+       [
+        897.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 18,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        900,
+        550
+       ],
+       [
+        939.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 20,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        1020,
+        550
+       ],
+       [
+        981.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 22,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        1140,
+        550
+       ],
+       [
+        1023.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 24,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        1260,
+        550
+       ],
+       [
+        1065.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 26,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        1380,
+        550
+       ],
+       [
+        1107.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 28,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        1500,
+        550
+       ],
+       [
+        1149.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 30,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        1620,
+        550
+       ],
+       [
+        1191.0,
+        385
+       ]
+      ],
+      "color": "rojo",
+      "w": 3,
+      "dur": 14,
+      "punta": 16,
+      "k": "flecha",
+      "dt": 32,
+      "sale": 2
+     },
+     {
+      "t": "3 %",
+      "x": 1850,
+      "y": 400,
+      "tam": 100,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 30
+     },
+     {
+      "t": "de sus ventas",
+      "x": 1850,
+      "y": 490,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 36
+     },
+     {
+      "t": "pase lo que pase",
+      "x": 1850,
+      "y": 590,
+      "tam": 58,
+      "a": "c",
+      "k": "nota",
+      "p": 1
+     },
+     {
+      "t": "Cánones cobrados por Inter Ikea",
+      "x": 2650,
+      "y": 300,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "ejercicio 2025",
+      "x": 2650,
+      "y": 350,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "1.320 M€",
+      "x": 2650,
+      "y": 480,
+      "tam": 170,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "x": 2650,
+      "y": 810,
+      "w": 640,
+      "c": 0,
+      "k": "archivo",
+      "p": 2,
+      "dt": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 1150,
+      "y": 520,
+      "z": 0.96
+     },
+     {
+      "p": 2,
+      "x": 2400,
+      "y": 580,
+      "z": 1.0,
+      "dur": 34
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 7862,
+   "fondoClip": [
+    {
+     "src": "euro_50_banknotes_fan_348.mp4",
+     "desde": 0.0,
+     "rate": 0.771,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e35_anim",
+   "f0": 7862,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ingka, Annual Summary FY25",
+   "pasos": [
+    4,
+    31,
+    159,
+    260
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Y de quién es *Ingka*?",
+      "x": 860,
+      "y": 170,
+      "tam": 84,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 16,
+      "k": "titulo",
+      "sale": 2
+     },
+     {
+      "x": 1620,
+      "y": 360,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        860,
+        250
+       ],
+       [
+        860,
+        360
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "t": "Una fundación neerlandesa",
+      "x": 860,
+      "y": 420,
+      "color": "tinta",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "sin propietarios ni beneficiarios · según la empresa",
+      "x": 860,
+      "y": 500,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "El beneficio solo puede ir a dos sitios",
+      "x": 960,
+      "y": 660,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "x": 260,
+      "y": 780,
+      "w": 1190,
+      "color": "azul",
+      "h": 90,
+      "k": "barra",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "85 %",
+      "x": 855,
+      "y": 900,
+      "tam": 80,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "t": "se reinvierte",
+      "x": 855,
+      "y": 970,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "x": 1452,
+      "y": 780,
+      "w": 210,
+      "color": "ama",
+      "h": 90,
+      "k": "barra",
+      "p": 3
+     },
+     {
+      "t": "15 %",
+      "x": 1557,
+      "y": 900,
+      "tam": 80,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "t": "dividendo · fines benéficos",
+      "x": 1557,
+      "y": 970,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 470,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 640,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 8240,
+   "fondoClip": [
+    {
+     "src": "hands_signing_documents_pen_80.mp4",
+     "desde": 0.0,
+     "rate": 0.742,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e36_anim",
+   "f0": 8240,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "ejemplo nuestro con el canon del 3 %",
+   "pasos": [
+    4,
+    45,
+    127
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        260,
+        230
+       ],
+       [
+        560,
+        230
+       ],
+       [
+        560,
+        700
+       ],
+       [
+        260,
+        700
+       ],
+       [
+        260,
+        230
+       ]
+      ],
+      "color": "tinta",
+      "w": 6,
+      "dur": 22,
+      "k": "traza",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        260,
+        347.5
+       ],
+       [
+        560,
+        347.5
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 10,
+      "k": "traza",
+      "dt": 17
+     },
+     {
+      "pts": [
+       [
+        260,
+        465.0
+       ],
+       [
+        560,
+        465.0
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 10,
+      "k": "traza",
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        260,
+        582.5
+       ],
+       [
+        560,
+        582.5
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 10,
+      "k": "traza",
+      "dt": 23
+     },
+     {
+      "t": "Compras una estantería",
+      "x": 410,
+      "y": 770,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "src": "g_bolsa",
+      "x": 680,
+      "y": 700,
+      "w": 150,
+      "k": "foto",
+      "dt": 16
+     },
+     {
+      "t": "Lo que pagas",
+      "x": 800,
+      "y": 380,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "x": 800,
+      "y": 450,
+      "w": 900,
+      "color": "tinta",
+      "h": 80,
+      "k": "barra",
+      "dt": 10
+     },
+     {
+      "x": 1673,
+      "y": 450,
+      "w": 27,
+      "color": "rojo",
+      "h": 80,
+      "k": "barra",
+      "p": 1
+     },
+     {
+      "x": 1686,
+      "y": 450,
+      "rx": 60,
+      "ry": 70,
+      "color": "rojo",
+      "k": "circulo",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        1686,
+        520
+       ],
+       [
+        1600,
+        640
+       ]
+      ],
+      "color": "rojo",
+      "w": 4,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "t": "3 % · a la dueña de la marca",
+      "x": 1400,
+      "y": 700,
+      "color": "rojo",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "t": "aunque la tienda sea de otra",
+      "x": 1300,
+      "y": 850,
+      "tam": 62,
+      "a": "c",
+      "k": "nota",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1060,
+      "y": 560,
+      "z": 1.04,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 8407
+  },
+  {
+   "id": "e37_anim",
+   "f0": 8407,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ikea, newsroom FY25 · Irish Times, 06-11-2026",
+   "pasos": [
+    4,
+    34,
+    234,
+    324,
+    356
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_globo",
+      "x": 360,
+      "y": 980,
+      "w": 380,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "t": "Todas las tiendas Ikea del mundo",
+      "x": 1180,
+      "y": 220,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 6
+     },
+     {
+      "t": "Ventas · ejercicio que acaba en agosto",
+      "x": 1180,
+      "y": 290,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "t": "2025",
+      "x": 700,
+      "y": 400,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 700,
+      "y": 460,
+      "w": 820,
+      "valor": "44.600 M€",
+      "color": "azul",
+      "h": 56,
+      "k": "barra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "2026",
+      "x": 700,
+      "y": 560,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "x": 700,
+      "y": 620,
+      "w": 805,
+      "valor": "43.800 M€",
+      "color": "tinta",
+      "h": 56,
+      "k": "barra",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "−2 %",
+      "x": 1180,
+      "y": 810,
+      "tam": 150,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 3
+     },
+     {
+      "t": "Tercer año seguido de caída",
+      "x": 1180,
+      "y": 950,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 1000,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 8807
+  },
+  {
+   "id": "e38_anim",
+   "f0": 8807,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Placera/Finwire, 17-11-2026",
+   "pasos": [
+    4,
+    31,
+    157,
+    217,
+    318
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "La *paradoja*",
+      "x": 960,
+      "y": 170,
+      "tam": 104,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 14,
+      "k": "titulo",
+      "sale": 4
+     },
+     {
+      "t": "Beneficio de Ingka · ejercicio 2026",
+      "x": 560,
+      "y": 340,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "sale": 4
+     },
+     {
+      "t": "1.942 M€",
+      "x": 560,
+      "y": 470,
+      "tam": 150,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "+37,6 %",
+      "x": 560,
+      "y": 610,
+      "color": "azul",
+      "tam": 50,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "src": "g_tienda",
+      "x": 1420,
+      "y": 760,
+      "w": 400,
+      "k": "foto",
+      "p": 3
+     },
+     {
+      "t": "Venta de inmuebles",
+      "x": 1420,
+      "y": 830,
+      "color": "tinta",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "según la prensa económica sueca",
+      "x": 1420,
+      "y": 900,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        560,
+        1060
+       ],
+       [
+        1160,
+        1260
+       ]
+      ],
+      "color": "rojo",
+      "w": 8,
+      "dur": 20,
+      "k": "flecha",
+      "p": 4
+     },
+     {
+      "t": "Ventas",
+      "x": 1200,
+      "y": 1270,
+      "tam": 56,
+      "a": "i",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 4,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        560,
+        1260
+       ],
+       [
+        1160,
+        1060
+       ]
+      ],
+      "color": "azul",
+      "w": 8,
+      "dur": 20,
+      "k": "flecha",
+      "p": 4,
+      "dt": 8
+     },
+     {
+      "t": "Beneficio",
+      "x": 1200,
+      "y": 1050,
+      "tam": 56,
+      "a": "i",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 4,
+      "dt": 24
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 4,
+      "x": 960,
+      "y": 820,
+      "z": 1.0,
+      "dur": 28
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 9197
+  },
+  {
+   "id": "e39_anim",
+   "f0": 9197,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "The Objective, 29-04-2026 · L'Express Franchise, 09-07-2026",
+   "pasos": [
+    4,
+    111,
+    192
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 50,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "dt": 30
+     },
+     {
+      "x": 1348,
+      "y": 365,
+      "r": 14,
+      "color": "rojo",
+      "k": "punto",
+      "dt": 20
+     },
+     {
+      "t": "Badalona · 1996",
+      "x": 1308,
+      "y": 305,
+      "tam": 50,
+      "a": "d",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 26
+     },
+     {
+      "t": "Ikea en España",
+      "x": 1800,
+      "y": 470,
+      "tam": 70,
+      "a": "d",
+      "color": "tinta",
+      "fijo": true,
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "Una treintena de tiendas",
+      "x": 1800,
+      "y": 650,
+      "color": "azul",
+      "tam": 40,
+      "a": "d",
+      "fijo": true,
+      "k": "pildora",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "Unos 80 puntos de contacto",
+      "x": 1800,
+      "y": 740,
+      "color": "azul",
+      "tam": 40,
+      "a": "d",
+      "fijo": true,
+      "k": "pildora",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "t": "+15 tiendas compactas hasta 2030",
+      "x": 1800,
+      "y": 830,
+      "color": "rojo",
+      "tam": 40,
+      "a": "d",
+      "fijo": true,
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "src": "g_grande",
+      "x": 1700,
+      "y": 1050,
+      "w": 340,
+      "fijo": true,
+      "k": "foto",
+      "p": 1,
+      "dt": 24
+     }
+    ],
+    "cam": [
+     {
+      "x": 1150,
+      "y": 420,
+      "z": 1.6
+     },
+     {
+      "p": 1,
+      "x": 1300,
+      "y": 600,
+      "z": 0.7,
+      "dur": 34
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 9475
+  },
+  {
+   "id": "e40_anim",
+   "f0": 9475,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Forbes España, 16-10-2025 · L'Express Franchise, 16-02-2026",
+   "pasos": [
+    4,
+    112,
+    163,
+    224
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "España · ejercicio 2025",
+      "x": 780,
+      "y": 170,
+      "tam": 62,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "x": 260,
+      "y": 240,
+      "cols": 2,
+      "filas": 4,
+      "cw": 520,
+      "ch": 160,
+      "color": "tinta",
+      "w": 3,
+      "k": "tabla",
+      "dt": 4
+     },
+     {
+      "t": "Ventas",
+      "x": 300,
+      "y": 320,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "1.986 M€",
+      "x": 1040,
+      "y": 320,
+      "tam": 90,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "dt": 12
+     },
+     {
+      "t": "Productos vendidos",
+      "x": 300,
+      "y": 480,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "164 millones",
+      "x": 1040,
+      "y": 480,
+      "tam": 76,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 1,
+      "dt": 2
+     },
+     {
+      "t": "Visitas a sus tiendas",
+      "x": 300,
+      "y": 640,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "t": "≈ 50 millones",
+      "x": 1040,
+      "y": 640,
+      "tam": 76,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 2,
+      "dt": 2
+     },
+     {
+      "t": "Beneficio",
+      "x": 300,
+      "y": 800,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 3
+     },
+     {
+      "t": "164 M€",
+      "x": 960,
+      "y": 800,
+      "tam": 76,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 3,
+      "dt": 2
+     },
+     {
+      "t": "+22,4 %",
+      "x": 1210,
+      "y": 800,
+      "color": "rojo",
+      "tam": 34,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 14
+     },
+     {
+      "t": "según un portal especializado en franquicias",
+      "x": 780,
+      "y": 960,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 20
+     },
+     {
+      "x": 1620,
+      "y": 560,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 9862,
+   "fondoClip": [
+    {
+     "src": "shopping_carts_supermarket_floor_shoppers_85.mp4",
+     "desde": 0.0,
+     "rate": 0.726,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e41_anim",
+   "f0": 9862,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 6",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "La cuenta *de verdad*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "¿Cómo puede salir más caro?",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 9968,
+   "fondoClip": [
+    {
+     "src": "hands_using_calculator_invoices_144.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e42_anim",
+   "f0": 9968,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ikea España, entregas (consultado el 01-12-2026)",
+   "pasos": [
+    4,
+    95,
+    247
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "1",
+      "x": 200,
+      "y": 190,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "x": 200,
+      "y": 192,
+      "rx": 68.2,
+      "ry": 68.2,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "dt": 6
+     },
+     {
+      "t": "El transporte",
+      "x": 310,
+      "y": 190,
+      "tam": 76,
+      "a": "i",
+      "k": "titulo",
+      "dt": 6
+     },
+     {
+      "t": "La etiqueta no incluye ni transporte ni montaje",
+      "x": 310,
+      "y": 280,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "src": "g_furgo",
+      "x": 600,
+      "y": 640,
+      "w": 620,
+      "k": "foto",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        260,
+        760
+       ],
+       [
+        1000,
+        760
+       ]
+      ],
+      "color": "rojo",
+      "w": 6,
+      "dur": 18,
+      "k": "traza",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "x": 260,
+      "y": 760,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "x": 1000,
+      "y": 760,
+      "r": 14,
+      "color": "rojo",
+      "k": "punto",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "t": "29,90 €",
+      "x": 260,
+      "y": 850,
+      "tam": 72,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "109 €",
+      "x": 1000,
+      "y": 850,
+      "tam": 72,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "t": "envío de un pedido voluminoso en España",
+      "x": 630,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "pts": [
+       [
+        1160,
+        330
+       ],
+       [
+        1880,
+        330
+       ],
+       [
+        1880,
+        682
+       ],
+       [
+        1835.0,
+        696
+       ],
+       [
+        1790.0,
+        682
+       ],
+       [
+        1745.0,
+        696
+       ],
+       [
+        1700.0,
+        682
+       ],
+       [
+        1655.0,
+        696
+       ],
+       [
+        1610.0,
+        682
+       ],
+       [
+        1565.0,
+        696
+       ],
+       [
+        1520.0,
+        682
+       ],
+       [
+        1475.0,
+        696
+       ],
+       [
+        1430.0,
+        682
+       ],
+       [
+        1385.0,
+        696
+       ],
+       [
+        1340.0,
+        682
+       ],
+       [
+        1295.0,
+        696
+       ],
+       [
+        1250.0,
+        682
+       ],
+       [
+        1205.0,
+        696
+       ],
+       [
+        1160.0,
+        682
+       ],
+       [
+        1160,
+        682
+       ]
+      ],
+      "color": "#FBFBF8",
+      "k": "mancha",
+      "p": 2
+     },
+     {
+      "t": "La cuenta",
+      "x": 1520.0,
+      "y": 392,
+      "tam": 46,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        1190,
+        442
+       ],
+       [
+        1850,
+        442
+       ]
+      ],
+      "color": "tinta",
+      "w": 2,
+      "dur": 12,
+      "k": "traza",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "Armario o cama",
+      "x": 1196,
+      "y": 490.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "400–600 €",
+      "x": 1844,
+      "y": 490.0,
+      "tam": 44,
+      "a": "d",
+      "color": 0,
+      "k": "rotulo",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        1190,
+        538.0
+       ],
+       [
+        1850,
+        538.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "Envío estándar",
+      "x": 1196,
+      "y": 586.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "t": "59,90 €",
+      "x": 1844,
+      "y": 586.0,
+      "tam": 44,
+      "a": "d",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        1190,
+        634.0
+       ],
+       [
+        1850,
+        634.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "p": 2,
+      "dt": 22
+     },
+     {
+      "src": "g_cama",
+      "x": 1500,
+      "y": 960,
+      "w": 520,
+      "k": "foto",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 10365
+  },
+  {
+   "id": "e43_anim",
+   "f0": 10365,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ikea España, servicio de montaje",
+   "pasos": [
+    4,
+    30,
+    179
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "2",
+      "x": 200,
+      "y": 190,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "x": 200,
+      "y": 192,
+      "rx": 68.2,
+      "ry": 68.2,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "dt": 6
+     },
+     {
+      "t": "El montaje",
+      "x": 310,
+      "y": 190,
+      "tam": 76,
+      "a": "i",
+      "k": "titulo",
+      "dt": 6
+     },
+     {
+      "src": "g_taladro",
+      "x": 500,
+      "y": 820,
+      "w": 380,
+      "k": "foto",
+      "p": 1
+     },
+     {
+      "t": "TaskRabbit · una plataforma de su grupo",
+      "x": 1260,
+      "y": 380,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "x": 940,
+      "y": 540,
+      "cols": 1,
+      "filas": 2,
+      "cw": 640,
+      "ch": 110,
+      "color": "tinta",
+      "w": 3,
+      "sobra": 0,
+      "k": "tabla",
+      "p": 2
+     },
+     {
+      "t": "Web española · tu carrito",
+      "x": 1260,
+      "y": 595,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "Montaje",
+      "x": 980,
+      "y": 705,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "¿? €",
+      "x": 1540,
+      "y": 705,
+      "tam": 56,
+      "a": "d",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "la tarifa solo sale al añadirlo al carrito",
+      "x": 1260,
+      "y": 860,
+      "tam": 50,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 22
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 10645
+  },
+  {
+   "id": "e44_anim",
+   "f0": 10645,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ikea Portugal · OCU Reclamar, 2021",
+   "pasos": [
+    4,
+    81
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Lo que cuesta que te lo monten",
+      "x": 760,
+      "y": 250,
+      "tam": 26,
+      "a": "c",
+      "k": "texto"
+     },
+     {
+      "x": 1560,
+      "y": 330,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "p": 1
+     },
+     {
+      "t": "Portugal · tarifa de Ikea, desde",
+      "x": 300,
+      "y": 400,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "dt": 6
+     },
+     {
+      "x": 300,
+      "y": 470,
+      "w": 200,
+      "valor": "19 €",
+      "color": "azul",
+      "h": 64,
+      "k": "barra",
+      "dt": 10
+     },
+     {
+      "t": "Un cliente se queja en la web de la OCU",
+      "x": 300,
+      "y": 610,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 300,
+      "y": 680,
+      "w": 1000,
+      "valor": "95 €",
+      "color": "rojo",
+      "h": 64,
+      "k": "barra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "un caso, no una tarifa",
+      "x": 1000,
+      "y": 820,
+      "tam": 56,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "dt": 30
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.04
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 10835,
+   "fondoClip": [
+    {
+     "src": "hands_typing_keyboard_white_107.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e45_anim",
+   "f0": 10835,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "estimación nuestra con las tarifas de envío de Ikea",
+   "pasos": [
+    4,
+    106
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        260,
+        150
+       ],
+       [
+        1020,
+        150
+       ],
+       [
+        1020,
+        718
+       ],
+       [
+        972.5,
+        732
+       ],
+       [
+        925.0,
+        718
+       ],
+       [
+        877.5,
+        732
+       ],
+       [
+        830.0,
+        718
+       ],
+       [
+        782.5,
+        732
+       ],
+       [
+        735.0,
+        718
+       ],
+       [
+        687.5,
+        732
+       ],
+       [
+        640.0,
+        718
+       ],
+       [
+        592.5,
+        732
+       ],
+       [
+        545.0,
+        718
+       ],
+       [
+        497.5,
+        732
+       ],
+       [
+        450.0,
+        718
+       ],
+       [
+        402.5,
+        732
+       ],
+       [
+        355.0,
+        718
+       ],
+       [
+        307.5,
+        732
+       ],
+       [
+        260.0,
+        718
+       ],
+       [
+        260,
+        718
+       ]
+      ],
+      "color": "#FBFBF8",
+      "k": "mancha"
+     },
+     {
+      "t": "La cuenta",
+      "x": 640.0,
+      "y": 212,
+      "tam": 46,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        290,
+        262
+       ],
+       [
+        990,
+        262
+       ]
+      ],
+      "color": "tinta",
+      "w": 2,
+      "dur": 12,
+      "k": "traza",
+      "dt": 8
+     },
+     {
+      "t": "Mueble barato",
+      "x": 296,
+      "y": 310.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "t": "100 %",
+      "x": 984,
+      "y": 310.0,
+      "tam": 52,
+      "a": "d",
+      "color": 0,
+      "k": "rotulo",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        290,
+        358.0
+       ],
+       [
+        990,
+        358.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "dt": 14
+     },
+     {
+      "t": "+ Envío",
+      "x": 296,
+      "y": 406.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "t": "+",
+      "x": 984,
+      "y": 406.0,
+      "tam": 52,
+      "a": "d",
+      "color": 0,
+      "k": "rotulo",
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        290,
+        454.0
+       ],
+       [
+        990,
+        454.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "dt": 22
+     },
+     {
+      "t": "+ Montaje",
+      "x": 296,
+      "y": 502.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 24
+     },
+     {
+      "t": "+",
+      "x": 984,
+      "y": 502.0,
+      "tam": 52,
+      "a": "d",
+      "color": 0,
+      "k": "rotulo",
+      "dt": 28
+     },
+     {
+      "pts": [
+       [
+        290,
+        550.0
+       ],
+       [
+        990,
+        550.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "dt": 30
+     },
+     {
+      "pts": [
+       [
+        290,
+        570
+       ],
+       [
+        990,
+        570
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 10,
+      "k": "traza",
+      "dt": 34
+     },
+     {
+      "t": "Puede subir",
+      "x": 296,
+      "y": 620,
+      "tam": 30,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 38
+     },
+     {
+      "t": "+20–30 %",
+      "x": 984,
+      "y": 620,
+      "tam": 60,
+      "a": "d",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 42
+     },
+     {
+      "t": "Estimación nuestra",
+      "x": 1450,
+      "y": 330,
+      "color": "tinta",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "depende mucho del producto",
+      "x": 1450,
+      "y": 450,
+      "tam": 56,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "x": 1450,
+      "y": 750,
+      "w": 560,
+      "c": 0,
+      "k": "archivo",
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 520,
+      "z": 1.04,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 11068,
+   "fondoClip": [
+    {
+     "src": "hands_laptop_papers_calculator_charts_144.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e46_anim",
+   "f0": 11068,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Genbeta, 27-07-2021",
+   "pasos": [
+    4,
+    30,
+    195,
+    284
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "3",
+      "x": 200,
+      "y": 190,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "x": 200,
+      "y": 192,
+      "rx": 68.2,
+      "ry": 68.2,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "dt": 6
+     },
+     {
+      "t": "Tu tiempo",
+      "x": 310,
+      "y": 190,
+      "tam": 76,
+      "a": "i",
+      "k": "titulo",
+      "dt": 6
+     },
+     {
+      "src": "g_reloj",
+      "x": 480,
+      "y": 880,
+      "w": 330,
+      "k": "foto",
+      "dt": 8
+     },
+     {
+      "t": "19,70 €",
+      "x": 1250,
+      "y": 420,
+      "tam": 170,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "la hora · montadores de TaskRabbit en España, 2021",
+      "x": 1250,
+      "y": 540,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "Cada hora con la llave Allen vale *casi 20 €*",
+      "x": 1250,
+      "y": 720,
+      "tam": 62,
+      "a": "c",
+      "marca": 2,
+      "ancho": 1000,
+      "dtMarca": 40,
+      "k": "titulo",
+      "p": 2
+     },
+     {
+      "t": "y nadie te la paga",
+      "x": 1250,
+      "y": 900,
+      "tam": 64,
+      "a": "c",
+      "k": "nota",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 600,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 11381
+  },
+  {
+   "id": "e47_anim",
+   "f0": 11381,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Alan Penn (estimación, prensa de 2011)",
+   "pasos": [
+    4,
+    33,
+    51,
+    74
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        200,
+        200
+       ],
+       [
+        2900,
+        200
+       ],
+       [
+        2900,
+        1500
+       ],
+       [
+        200,
+        1500
+       ]
+      ],
+      "color": "#CDD3DA",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        200,
+        380
+       ],
+       [
+        200,
+        200
+       ],
+       [
+        2900,
+        200
+       ],
+       [
+        2900,
+        1500
+       ],
+       [
+        2820,
+        1500
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        2530,
+        1500
+       ],
+       [
+        200,
+        1500
+       ],
+       [
+        200,
+        520
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 2
+     },
+     {
+      "pts": [
+       [
+        200,
+        700
+       ],
+       [
+        2500,
+        700
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        600,
+        1100
+       ],
+       [
+        2900,
+        1100
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1100,
+        200
+       ],
+       [
+        1100,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        2000,
+        200
+       ],
+       [
+        2000,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 20,
+      "k": "traza",
+      "dt": 10
+     },
+     {
+      "t": "Salones",
+      "x": 650,
+      "y": 270,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "Cocinas",
+      "x": 1550,
+      "y": 270,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "Dormitorios",
+      "x": 2450,
+      "y": 270,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "Restaurante",
+      "x": 2250,
+      "y": 1010,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "Almacén",
+      "x": 1450,
+      "y": 1440,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "Cajas",
+      "x": 2675,
+      "y": 1590,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        40,
+        450
+       ],
+       [
+        420,
+        450
+       ],
+       [
+        560,
+        620
+       ],
+       [
+        800,
+        360
+       ],
+       [
+        980,
+        600
+       ],
+       [
+        1100,
+        640
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        1100,
+        640
+       ],
+       [
+        1300,
+        380
+       ],
+       [
+        1550,
+        600
+       ],
+       [
+        1800,
+        380
+       ],
+       [
+        2000,
+        640
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        2000,
+        640
+       ],
+       [
+        2250,
+        380
+       ],
+       [
+        2500,
+        600
+       ],
+       [
+        2700,
+        400
+       ],
+       [
+        2700,
+        880
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        2700,
+        880
+       ],
+       [
+        2300,
+        900
+       ],
+       [
+        1500,
+        820
+       ],
+       [
+        900,
+        960
+       ],
+       [
+        400,
+        900
+       ],
+       [
+        400,
+        1270
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "pts": [
+       [
+        400,
+        1270
+       ],
+       [
+        1000,
+        1290
+       ],
+       [
+        1600,
+        1360
+       ],
+       [
+        2200,
+        1280
+       ],
+       [
+        2675,
+        1330
+       ],
+       [
+        2675,
+        1560
+       ]
+      ],
+      "color": "ama",
+      "w": 9,
+      "dur": 22,
+      "punta": 34,
+      "k": "flecha",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "x": 2250,
+      "y": 960,
+      "rx": 260,
+      "ry": 120,
+      "color": "rojo",
+      "w": 7,
+      "k": "circulo",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "4 · El paseo",
+      "x": 120,
+      "y": 105,
+      "tam": 70,
+      "a": "i",
+      "color": "tinta",
+      "fijo": true,
+      "k": "rotulo"
+     },
+     {
+      "t": "≈ 60 % no venías a comprarlo",
+      "x": 660,
+      "y": 105,
+      "color": "rojo",
+      "tam": 40,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 3
+     },
+     {
+      "x": 1640,
+      "y": 860,
+      "w": 440,
+      "c": 0,
+      "fijo": true,
+      "k": "archivo",
+      "p": 3,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 1450,
+      "y": 760,
+      "z": 0.58
+     },
+     {
+      "p": 2,
+      "x": 1500,
+      "y": 780,
+      "z": 0.6,
+      "dur": 40
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 11570,
+   "fondoClip": [
+    {
+     "src": "people_walking_shopping_bags_d20.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e48_anim",
+   "f0": 11570,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    55,
+    129,
+    189
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Para ser justos: *la otra cara*",
+      "x": 960,
+      "y": 170,
+      "tam": 80,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 36,
+      "k": "titulo"
+     },
+     {
+      "src": "g_balanza",
+      "x": 960,
+      "y": 760,
+      "w": 520,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "t": "0 €",
+      "x": 380,
+      "y": 450,
+      "tam": 150,
+      "a": "c",
+      "color": "azul",
+      "fija": true,
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "de extra si recoges y montas tú",
+      "x": 380,
+      "y": 560,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "La caja plana sí *abarata* el mueble",
+      "x": 1540,
+      "y": 470,
+      "tam": 54,
+      "a": "c",
+      "marca": 2,
+      "ancho": 600,
+      "dtMarca": 24,
+      "k": "titulo",
+      "p": 2
+     },
+     {
+      "t": "Ningún estudio público compara Ikea con un mueble ya montado *de otra tienda*",
+      "x": 960,
+      "y": 920,
+      "tam": 52,
+      "a": "c",
+      "marca": 3,
+      "ancho": 1500,
+      "dtMarca": 50,
+      "k": "titulo",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 11874
+  },
+  {
+   "id": "e49_anim",
+   "f0": 11874,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "L'Express Franchise, 01-09-2026 · Irish Times",
+   "pasos": [
+    4,
+    95,
+    308
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Desde 2024, bajando precios",
+      "x": 960,
+      "y": 180,
+      "tam": 72,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "titular": "Ikea pone *53,4 millones* para rebajar 397 productos en España",
+      "x": 820,
+      "y": 480,
+      "w": 1060,
+      "marca": 1,
+      "tam": 58,
+      "dtMarca": 40,
+      "rot": -1,
+      "cabecera": "Problemas Millonarios · Hemeroteca",
+      "fecha": "sept. 2026",
+      "fuente": "L'Express Franchise, 01-09-2026",
+      "lineas": 2,
+      "k": "recorte",
+      "p": 1
+     },
+     {
+      "t": "−21 % de media",
+      "x": 1620,
+      "y": 330,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 60
+     },
+     {
+      "x": 1620,
+      "y": 600,
+      "w": 460,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "Dinero para bajar precios",
+      "x": 300,
+      "y": 860,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "x": 300,
+      "y": 930,
+      "w": 40,
+      "valor": "53,4 M€ · España",
+      "color": "rojo",
+      "h": 60,
+      "k": "barra",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "x": 300,
+      "y": 1050,
+      "w": 900,
+      "valor": "1.200 M€ · Europa",
+      "color": "azul",
+      "h": 60,
+      "k": "barra",
+      "p": 2,
+      "dt": 12
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 760,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 12235,
+   "fondoClip": [
+    {
+     "src": "euro_coin_spinning_white_140.mp4",
+     "desde": 0.0,
+     "rate": 0.536,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e50_anim",
+   "f0": 12235,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Irish Times, 06-11-2026 · Ingka, Annual Summary FY25",
+   "pasos": [
+    4,
+    158,
+    264
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 560,
+      "y": 400,
+      "w": 760,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "«Ser más asequible no es *cosa de un año*»",
+      "x": 1440,
+      "y": 330,
+      "tam": 62,
+      "a": "c",
+      "marca": 0,
+      "ancho": 820,
+      "dtMarca": 60,
+      "k": "titulo"
+     },
+     {
+      "t": "Jakub Jankowski",
+      "x": 1440,
+      "y": 480,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "t": "consejero delegado de Inter Ikea",
+      "x": 1440,
+      "y": 525,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 18
+     },
+     {
+      "t": "Ingka · ejercicio 2025",
+      "x": 960,
+      "y": 720,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "Unidades vendidas: +1,6 %",
+      "x": 620,
+      "y": 830,
+      "color": "azul",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "Ingresos: −0,9 %",
+      "x": 1330,
+      "y": 830,
+      "color": "rojo",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "Vende *más por menos*",
+      "x": 960,
+      "y": 1000,
+      "tam": 90,
+      "a": "c",
+      "marca": 2,
+      "dtMarca": 10,
+      "k": "titulo",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 640,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 12528,
+   "fondoClip": [
+    {
+     "src": "people_discussing_plans_table_office_205.mp4",
+     "desde": 0.0,
+     "rate": 0.947,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e51_anim",
+   "f0": 12528,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Furniture World · Norton, Mochon y Ariely, 2012",
+   "pasos": [
+    4,
+    82,
+    147,
+    224
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Por qué te hace *montar*?",
+      "x": 960,
+      "y": 190,
+      "tam": 92,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 20,
+      "k": "titulo"
+     },
+     {
+      "t": "1",
+      "x": 380,
+      "y": 360,
+      "tam": 80,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "x": 380,
+      "y": 362,
+      "rx": 49.6,
+      "ry": 49.6,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "src": "g_camion",
+      "x": 380,
+      "y": 590,
+      "w": 400,
+      "k": "foto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "−70 %",
+      "x": 380,
+      "y": 700,
+      "tam": 90,
+      "a": "c",
+      "color": "azul",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "no transporta aire",
+      "x": 380,
+      "y": 790,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "2",
+      "x": 960,
+      "y": 360,
+      "tam": 80,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "x": 960,
+      "y": 362,
+      "rx": 49.6,
+      "ry": 49.6,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "0 €",
+      "x": 960,
+      "y": 560,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "el último tramo eres tú",
+      "x": 960,
+      "y": 680,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "3",
+      "x": 1540,
+      "y": 360,
+      "tam": 80,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "x": 1540,
+      "y": 362,
+      "rx": 49.6,
+      "ry": 49.6,
+      "color": "tinta",
+      "w": 4,
+      "dur": 14,
+      "k": "circulo",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "+63 %",
+      "x": 1540,
+      "y": 560,
+      "tam": 130,
+      "a": "c",
+      "color": "azul",
+      "fija": true,
+      "k": "cifra",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "terminado, te gusta más",
+      "x": 1540,
+      "y": 680,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 12
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.06
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 540,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 12821
+  },
+  {
+   "id": "e52_anim",
+   "f0": 12821,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ikea España, entregas · Genbeta, 2021",
+   "pasos": [
+    4,
+    92,
+    164,
+    176,
+    190,
+    204
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Y por qué puede salir *más caro*?",
+      "x": 520,
+      "y": 260,
+      "tam": 72,
+      "a": "c",
+      "marca": 0,
+      "ancho": 760,
+      "dtMarca": 40,
+      "k": "titulo"
+     },
+     {
+      "t": "No porque el mueble sea caro",
+      "x": 520,
+      "y": 420,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 20
+     },
+     {
+      "src": "g_tique",
+      "x": 480,
+      "y": 1010,
+      "w": 400,
+      "k": "foto",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        1060,
+        90
+       ],
+       [
+        1820,
+        90
+       ],
+       [
+        1820,
+        870
+       ],
+       [
+        1772.5,
+        884
+       ],
+       [
+        1725.0,
+        870
+       ],
+       [
+        1677.5,
+        884
+       ],
+       [
+        1630.0,
+        870
+       ],
+       [
+        1582.5,
+        884
+       ],
+       [
+        1535.0,
+        870
+       ],
+       [
+        1487.5,
+        884
+       ],
+       [
+        1440.0,
+        870
+       ],
+       [
+        1392.5,
+        884
+       ],
+       [
+        1345.0,
+        870
+       ],
+       [
+        1297.5,
+        884
+       ],
+       [
+        1250.0,
+        870
+       ],
+       [
+        1202.5,
+        884
+       ],
+       [
+        1155.0,
+        870
+       ],
+       [
+        1107.5,
+        884
+       ],
+       [
+        1060.0,
+        870
+       ],
+       [
+        1060,
+        870
+       ]
+      ],
+      "color": "#FBFBF8",
+      "k": "mancha",
+      "p": 1
+     },
+     {
+      "t": "La cuenta",
+      "x": 1440.0,
+      "y": 152,
+      "tam": 46,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        1090,
+        202
+       ],
+       [
+        1790,
+        202
+       ]
+      ],
+      "color": "tinta",
+      "w": 2,
+      "dur": 12,
+      "k": "traza",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "La etiqueta",
+      "x": 1096,
+      "y": 252.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "400 €",
+      "x": 1784,
+      "y": 252.0,
+      "tam": 52,
+      "a": "d",
+      "color": 0,
+      "k": "rotulo",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        1090,
+        302.0
+       ],
+       [
+        1790,
+        302.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "El envío",
+      "x": 1096,
+      "y": 352.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "t": "59,90 €",
+      "x": 1784,
+      "y": 352.0,
+      "tam": 52,
+      "a": "d",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        1090,
+        402.0
+       ],
+       [
+        1790,
+        402.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "El montaje",
+      "x": 1096,
+      "y": 452.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 3
+     },
+     {
+      "t": "¿?",
+      "x": 1784,
+      "y": 452.0,
+      "tam": 52,
+      "a": "d",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        1090,
+        502.0
+       ],
+       [
+        1790,
+        502.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "Tu domingo",
+      "x": 1096,
+      "y": 552.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 4
+     },
+     {
+      "t": "≈ 20 €/h",
+      "x": 1784,
+      "y": 552.0,
+      "tam": 52,
+      "a": "d",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 4,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        1090,
+        602.0
+       ],
+       [
+        1790,
+        602.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "p": 4,
+      "dt": 6
+     },
+     {
+      "t": "Lo que metiste en el carro",
+      "x": 1096,
+      "y": 652.0,
+      "tam": 28,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 5
+     },
+     {
+      "t": "¿?",
+      "x": 1784,
+      "y": 652.0,
+      "tam": 52,
+      "a": "d",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 5,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        1090,
+        702.0
+       ],
+       [
+        1790,
+        702.0
+       ]
+      ],
+      "color": "#B9BCC0",
+      "w": 2,
+      "dur": 10,
+      "k": "traza",
+      "p": 5,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1090,
+        722
+       ],
+       [
+        1790,
+        722
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 10,
+      "k": "traza",
+      "p": 5,
+      "dt": 24
+     },
+     {
+      "t": "Total",
+      "x": 1096,
+      "y": 772,
+      "tam": 30,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 5,
+      "dt": 28
+     },
+     {
+      "t": "más de lo previsto",
+      "x": 1784,
+      "y": 772,
+      "tam": 40,
+      "a": "d",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 5,
+      "dt": 32
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 4,
+      "x": 980,
+      "y": 550,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    },
+    "claro": true
+   },
+   "f1": 13102
+  },
+  {
+   "id": "e53_anim",
+   "f0": 13102,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    144,
+    158
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Qué te ha costado *de verdad*?",
+      "x": 116,
+      "y": 700,
+      "tam": 90,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 50,
+      "k": "titulo",
+      "dt": 6
+     },
+     {
+      "t": "¿El mueble?",
+      "x": 120,
+      "y": 840,
+      "tam": 90,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "¿O el paseo?",
+      "x": 120,
+      "y": 960,
+      "tam": 90,
+      "a": "i",
+      "color": "ama",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "p": 2
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E4E6E8",
+     "rojo": "#C8452F",
+     "azul": "#1F4E8C",
+     "ama": "#F7D117",
+     "tinta": "#1B1B1B",
+     "cond": "M Archivo"
+    }
+   },
+   "f1": 13348,
+   "fondoClip": [
+    {
+     "src": "warehouse_racks_aisle_logistics_117.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  }
+ ],
+ "tiempos_reales": true,
+ "medios": {
+  "stock_inventory_counting_boxes_19.mp4": "parallax2/proyecto/stock_farmacia/stock_inventory_counting_boxes_19.mp4",
+  "interior_renovation_work_room_42.mp4": "parallax2/proyecto/stock_hotel/interior_renovation_work_room_42.mp4",
+  "hands_table_notes_topdown_84.mp4": "parallax2/proyecto/stock_estanco/hands_table_notes_topdown_84.mp4",
+  "packaging_conveyor_rollers_cardboard_113.mp4": "parallax2/proyecto/stock_mercadona/packaging_conveyor_rollers_cardboard_113.mp4",
+  "hands_drawing_paper_desk_d5.mp4": "parallax2/proyecto/stock_loteria/hands_drawing_paper_desk_d5.mp4",
+  "paper_roll_printing_press_d34.mp4": "parallax2/proyecto/stock_loteria/paper_roll_printing_press_d34.mp4",
+  "online_shopping_phone_hands_parcel_62.mp4": "parallax2/proyecto/stock_farmacia/online_shopping_phone_hands_parcel_62.mp4",
+  "folder_archive_documents_shelves_51.mp4": "parallax2/proyecto/stock_farmacia/folder_archive_documents_shelves_51.mp4",
+  "cardboard_boxes_stacked_48.mp4": "parallax2/proyecto/stock_estanco/cardboard_boxes_stacked_48.mp4",
+  "trucks_highway_47.mp4": "parallax2/proyecto/stock_estanco/trucks_highway_47.mp4",
+  "truck_highway_bridge_delivery_119.mp4": "parallax2/proyecto/stock_mercadona/truck_highway_bridge_delivery_119.mp4",
+  "delivery_van_unloading_boxes_street_21.mp4": "parallax2/proyecto/stock_farmacia/delivery_van_unloading_boxes_street_21.mp4",
+  "hand_writing_notebook_pen_t3_41.mp4": "parallax2/proyecto/stock_aeropuerto/hand_writing_notebook_pen_t3_41.mp4",
+  "people_discussing_plans_table_office_205.mp4": "parallax2/proyecto/stock_aeropuerto/people_discussing_plans_table_office_205.mp4",
+  "machine_rollers_boxes_factory_40.mp4": "parallax2/proyecto/stock_estanco/machine_rollers_boxes_factory_40.mp4",
+  "shopping_carts_supermarket_floor_shoppers_85.mp4": "parallax2/proyecto/stock_mercadona/shopping_carts_supermarket_floor_shoppers_85.mp4",
+  "warehouse_racks_aisle_logistics_117.mp4": "parallax2/proyecto/stock_mercadona/warehouse_racks_aisle_logistics_117.mp4",
+  "shopping_mall_interior_people_65.mp4": "parallax2/proyecto/stock_aeropuerto/shopping_mall_interior_people_65.mp4",
+  "people_walking_shopping_bags_d20.mp4": "parallax2/proyecto/stock_loteria/people_walking_shopping_bags_d20.mp4",
+  "hotel_room_bed_window_daylight_16.mp4": "parallax2/proyecto/stock_hotel/hotel_room_bed_window_daylight_16.mp4",
+  "shopping_mall_food_court_8.mp4": "parallax2/proyecto/stock_burger/shopping_mall_food_court_8.mp4",
+  "family_eating_restaurant_34.mp4": "parallax2/proyecto/stock_burger/family_eating_restaurant_34.mp4",
+  "empty_restaurant_interior_40.mp4": "parallax2/proyecto/stock_bar/empty_restaurant_interior_40.mp4",
+  "delivery_truck_unloading_boxes_32.mp4": "parallax2/proyecto/stock_bar/delivery_truck_unloading_boxes_32.mp4",
+  "executives_meeting_boardroom_table_150.mp4": "parallax2/proyecto/stock_aeropuerto/executives_meeting_boardroom_table_150.mp4",
+  "euro_50_banknotes_fan_348.mp4": "parallax2/proyecto/stock_mercadona/euro_50_banknotes_fan_348.mp4",
+  "hands_signing_documents_pen_80.mp4": "parallax2/proyecto/stock_aeropuerto/hands_signing_documents_pen_80.mp4",
+  "hands_using_calculator_invoices_144.mp4": "parallax2/proyecto/stock_aeropuerto/hands_using_calculator_invoices_144.mp4",
+  "hands_typing_keyboard_white_107.mp4": "parallax2/proyecto/stock_farmacia/hands_typing_keyboard_white_107.mp4",
+  "hands_laptop_papers_calculator_charts_144.mp4": "parallax2/proyecto/stock_mercadona/hands_laptop_papers_calculator_charts_144.mp4",
+  "euro_coin_spinning_white_140.mp4": "parallax2/proyecto/stock_mercadona/euro_coin_spinning_white_140.mp4",
+  "grano.jpg": "vox/media/comun/grano.jpg",
+  "plato_0.jpg": "vox/media/comun/plato_0.jpg",
+  "plato_1.jpg": "vox/media/comun/plato_1.jpg",
+  "plato_2.jpg": "vox/media/comun/plato_2.jpg",
+  "plato_3.jpg": "vox/media/comun/plato_3.jpg",
+  "plato_4.jpg": "vox/media/comun/plato_4.jpg",
+  "plato_5.jpg": "vox/media/comun/plato_5.jpg",
+  "g_balanza.webp": "vox/media/ikea/g_balanza.webp",
+  "g_bolsa.webp": "vox/media/ikea/g_bolsa.webp",
+  "g_cama.webp": "vox/media/ikea/g_cama.webp",
+  "g_camion.webp": "vox/media/ikea/g_camion.webp",
+  "g_carro.webp": "vox/media/ikea/g_carro.webp",
+  "g_catalogo.webp": "vox/media/ikea/g_catalogo.webp",
+  "g_compradora.webp": "vox/media/ikea/g_compradora.webp",
+  "g_escritura.webp": "vox/media/ikea/g_escritura.webp",
+  "g_fajos.webp": "vox/media/ikea/g_fajos.webp",
+  "g_furgo.webp": "vox/media/ikea/g_furgo.webp",
+  "g_globo.webp": "vox/media/ikea/g_globo.webp",
+  "g_grande.webp": "vox/media/ikea/g_grande.webp",
+  "g_juguetes.webp": "vox/media/ikea/g_juguetes.webp",
+  "g_monedas.webp": "vox/media/ikea/g_monedas.webp",
+  "g_pale.webp": "vox/media/ikea/g_pale.webp",
+  "g_periodico.webp": "vox/media/ikea/g_periodico.webp",
+  "g_reloj.webp": "vox/media/ikea/g_reloj.webp",
+  "g_taladro.webp": "vox/media/ikea/g_taladro.webp",
+  "g_tienda.webp": "vox/media/ikea/g_tienda.webp",
+  "g_tique.webp": "vox/media/ikea/g_tique.webp"
+ },
+ "tema": "ikea",
+ "piel": "anim"
+}

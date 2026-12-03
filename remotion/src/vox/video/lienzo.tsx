@@ -21,6 +21,9 @@ export const TINTA = '#1B1B1B';
 export const AMA = '#F4DA3A';
 const COL: Record<string, string> = {rojo: ROJO, azul: AZUL, tinta: TINTA, ama: AMA, blanco: '#FFFFFF', papel: PAPEL, gris: '#8A867F', oro: '#C99A2E'};
 const col = (c?: string, d = TINTA) => (c ? COL[c] ?? c : d);
+/** Paleta por video (d.pal): papel, rojo, azul, tinta, ama, gris + letras serif/cond. Cada video cambia la suya. */
+type Pal = Record<string, string>;
+const DEF: Pal = {papel: PAPEL, rojo: ROJO, azul: AZUL, tinta: TINTA, ama: AMA, gris: '#8A867F', serif: 'M Serif', cond: 'C Cond', fibra: '0.55', texto: '#5A5650'};
 
 const c01 = (u: number) => Math.min(1, Math.max(0, u));
 const io = (u: number) => {
@@ -75,18 +78,18 @@ const Traza: React.FC<{pts: number[][]; u: number; color: string; w: number; sem
 
 /** Texto que aparece desde su linea base (mascara), sin rebote. */
 const Sube: React.FC<{u: number; children: React.ReactNode}> = ({u, children}) => (
-  <span style={{display: 'inline-block', overflow: 'hidden', verticalAlign: 'bottom', paddingBottom: '0.08em'}}>
+  <span style={{display: 'inline-block', overflow: 'hidden', verticalAlign: 'bottom', paddingBottom: '0.08em', paddingTop: '0.24em', marginTop: '-0.24em'}}>
     <span style={{display: 'inline-block', transform: `translateY(${(1 - sal(u)) * 105}%)`}}>{children}</span>
   </span>
 );
 
 /** «*palabra*» marcada con subrayador amarillo que se pinta de izquierda a derecha cuando toca. */
-const Marcado: React.FC<{texto: string; u: number}> = ({texto, u}) => (
+const Marcado: React.FC<{texto: string; u: number; ama?: string; tinta?: string}> = ({texto, u, ama = AMA, tinta}) => (
   <>
     {texto.split(/(\*[^*]+\*)/).map((s, i) =>
       s.startsWith('*') ? (
-        <span key={i} style={{backgroundImage: `linear-gradient(${AMA}, ${AMA})`, backgroundRepeat: 'no-repeat', backgroundPosition: '0 88%',
-                              backgroundSize: `${(sal(u) * 100).toFixed(1)}% 46%`, padding: '0 0.06em'}}>{s.slice(1, -1)}</span>
+        <span key={i} style={{backgroundImage: `linear-gradient(${ama}, ${ama})`, backgroundRepeat: 'no-repeat', backgroundPosition: tinta ? '0 60%' : '0 88%',
+                              backgroundSize: `${(sal(u) * 100).toFixed(1)}% ${tinta ? 96 : 46}%`, padding: '0 0.06em', color: tinta && u > 0.5 ? tinta : undefined}}>{s.slice(1, -1)}</span>
       ) : (
         <span key={i}>{s}</span>
       ),
@@ -96,7 +99,8 @@ const Marcado: React.FC<{texto: string; u: number}> = ({texto, u}) => (
 
 const ancla = (a?: string) => (a === 'i' ? '0%' : a === 'd' ? '-100%' : '-50%');
 
-const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i: number}> = ({it, t: tp, p, ctx, i}) => {
+const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i: number; P: Pal}> = ({it, t: tp, p, ctx, i, P}) => {
+  const col = (c?: string, dd = P.tinta) => (c ? P[c] ?? COL[c] ?? c : dd);
   const t = p(it.p ?? 0) - (it.dt ?? 0);
   if (t < 0) return null;
   const fuera = it.sale !== undefined ? c01(p(it.sale) / 8) : 0;
@@ -107,7 +111,7 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
   const pos: React.CSSProperties = {position: 'absolute', left: x, top: y, opacity: op};
   switch (it.k) {
     case 'traza':
-      return <div style={{...pos, left: 0, top: 0}}><Traza pts={it.pts} u={c01(t / (it.dur ?? 18))} color={col(it.color, ROJO)} w={it.w ?? 4} semilla={i * 7} /></div>;
+      return <div style={{...pos, left: 0, top: 0}}><Traza pts={it.pts} u={c01(t / (it.dur ?? 18))} color={col(it.color, P.rojo)} w={it.w ?? 4} semilla={i * 7} /></div>;
     case 'tabla': {
       // rejilla de diagrama a trazo (Johnny Harris): las lineas se pasan del borde
       const {cols = 2, filas = 2, cw = 300, ch = 200, sobra = 26} = it;
@@ -116,17 +120,17 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
       for (let c = 0; c <= cols; c++) ls.push([[x + c * cw, y - sobra], [x + c * cw, y + filas * ch + sobra]]);
       return (
         <div style={{position: 'absolute', left: 0, top: 0, opacity: op}}>
-          {ls.map((l, j) => <Traza key={j} pts={l} u={c01((t - j * 3) / 14)} color={col(it.color, ROJO)} w={it.w ?? 3} semilla={i * 31 + j} />)}
+          {ls.map((l, j) => <Traza key={j} pts={l} u={c01((t - j * 3) / 14)} color={col(it.color, P.rojo)} w={it.w ?? 3} semilla={i * 31 + j} />)}
         </div>
       );
     }
     case 'pildora': {
       const u = sal(t / 11);
-      const c = col(it.color, AZUL);
+      const c = col(it.color, P.azul);
       return (
         <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, clipPath: `inset(-20% ${((1 - u) * 100).toFixed(1)}% -20% 0)`}}>
           <div style={{display: 'flex', alignItems: 'center', gap: 16, background: c, color: it.tinta ? col(it.tinta) : '#F4F1EA', borderRadius: (it.tam ?? 40) * 0.5,
-                       padding: `${(it.tam ?? 40) * 0.32}px ${(it.tam ?? 40) * 0.7}px`, font: `400 ${it.tam ?? 40}px/1.05 'C Cond'`, letterSpacing: 1.5, textTransform: 'uppercase',
+                       padding: `${(it.tam ?? 40) * 0.32}px ${(it.tam ?? 40) * 0.7}px`, font: `400 ${it.tam ?? 40}px/1.05 '${P.cond}'`, letterSpacing: 1.5, textTransform: 'uppercase',
                        whiteSpace: 'nowrap', boxShadow: '0 3px 0 rgba(0,0,0,0.12)'}}>
             {it.icono && <Img src={staticFile('vox/media/' + it.icono + '.webp')} style={{height: (it.tam ?? 40) * 1.3, filter: 'brightness(0) invert(0.95)'}} />}
             <span>{it.t}</span>
@@ -136,24 +140,24 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
     }
     case 'rotulo':
       return (
-        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, font: `400 ${it.tam ?? 64}px/1 'C Cond'`, color: col(it.color), letterSpacing: (it.tam ?? 64) * 0.02,
+        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, font: `400 ${it.tam ?? 64}px/1 '${P.cond}'`, color: col(it.color), letterSpacing: (it.tam ?? 64) * 0.02,
                      textTransform: 'uppercase', whiteSpace: 'nowrap', textShadow: it.sombra ? '0 2px 18px rgba(0,0,0,0.55)' : undefined}}>
           <Sube u={t / 12}>{it.t}</Sube>
         </div>
       );
     case 'texto':
       return (
-        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, font: `600 ${it.tam ?? 26}px/1.25 'D Sans'`, color: col(it.color, '#5A5650'), letterSpacing: 3,
+        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, font: `600 ${it.tam ?? 26}px/1.25 'D Sans'`, color: col(it.color, P.texto), letterSpacing: 3,
                      textTransform: 'uppercase', whiteSpace: 'nowrap', opacity: op * c01((t - 4) / 8), textShadow: it.sombra ? '0 1px 10px rgba(0,0,0,0.6)' : undefined}}>
           {it.t}
         </div>
       );
     case 'titulo':
       return (
-        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, font: `${it.italica ? 'italic ' : ''}600 ${it.tam ?? 84}px/1.08 'M Serif'`, color: col(it.color),
+        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, font: `${it.italica ? 'italic ' : ''}600 ${it.tam ?? 84}px/1.08 '${P.serif}'`, color: col(it.color),
                      width: it.ancho, textAlign: it.a === 'i' ? 'left' : it.a === 'd' ? 'right' : 'center', whiteSpace: it.ancho ? 'normal' : 'nowrap',
                      textShadow: it.sombra ? '0 2px 22px rgba(0,0,0,0.6)' : undefined}}>
-          <Sube u={t / 13}><Marcado texto={it.t} u={(p(it.marca ?? 99) - (it.dtMarca ?? 0)) / 14} /></Sube>
+          <Sube u={t / 13}><Marcado ama={P.ama} tinta={P.tintaMarca} texto={it.t} u={(p(it.marca ?? 99) - (it.dtMarca ?? 0)) / 14} /></Sube>
         </div>
       );
     case 'cifra': {
@@ -167,7 +171,7 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
         s = s.replace(m[0], t >= 26 ? m[0] : e.replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (f ? ',' + f : ''));
       }
       return (
-        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, font: `700 ${it.tam ?? 220}px/1 'M Serif'`, color: col(it.color, ROJO), whiteSpace: 'nowrap',
+        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, font: `700 ${it.tam ?? 220}px/1 '${P.serif}'`, color: col(it.color, P.rojo), whiteSpace: 'nowrap',
                      opacity: op * c01(t / 6), textShadow: it.sombra ? '0 3px 26px rgba(0,0,0,0.6)' : undefined}}>
           {s}
         </div>
@@ -179,7 +183,7 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
       const url = `url(${staticFile('vox/media/' + it.src + '.webp')})`;
       return (
         <div style={{position: 'absolute', left: x - it.w / 2, top: y - (it.h ?? it.w * 0.66), width: it.w, height: it.h ?? it.w * 0.66, opacity: op,
-                     background: col(it.color, ROJO), WebkitMaskImage: url, maskImage: url, WebkitMaskSize: 'contain', maskSize: 'contain',
+                     background: col(it.color, P.rojo), WebkitMaskImage: url, maskImage: url, WebkitMaskSize: 'contain', maskSize: 'contain',
                      WebkitMaskRepeat: 'no-repeat', maskRepeat: 'no-repeat', WebkitMaskPosition: 'center bottom', maskPosition: 'center bottom',
                      clipPath: `inset(${((1 - u) * 100).toFixed(1)}% 0 0 0)`, transform: it.flip ? 'scaleX(-1)' : undefined}} />
       );
@@ -225,7 +229,7 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
         const k = 1 + (rnd(i * 5 + j) - 0.5) * 0.05;
         return [x + Math.cos(a) * rx * k, y + Math.sin(a) * ry * k];
       });
-      return <div style={{position: 'absolute', left: 0, top: 0, opacity: op}}><Traza pts={pts} u={c01(t / (it.dur ?? 16))} color={col(it.color, ROJO)} w={it.w ?? 5} semilla={i * 3} /></div>;
+      return <div style={{position: 'absolute', left: 0, top: 0, opacity: op}}><Traza pts={pts} u={c01(t / (it.dur ?? 16))} color={col(it.color, P.rojo)} w={it.w ?? 5} semilla={i * 3} /></div>;
     }
     case 'archivo': {
       // metraje en marco redondeado con vineta, como proyectado (Johnny Harris)
@@ -246,13 +250,13 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
       // barra horizontal que crece hasta su valor, etiqueta a la izquierda y cifra al final (Vox)
       const u = sal(t / (it.dur ?? 22));
       const h = it.h ?? 64;
-      const c = col(it.color, ROJO);
+      const c = col(it.color, P.rojo);
       return (
         <div style={{...pos, top: y - h / 2, height: h}}>
-          {it.etiqueta && <div style={{position: 'absolute', right: 24, top: '50%', transform: 'translateY(-50%)', font: `400 ${it.tamE ?? 40}px/1 'C Cond'`,
+          {it.etiqueta && <div style={{position: 'absolute', right: 24, top: '50%', transform: 'translateY(-50%)', font: `400 ${it.tamE ?? 40}px/1 '${P.cond}'`,
                                         color: col(it.colorE), textTransform: 'uppercase', letterSpacing: 1.5, whiteSpace: 'nowrap', opacity: c01(t / 8)}}>{it.etiqueta}</div>}
           <div style={{position: 'absolute', left: 0, top: 0, height: h, width: it.w * u, background: c, borderRadius: 4}} />
-          {it.valor && <div style={{position: 'absolute', left: it.w * u + 22, top: '50%', transform: 'translateY(-50%)', font: `700 ${it.tamV ?? h * 0.9}px/1 'M Serif'`,
+          {it.valor && <div style={{position: 'absolute', left: it.w * u + 22, top: '50%', transform: 'translateY(-50%)', font: `700 ${it.tamV ?? h * 0.9}px/1 '${P.serif}'`,
                                      color: c, whiteSpace: 'nowrap', opacity: c01((t - 10) / 8)}}>{it.valor}</div>}
         </div>
       );
@@ -270,7 +274,7 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
       const r = it.r ?? 14;
       const u = sal(t / 8);
       const onda = (t % 50) / 50;
-      const c = col(it.color, ROJO);
+      const c = col(it.color, P.rojo);
       return (
         <div style={{position: 'absolute', left: x, top: y, opacity: op}}>
           {it.pulso !== false && <div style={{position: 'absolute', left: -r * (1 + 2.2 * onda), top: -r * (1 + 2.2 * onda), width: 2 * r * (1 + 2.2 * onda), height: 2 * r * (1 + 2.2 * onda),
@@ -290,14 +294,14 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
       const ala = (s: number) => [b[0] - L * Math.cos(ang + s * 0.5), b[1] - L * Math.sin(ang + s * 0.5)];
       return (
         <div style={{position: 'absolute', left: 0, top: 0, opacity: op}}>
-          <Traza pts={q} u={u} color={col(it.color, ROJO)} w={it.w ?? 5} semilla={i * 11} />
-          {u >= 1 && <Traza pts={[ala(1), b, ala(-1)]} u={c01((t - (it.dur ?? 18)) / 5)} color={col(it.color, ROJO)} w={it.w ?? 5} semilla={i * 13} />}
+          <Traza pts={q} u={u} color={col(it.color, P.rojo)} w={it.w ?? 5} semilla={i * 11} />
+          {u >= 1 && <Traza pts={[ala(1), b, ala(-1)]} u={c01((t - (it.dur ?? 18)) / 5)} color={col(it.color, P.rojo)} w={it.w ?? 5} semilla={i * 13} />}
         </div>
       );
     }
     case 'nota':
       return (
-        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%) rotate(${it.rot ?? -3}deg)`, font: `600 ${it.tam ?? 60}px/1.1 'C Mano'`, color: col(it.color, ROJO), whiteSpace: 'nowrap',
+        <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%) rotate(${it.rot ?? -3}deg)`, font: `600 ${it.tam ?? 60}px/1.1 'C Mano'`, color: col(it.color, P.rojo), whiteSpace: 'nowrap',
                      clipPath: `inset(-30% ${((1 - c01(t / 18)) * 100).toFixed(1)}% -30% 0)`}}>
           {it.t}
         </div>
@@ -307,9 +311,9 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
 };
 
 // ------------------------------------------------------------------ fondos
-const Papel: React.FC = () => (
-  <AbsoluteFill style={{background: PAPEL}}>
-    <svg width="100%" height="100%" style={{position: 'absolute', inset: 0, opacity: 0.55, mixBlendMode: 'multiply'}}>
+const Papel: React.FC<{P: Pal}> = ({P}) => (
+  <AbsoluteFill style={{background: P.papel}}>
+    <svg width="100%" height="100%" style={{position: 'absolute', inset: 0, opacity: Number(P.fibra), mixBlendMode: P.oscuro ? 'screen' : 'multiply'}}>
       <filter id="fibra"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" /><feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.52  0 0 0 0 0.48  0 0 0 0.35 0" /></filter>
       <rect width="100%" height="100%" filter="url(#fibra)" />
     </svg>
@@ -343,16 +347,17 @@ export const Lienzo: React.FC<EP> = ({d, t, dur, p, ctx}) => {
   const fondo = d.fondo ?? 'papel';
   const mundo = items.filter((it) => !it.fijo);
   const fijos = items.filter((it) => it.fijo);
+  const P: Pal = {...DEF, ...(d.pal ?? {})};
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
-      {fondo === 'papel' ? <Papel /> : fondo === 'clip' ? <ClipSangre ctx={ctx} t={t} dur={dur} /> : <AbsoluteFill style={{background: '#0E0E0E'}} />}
+      {fondo === 'papel' ? <Papel P={P} /> : fondo === 'clip' ? <ClipSangre ctx={ctx} t={t} dur={dur} /> : <AbsoluteFill style={{background: '#0E0E0E'}} />}
       <AbsoluteFill style={{perspective: c.rx ? 1800 : undefined}}>
         <div style={{position: 'absolute', left: 0, top: 0, width: 1, height: 1, transformOrigin: '0 0',
                      transform: `translate(${960 - c.x * c.z}px, ${540 - c.y * c.z}px) scale(${c.z})${c.rx ? ` rotateX(${c.rx}deg)` : ''}`}}>
-          {mundo.map((it, i) => <Pieza key={i} it={it} t={t} p={p} ctx={ctx} i={i} />)}
+          {mundo.map((it, i) => <Pieza key={i} it={it} t={t} p={p} ctx={ctx} i={i} P={P} />)}
         </div>
       </AbsoluteFill>
-      {fijos.map((it, i) => <Pieza key={'f' + i} it={it} t={t} p={p} ctx={ctx} i={100 + i} />)}
+      {fijos.map((it, i) => <Pieza key={'f' + i} it={it} t={t} p={p} ctx={ctx} i={100 + i} P={P} />)}
     </AbsoluteFill>
   );
 };

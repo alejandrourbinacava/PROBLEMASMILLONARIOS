@@ -1,7 +1,7 @@
 # Por qué Ryanair puede venderte un vuelo a 10 € y aun así ganar dinero
 
 Vídeo del formato Moatseek. Voz local «SR». Guion técnico: `vox/ryanair.py`.
-Tesis: El billete es el anzuelo: un tercio de los ingresos son extras y gasta menos que nadie (un avión, 25 minutos, aeropuertos baratos).
+Tesis: Ver notas.md
 
 ## Locución (con la fonética de la voz)
 

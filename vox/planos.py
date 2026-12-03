@@ -295,10 +295,15 @@ class Guion:
         """Plano «lienzo» (lienzo.tsx, estilo Vox x Johnny Harris): piezas en coordenadas de un lienzo grande y
         una camara que viaja entre claves cam=[dict(x, y, z, p, dt, dur, rx)]. fondo: papel | clip | negro."""
         plana = []
-        for it in items:
-            plana.extend(it if isinstance(it, list) else [it])
+
+        def aplana(xs):
+            for it in xs:
+                aplana(it) if isinstance(it, (list, tuple)) else plana.append(it)
+        aplana(items)
+        if getattr(self, "paleta", None):
+            d.setdefault("pal", self.paleta)
         if fondo == "papel":
-            d.setdefault("claro", True)
+            d.setdefault("claro", not (getattr(self, "paleta", None) or {}).get("oscuro"))
         e = {"tipo": "anim", "de": de, "d": dict(comp="lienzo", items=plana, cam=cam or [], fondo=fondo, **d), "pasos": pasos}
         if fuente:
             e["fuente"] = fuente

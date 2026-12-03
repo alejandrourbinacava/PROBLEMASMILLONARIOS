@@ -97,6 +97,12 @@ const Marcado: React.FC<{texto: string; u: number; ama?: string; tinta?: string}
   </>
 );
 
+/** El «+» de las letras condensadas es diminuto y se lee como «−»: se dibuja con la sans gruesa. */
+const signos = (t: any) =>
+  typeof t !== 'string' || !t.includes('+')
+    ? t
+    : t.split('+').flatMap((x, k) => (k ? [<span key={k} style={{fontFamily: "'D Sans'", fontWeight: 900, fontSize: '0.92em'}}>+</span>, x] : [x]));
+
 const ancla = (a?: string) => (a === 'i' ? '0%' : a === 'd' ? '-100%' : '-50%');
 
 const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i: number; P: Pal}> = ({it, t: tp, p, ctx, i, P}) => {
@@ -133,7 +139,7 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
                        padding: `${(it.tam ?? 40) * 0.32}px ${(it.tam ?? 40) * 0.7}px`, font: `400 ${it.tam ?? 40}px/1.05 '${P.cond}'`, letterSpacing: 1.5, textTransform: 'uppercase',
                        whiteSpace: 'nowrap', boxShadow: '0 3px 0 rgba(0,0,0,0.12)'}}>
             {it.icono && <Img src={staticFile('vox/media/' + it.icono + '.webp')} style={{height: (it.tam ?? 40) * 1.3, filter: 'brightness(0) invert(0.95)'}} />}
-            <span>{it.t}</span>
+            <span>{signos(it.t)}</span>
           </div>
         </div>
       );
@@ -142,7 +148,7 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
       return (
         <div style={{...pos, transform: `translate(${ancla(it.a)}, -50%)`, font: `400 ${it.tam ?? 64}px/1 '${P.cond}'`, color: col(it.color), letterSpacing: (it.tam ?? 64) * 0.02,
                      textTransform: 'uppercase', whiteSpace: 'nowrap', textShadow: it.sombra ? '0 2px 18px rgba(0,0,0,0.55)' : undefined}}>
-          <Sube u={t / 12}>{it.t}</Sube>
+          <Sube u={t / 12}>{signos(it.t)}</Sube>
         </div>
       );
     case 'texto':
@@ -254,10 +260,10 @@ const Pieza: React.FC<{it: It; t: number; p: (k: number) => number; ctx: any; i:
       return (
         <div style={{...pos, top: y - h / 2, height: h}}>
           {it.etiqueta && <div style={{position: 'absolute', right: 24, top: '50%', transform: 'translateY(-50%)', font: `400 ${it.tamE ?? 40}px/1 '${P.cond}'`,
-                                        color: col(it.colorE), textTransform: 'uppercase', letterSpacing: 1.5, whiteSpace: 'nowrap', opacity: c01(t / 8)}}>{it.etiqueta}</div>}
+                                        color: col(it.colorE), textTransform: 'uppercase', letterSpacing: 1.5, whiteSpace: 'nowrap', opacity: c01(t / 8)}}>{signos(it.etiqueta)}</div>}
           <div style={{position: 'absolute', left: 0, top: 0, height: h, width: it.w * u, background: c, borderRadius: 4}} />
           {it.valor && <div style={{position: 'absolute', left: it.w * u + 22, top: '50%', transform: 'translateY(-50%)', font: `700 ${it.tamV ?? h * 0.9}px/1 '${P.serif}'`,
-                                     color: c, whiteSpace: 'nowrap', opacity: c01((t - 10) / 8)}}>{it.valor}</div>}
+                                     color: c, whiteSpace: 'nowrap', opacity: c01((t - 10) / 8)}}>{signos(it.valor)}</div>}
         </div>
       );
     }

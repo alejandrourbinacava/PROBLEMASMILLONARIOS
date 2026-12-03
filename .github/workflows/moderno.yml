@@ -62,6 +62,10 @@ jobs:
           print(len(clips), "clips de stock")
           PY
           python3 parallax2/traer_stock.py _stock_moderno.json
+          # Clips añadidos a una carpeta despues de publicar su release: van
+          # sueltos en `stock-parche` (rutas stock_<tema>/fichero).
+          curl -sfL "https://github.com/${GITHUB_REPOSITORY}/releases/download/stock-parche/stock-parche.tar" -o /tmp/parche.tar \
+            && tar xf /tmp/parche.tar -C parallax2/proyecto && echo "parche: $(tar tf /tmp/parche.tar | wc -l) clips" || echo "sin parche"
 
       - name: Render
         working-directory: remotion

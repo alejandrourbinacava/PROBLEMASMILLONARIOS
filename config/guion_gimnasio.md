@@ -1,226 +1,155 @@
-# Esto cuesta montar y mantener un gimnasio
+# Quién paga el gimnasio de 20 € al mes al que nadie va
 
-**Episodio 05 de la serie "El precio de ser el dueño"**
-**Duración objetivo:** 13:30 · **Locución:** ~2.200 palabras · **Ritmo:** 172 ppm
+Vídeo del formato Moatseek. Voz local «SR». Guion técnico: `vox/gimnasio.py`.
+Tesis: Ver notas.md
 
-> Hilo conductor de la serie: en cada episodio, el dueño no es dueño de lo que de verdad genera el dinero. En McDonald's era el suelo. En el casino, la licencia. En el banco, el dinero. En el aeropuerto, los aviones. Aquí es el cliente — y se va con un clic.
+## Locución (con la fonética de la voz)
 
----
+Un club de la mayor cadena de gimnasios de Europa tiene, de media, casi dos mil novecientos socios. Dos mil novecientas personas pagando cada mes por entrar por la misma puerta.
 
-## GANCHO — 0:00 a 0:45
+Y lo curioso es que nunca vienen todos a la vez. Ni mucho menos.
 
-Si todos los socios de tu gimnasio aparecieran el mismo día a la misma hora, no cabrían por la puerta.
+No es un error de cálculo. Es el negocio.
 
-Y eso no es un fallo del negocio. **Es el negocio.**
+Esa cadena, Básic Fit, ingresó en dos mil veinticinco mil cuatrocientos veinte millones de euros. Y ganó catorce coma tres millones. Un uno por ciento.
 
-Solo alrededor de uno de cada cinco socios va tres veces por semana o más. Dos de cada tres apenas usan su abono. Y algunos no van nunca, y siguen pagando.
+¿Cómo se sostiene un gimnasio de veinticinco euros al mes que apenas gana dinero? ¿Y quién lo paga de verdad? La respuesta la dieron dos economistas hace veinte años. Y no te va a gustar.
 
-Un gimnasio no vende ejercicio. Vende **la intención de hacer ejercicio**, cobrada por meses.
+En dos mil seis, dos economistas, Delavinia y Málmendier, publicaron un estudio en una de las revistas de economía más prestigiosas del mundo. Lo titularon así: «Pagar por no ir al gimnasio».
 
-Así que la pregunta se hace sola: si el producto es no usarlo, ¿cuánto cuesta montar la máquina de venderlo? Te lo cuento entero, y al final te doy la cifra de lo que se gana.
+Consiguieron los datos de tres gimnasios de Estados Unidos. Siete mil setecientos cincuenta y dos socios, seguidos durante tres años. Día a día. Cada vez que alguien pasaba la tarjeta, quedaba registrado.
 
----
+Y descubrieron esto. Los socios que pagaban una cuota mensual de unos sesenta euros al cambio, fueron de media algo más de cuatro veces al mes.
 
-## CAPÍTULO 1 — Lo que compras no es lo que crees · 0:45 a 2:30
+Así que cada visita les salió por unos diecisiete dólares. Unos quince euros. Y el mismo gimnasio les ofrecía un bono de diez usos a diez dólares la visita. Unos ocho euros con sesenta.
 
-Cuando piensas en montar un gimnasio piensas en máquinas.
+Haz la cuenta. El ochenta por ciento de los socios mensuales habría ahorrado dinero pagando por día. De media, pagaron un setenta por ciento más de lo que les habría costado ir sueltos.
 
-Las máquinas son la parte fácil. Se compran, se financian, se alquilan incluso. Lo que de verdad estás comprando es otra cosa: **metros cuadrados con un contrato encima.**
+A lo largo de su afiliación, cada socio dejó en el gimnasio, al cambio actual y de forma aproximada, unos mil doscientos euros. Y de esos, unos quinientos quince fueron de más.
 
-Un gimnasio es un local grande, y grande de verdad. Una cadena como Planet Fitness pide entre dieciocho mil y veinticinco mil pies cuadrados de superficie continua. Eso son entre mil setecientos y dos mil trescientos metros cuadrados. En una sola planta, sin columnas en medio, con altura, con salida de emergencia y con aparcamiento.
+Pero lo más revelador es otro dato. Al apuntarse, los socios creían que irían nueve veces y media al mes. Fueron cuatro coma diecisiete. Menos de la mitad.
 
-Ese local no existe en cualquier esquina. Y cuando existe, cuesta.
+Los autores lo llaman exceso de confianza. Cuando firmamos, no pagamos por la persona que somos. Pagamos por la persona que creemos que vamos a ser.
 
-Y aquí está la primera trampa del negocio: **el alquiler no baja en agosto.**
+Y hay más. Entre la última vez que alguien pisaba el gimnasio y el día en que se daba de baja pasaban, de media, dos coma treinta y uno meses. Más de dos meses pagando sin ir.
 
-Tu suelo cuesta lo mismo el catorce de enero, con la sala llena, que el veinte de agosto, con cuatro personas dentro. Las máquinas se amortizan igual. La luz de una sala de dos mil metros con aire acondicionado se paga igual. El monitor de sala cobra igual.
+Y un detalle casi cómico. Los socios mensuales, que pagaban más precisamente para poder irse cuando quisieran, tenían un diecisiete por ciento más de probabilidad de seguir apuntados al cabo de un año que los que firmaron un contrato anual. Pagaban por la libertad de irse. Y no se iban.
 
-Y no es solo el alquiler. Un gimnasio tiene una obra por dentro que la gente no ve.
+El estudio, por cierto, empieza citando El diario de Brídyet Yons, y el propósito de su protagonista de Año Nuevo de ir al gimnasio. Y hay un dato que encaja. Según un estudio de Richard Uáisman, de la Universidad de Bristol, con unas tres mil personas, el ochenta y ocho por ciento de los propósitos de Año Nuevo fracasa.
 
-Necesitas suelo técnico que aguante que se te caiga una mancuerna de cincuenta kilos sin agrietarse ni despertar al vecino de abajo. Necesitas vestuarios con duchas, y eso es fontanería de verdad y agua caliente para decenas de personas a la vez. Necesitas ventilación capaz de renovar el aire de una sala llena de gente sudando, que no es lo mismo que climatizar una oficina.
+Ojo: ese estudio no se publicó en una revista científica. Tómalo con cautela.
 
-Y necesitas el hierro. Una sala equipada de cardio y musculatura se cuenta en cientos de miles, y no es una compra que se haga una vez: las cintas de correr se rompen, los cables se sustituyen, la tapicería se raja y hay que reponerla cada pocos años porque un gimnasio con la máquina rota puesta con un cartel de "fuera de servicio" pierde socios.
+Ahora, traslada todo eso a un gimnasio low cost de hoy.
 
-Tienes un coste fijo enorme y un ingreso que depende de que la gente siga pagando por algo que no está usando.
+Básic Fit cerró dos mil veinticinco con dos mil ciento cincuenta y un clubes y cinco coma ocho millones de socios. En España tiene doscientos treinta clubes propios, veintiuno más que un año antes. Aun así, su gran mercado está al otro lado de los Pirineos: según la web financiera Ínvesting, a finales de septiembre de dos mil veinticinco tenía ochocientos noventa y tres clubes en Francia.
 
-Todo el negocio va de esa tensión.
+Y su web española te ofrece tres planes: veinticuatro con noventa y nueve, veintinueve con noventa y nueve y treinta y cuatro con noventa y nueve euros.
 
----
+Pero fíjate en la letra pequeña. No es al mes. Es cada cuatro semanas.
 
-## CAPÍTULO 2 — La factura de entrada · 2:30 a 5:00
+Y un año no tiene doce periodos de cuatro semanas. Tiene trece. Con el plan más barato, pagas trescientos veinticuatro euros con ochenta y siete al año, en vez de doscientos noventa y nueve con ochenta y ocho.
 
-Vamos a los números de verdad, y hay dos ligas muy distintas.
+Es nuestra cuenta, no un dato de la empresa. Pero el resultado es claro: hay un recibo número trece, de unos veinticinco euros, que casi nadie ve venir.
 
-**Liga americana.** Abrir una franquicia de Anytime Fitness, que es de las de formato pequeño, va de unos cuatrocientos sesenta mil a novecientos mil dólares de inversión inicial. El canon de entrada son cuarenta y dos mil quinientos dólares, que se pagan enteros al firmar. Y después, todos los meses, unos seiscientos noventa y nueve dólares de royalty y otros seiscientos de fondo de marketing.
+Y la puerta de entrada está pensada para atarte. El primer periodo cuesta nueve euros con noventa y nueve, pero solo si firmas el contrato anual. Con él, la permanencia mínima es de cincuenta y dos semanas.
 
-Planet Fitness juega en otra división. La inversión inicial va de un millón doscientos ochenta mil a **cinco millones trescientos ochenta y seis mil dólares.** El canon de entrada son cuarenta mil, que suena barato al lado del resto. ¿Y por qué tanta diferencia? Por el local: esos dos mil metros de los que hablábamos tienen un alquiler anual que puede ir de doscientos cincuenta mil a setecientos mil dólares.
+Después, para irte, tienes que avisar con cuatro semanas. A eso súmale la inscripción: de cuatro con noventa y nueve a diecinueve con noventa y nueve euros, según el plan.
 
-**Liga española.** Aquí la cosa es mucho más asequible, y por eso el mercado está como está. En las franquicias de gimnasio en España la inversión media por centro ronda los ciento cuarenta y seis mil euros, con una facturación media en el entorno de los doscientos sesenta y cinco mil al año.
+Ahora vamos a abrir un club por dentro. Con una advertencia: Básic Fit no publica las cuentas de cada club. Lo que sigue es una estimación nuestra a partir de su informe anual.
 
-Quédate con esa proporción, porque explica el sector entero: **facturas casi el doble de lo que has invertido, y lo facturas todos los años.**
+Cada club propio tiene de media dos mil novecientos dos socios. Un año antes eran dos mil setecientos uno. Más socios en el mismo espacio.
 
-Y si eso es cierto, la pregunta obvia es por qué no lo hace todo el mundo. La respuesta está en el capítulo cinco, y tiene que ver con lo rápido que se te va la gente.
+Cada uno deja de media veinticuatro euros con noventa y un céntimos al mes. Eso son unos ochocientos sesenta y siete mil euros al año por club.
 
----
+El alquiler de todos sus clubes le costó doscientos noventa y cinco millones en dos mil veinticinco. Repartido entre unos mil setecientos clubes propios, salen unos ciento setenta y dos mil euros por local.
 
-## CAPÍTULO 3 — El negocio es el que no viene · 5:00 a 7:00
+¿Y cuánta gente trabaja ahí? Según la propia empresa, un club funciona con unos tres empleados a jornada completa.
 
-Ahora la parte incómoda, que es la que sostiene la cuenta.
+Tres personas para casi tres mil socios. De sus más de nueve mil empleados, el noventa y uno por ciento trabaja en los clubes.
 
-Un gimnasio vende más abonos de los que su sala puede aguantar. No es un engaño: es la única forma de que los números salgan.
+Y aquí está la clave del modelo. El alquiler, las máquinas, la luz y esos tres empleados cuestan casi lo mismo si vas todos los días o si no vas nunca. Tu ausencia apenas le cuesta nada al gimnasio. Pero tu recibo entra igual.
 
-Piénsalo con una sala normal. Puede tener sitio para doscientas o trescientas personas a la vez. Pero puede tener dos mil, tres mil, cuatro mil socios.
+El socio que entrena cinco días a la semana desgasta las máquinas, ocupa sitio y llena el vestuario. El que se apuntó en enero y no ha vuelto solo deja dinero.
 
-Funciona porque **la asistencia es una fracción muy pequeña del abono.** Dos de cada tres socios no van con regularidad. Y de los que van, no van todos a la misma hora.
+Funciona: según Básic Fit, sus clubes maduros devuelven un treinta y uno por ciento al año sobre lo invertido.
 
-Hagamos la cuenta con números redondos, para que se vea.
+Entonces, ¿por qué gana tan poco?
 
-Pon tres mil socios a veinte euros al mes. Son sesenta mil euros al mes, setecientos veinte mil al año.
+Porque crece a toda velocidad, y crecer cuesta. En dos mil veinticinco invirtió setecientos setenta y cinco millones de euros. Sus ingresos subieron un diecisiete por ciento.
 
-Ahora pon que de esos tres mil solo mil van con algo de regularidad, y que se reparten entre las catorce horas que abres, de lunes a domingo. En hora punta tienes doscientas personas dentro. Y en hora punta es cuando la gente se queja de que hay que hacer cola para el banco de pesas.
+Y su deuda también: mil ciento trece millones de euros. Si se cuentan los alquileres que tiene comprometidos, más de tres mil millones.
 
-Con esos mismos tres mil socios, si de repente la mitad decidiera ir tres veces por semana, tu gimnasio sería físicamente inviable. No cabrían. Tendrías que ampliar la sala, comprar más máquinas y contratar más gente — con exactamente el mismo ingreso.
+Con un margen de un uno por ciento y esa deuda, hay un número que vale oro. No cuántas veces vas. Cuánto tiempo sigues pagando.
 
-El gimnasio hace exactamente el mismo cálculo que hace una aerolínea con el overbooking, o un banco con tu dinero: sabe que no vais a venir todos a la vez, y vende contando con eso.
+En dos mil veinticuatro, un socio de Básic Fit seguía apuntado de media veintitrés meses. En dos mil veinticinco, veinticuatro. Un mes más por cada socio. Multiplícalo por casi cinco millones de socios en sus clubes propios, y a casi veinticinco euros el mes.
 
-Con una diferencia importante, y es la que hace que este negocio sea especial.
+Para Básic Fit, el gran enemigo no es el socio que no va. Es el socio que se da de baja.
 
-Al banco le cuesta dinero que le pidas tu depósito. A la aerolínea le cuesta dinero que aparezcas. **Al gimnasio le cuesta dinero que vayas.** Gastas agua caliente, desgastas la máquina, ocupas un sitio, necesitas más monitores y más limpieza.
+Y no para de comprar. En octubre de dos mil veinticinco anunció la compra de la alemana Cléver Fit: ciento sesenta millones de euros al contado y hasta quince más en tres años. Cléver Fit tenía cuatrocientos noventa y tres clubes en siete países. Casi todos, franquicias.
 
-Tu mejor cliente es el que paga y no aparece. Y tú, como dueño, no puedes decirlo en voz alta ni puedes montar el negocio de otra forma.
+Con ella, Básic Fit se convirtió en la mayor franquicia de fitness de Europa. Y estudia franquiciar su propia marca en Francia, en Alemania y en España. Eso sí, según el banco UBS, tras la compra rebajó su objetivo de aperturas propias para dos mil veintiséis: de cien a cincuenta.
 
----
+Y en España la pelea es enorme. Según el informe de España Activa y Deloit, el negocio del fitness movió tres mil doscientos treinta y cinco millones de euros en dos mil veinticinco. Hay unos siete millones de abonados. El dieciséis coma cinco por ciento de los mayores de quince años.
 
-## CAPÍTULO 4 — La cuesta de enero · 7:00 a 8:40
+Y las cadenas, que son solo el treinta y uno por ciento de los gimnasios, se quedan con el sesenta y ocho por ciento de los abonados. Según la consultora DBK, en dos mil veinticuatro las cinco primeras cadenas ya tenían el treinta y siete por ciento del mercado. Y las diez primeras, más de la mitad.
 
-Hay un mes que decide el año entero.
+Pero aquí viene lo raro. Según Xataka, las quince grandes cadenas españolas acumularon más de cuatrocientos veinte millones de euros de pérdidas entre dos mil veinte y dos mil veintitrés. En dos mil veintitrés, solo cinco de ellas ganaron dinero.
 
-En enero entra una avalancha de gente. Propósitos de año nuevo, la ropa que aprieta, la foto de las fiestas. Es el mes de más altas del año, con diferencia.
+Y aun así, los fondos se las pelean.
 
-Y es también el mes en que más gente se va: la rotación estacional llega a picos en torno al cuarenta por ciento en enero.
+Viva Yim es propiedad de un fondo estadounidense. Según Xataka, compró en dos mil veinticuatro Altafit y Esmart Fit. Y en dos mil veinticinco, otras siete cadenas más. Y en abril de dos mil veintiséis, con el visto bueno de Competencia, se quedó con Sinéryim.
 
-Es decir: enero te trae la mitad de tu clientela nueva y te confirma que la del año pasado ya no está.
+El resultado: más de cuatrocientos cincuenta clubes en España y Portugal, cerca de un millón de socios y más de doscientos setenta millones de euros de facturación.
 
-Por eso los gimnasios low cost hacen lo que hacen. Cuota de entrada de cuatro con noventa y nueve las primeras semanas. Matrícula regalada. Meses gratis. **Están comprando el hábito**, porque saben que el que aguanta el primer mes se queda muchos meses.
+¿Por qué Sinéryim? Mira sus números. Nació en Málaga en dos mil trece.
 
-Y saben también el reverso: el socio que en su primer mes apenas aparece está prácticamente perdido. La inmensa mayoría de esos se dan de baja antes de medio año.
+En dos mil veinticinco ingresó setenta y dos coma dos millones de euros, un cuarenta y cuatro por ciento más. Y su beneficio antes de amortizaciones e intereses fue de veintisiete coma un millones. En el último trimestre, su margen llegó al cuarenta por ciento.
 
-Ese primer mes no es marketing. Es el negocio decidiéndose.
+Ciento sesenta clubes, más de trescientos mil socios y cuotas de veinte a cuarenta euros al mes. Llegó a abrir un gimnasio cada nueve días. Haciendo la división, salen unos mil ochocientos setenta y cinco socios por club.
 
----
+Es decir: en ese último trimestre, de cada diez euros que pagaban los socios, cuatro quedaban como margen antes de pagar la deuda y las amortizaciones.
 
-## CAPÍTULO 5 — La fuga · 8:40 a 10:30
+Hay un último ingrediente: lo que cuesta irse.
 
-Y aquí llega el número que hunde a los gimnasios que no lo entienden.
+En enero de dos mil veinticinco, la ocu de Málaga denunció que en los gimnasios low cost hay permanencias muy largas que dificultan darse de baja sin penalización. Y que, en la mayoría de los casos, el contrato se firma en una pantalla y el cliente se va sin copia. La ocu no nombró a ninguna cadena. Y es una denuncia, no una sanción.
 
-**La rotación media anual de un gimnasio ronda el treinta por ciento.** En Estados Unidos, la vida media de un socio se mide en torno a los ocho meses y medio.
+Lo que sí dice la ley es que una penalización desproporcionada por cancelar es abusiva. Y si contratas por internet, tienes catorce días para echarte atrás.
 
-Ocho meses y medio. Eso significa que, si no haces nada, **cada año tienes que volver a llenar un tercio de tu gimnasio solo para quedarte igual.**
+Así que, ¿quién paga el gimnasio de veinte euros al mes?
 
-No para crecer. Para quedarte igual.
+No lo paga el que va. El que va todos los días es el cliente más caro que tiene.
 
-Y captar a un socio nuevo cuesta dinero: publicidad, promoción, la matrícula que regalas, el mes que no cobras. Retener al que ya tienes no cuesta casi nada en comparación.
+Lo paga el que se apuntó pensando que iría nueve veces al mes y fue cuatro. El que siguió pagando dos meses después de su última visita. El que no echó la cuenta del recibo número trece.
 
-Por eso el trabajo de verdad de un gimnasio no está en la sala. Está en el mes uno: llamar al que no ha venido, meterlo en una clase, ponerle un plan, hacer que conozca a alguien allí dentro. Los gimnasios que hacen eso bien retienen mucho más, y los que no lo hacen viven en una rueda de captar y perder que no para nunca.
+El gimnasio no te vende ejercicio. Te vende la persona que crees que vas a ser.
 
-Un gimnasio no se muere por no tener clientes. **Se muere por tener siempre los mismos meses de vida por cliente.**
+Y mientras esa persona no aparezca, las luces siguen encendidas. Con tu dinero.
 
----
 
-## CAPÍTULO 5b — Donde está el margen de verdad · 10:30 a 11:40
+## Fuentes consultadas (dossier completo en `GIMNASIO/investigacion.md`)
 
-Con la cuota sola, las cuentas de un gimnasio son ajustadas. El margen bueno está en lo que vendes **encima** de la cuota.
-
-El entrenador personal. Las clases dirigidas de pago. La nutrición, la fisioterapia, los suplementos, la taquilla, la máquina de bebidas.
-
-Y ahí hay una asimetría preciosa para el dueño: **ese extra lo compra justo el socio que sí viene.** El que no aparece te paga veinte euros y ya. El que viene cuatro veces por semana te paga veinte, más el entrenador, más las clases, más la bebida de después.
-
-O sea que el negocio tiene dos clientes buenos por motivos opuestos: el que no viene nunca, porque no te cuesta nada; y el que viene siempre, porque te compra todo lo demás.
-
-El malo es el de en medio. El que viene lo justo para gastarte agua caliente y desgastar la máquina, no compra nada extra, y a los siete meses se da de baja.
-
----
-
-## CAPÍTULO 6 — Por qué ganó el low cost · 11:40 a 12:50
-
-Con todo lo anterior en la cabeza, ya se entiende por qué el mercado español acabó donde acabó.
-
-Si tu ingreso depende de tener muchísimos socios que apenas vienen, entonces el precio tiene que ser lo bastante bajo como para que **no duela dejarlo puesto.**
-
-Ahí está la clave de la cuota de veinte euros. No es que sea barato hacer ejercicio. Es que veinte euros al mes es la cantidad exacta que mucha gente no se molesta en cancelar.
-
-Y el mercado se llenó. En España hay del orden de treinta y seis marcas de gimnasio en franquicia y más de trescientos treinta centros franquiciados, con Altafit, McFit y Basic-Fit entre las que reparten la cabeza.
-
-Las cuotas quedaron ancladas ahí abajo: en el entorno de veinte a veinticinco euros al mes en las tarifas básicas, y ofertas de entrada por debajo de cinco euros las primeras semanas.
-
-Eso deja al gimnasio de barrio, el de toda la vida, en una posición imposible: no puede competir en precio porque no tiene volumen, y no puede competir en volumen porque no tiene local.
-
-O eres muy grande y muy barato, o eres muy pequeño y muy caro. **En medio no hay sitio.**
-
----
-
-## CAPÍTULO 7 — El giro · 12:00 a 12:50
-
-Has firmado el alquiler a diez años. Has puesto las máquinas. Has contratado al equipo.
-
-Y el cliente por el que has pagado todo eso se va **con un clic**, desde el móvil, sin dar explicaciones y sin coste.
-
-Ahí está la asimetría de este negocio, y es brutal. Tus compromisos son largos: el arrendamiento, la financiación de los equipos, los contratos del personal. El compromiso de tu cliente dura treinta días.
-
-Lo que de verdad tienes no es una cartera de socios. Tienes **un local caro lleno de hierro que se deprecia, y una lista de gente que puede irse este mes.**
-
----
-
-## CIERRE — El veredicto · 12:50 a 13:30
-
-Entonces, ¿cuánto cuesta tener un gimnasio?
-
-En España, del orden de ciento cuarenta y seis mil euros de inversión media por centro en franquicia, para una facturación media en el entorno de los doscientos sesenta y cinco mil al año. En Estados Unidos, entre cuatrocientos sesenta mil y novecientos mil dólares en el formato pequeño, y hasta más de cinco millones en el grande.
-
-Y después, todos los meses, lo mismo: alquiler, luz, personal, mantenimiento y reposición de máquinas. Un suelo de gasto que no se mueve.
-
-Contra eso tienes un ingreso que depende de dos cosas que no controlas del todo: cuánta gente se apunta en enero, y cuánta sigue pagando en junio.
-
-Y hay una tercera que sí controlas, y es la única palanca de verdad que tienes: **cuántos meses aguanta cada socio.** Si consigues que tu media pase de ocho meses a doce, has subido tus ingresos un cincuenta por ciento sin captar a nadie nuevo, sin bajar el precio y sin comprar una máquina más.
-
-Ningún otro botón de este negocio mueve tanto.
-
-El negocio no es el gimnasio. El gimnasio es el escenario. **El negocio es la diferencia entre lo que la gente cree que va a hacer y lo que acaba haciendo** — y tú cobras esa diferencia todos los meses.
-
-Ese es el precio de ser el dueño de un gimnasio: montas un sitio para que la gente vaya, y ganas dinero cuando no va.
-
----
-
-## Fuentes — pendiente de verificar antes de grabar
-
-Escrito desde fuentes públicas. **Ninguna cifra debe grabarse sin confirmarla.** Ordenadas por riesgo.
-
-| Dato | Dónde confirmarlo | Riesgo |
-|---|---|---|
-| ~1 de cada 5 va 3+ veces/semana; ~2 de cada 3 apenas usan el abono | Informes del sector (HFA/IHRSA). **Verificado como ampliamente citado**, pero el 67 % original viene de un artículo de prensa antiguo, no de un estudio primario | Medio |
-| Rotación media anual ~30 %; vida media del socio ~8,6 meses (EE. UU.) | Mismos informes | Medio |
-| Pico de rotación ~40 % en enero | Mismos informes | Medio |
-| «La inmensa mayoría» de los que apenas van el primer mes se dan de baja en 6 meses | Mismos informes. **Se ha quitado el 80 % a propósito**: la cifra circula sin fuente primaria y en este canal una cifra sin respaldo cuesta más de lo que aporta | Bajo |
-| Anytime Fitness: 458.000–908.000 $ de inversión; canon 42.500 $; 699 $/mes de royalty; 600 $/mes de marketing | Documento FDD de Anytime Fitness (último año disponible) | Bajo |
-| Planet Fitness: 1,28–5,39 M$ de inversión; canon 40.000 $; local de 18.000–25.000 pies²; alquiler 250.000–700.000 $/año | Documento FDD de Planet Fitness | Bajo |
-| España: inversión media ~145.957 € y facturación media ~264.957 € por centro franquiciado | Informe Franquicias España 2026. **Corregido**: la versión anterior decía 180.000/380.000, de un artículo de prensa suelto y más antiguo | Bajo |
-| España: ~36 marcas en franquicia y 330+ centros franquiciados | Informe Franquicias España 2026. **Corregido**: antes decía «259 gimnasios low cost», dato más viejo y de otra definición | Bajo |
-| Cuotas: 19,99–24,99 €/mes y ofertas de entrada por debajo de 5 € | Webs de las propias cadenas, hoy | Bajo |
-
-**Sobre las cuotas del capítulo 6:** va dicho como una banda —«en el entorno de veinte a veinticinco euros»— y no como una cifra exacta, porque las tarifas cambian cada temporada y una cifra fija envejece mal en un vídeo que va a estar años online.
-
----
-
-## Notas para el montaje
-
-Lo que se puede enseñar, y lo que tiene que ser gráfico:
-
-- Sala llena en enero contra sala vacía en agosto. Es el episodio en dos planos.
-- **2 de cada 3 que no van.** Un `reparto`, y es el gancho.
-- Capacidad de la sala contra número de socios: 300 contra 3.000. Un `barras` de dos elementos, y no hace falta nada más.
-- Los 458.000 $ contra los 5,39 M$ de las dos franquicias. Otro `barras`.
-- 180.000 € invertidos contra 380.000 € facturados. Otro `barras`, y este es el cierre.
-- La rotación del 30 % anual. Un `anillo`.
-- Los 8,6 meses de vida media del socio. Un `contador`.
-
-Metraje que hace falta y no está en ningún pool: sala de pesas, cinta de correr, mancuernas, clase colectiva, vestuario, torno de entrada, recepción de gimnasio, gimnasio vacío, persona cansada, básculas, mancuerna en el suelo.
+- https://eml.berkeley.edu/~ulrike/Papers/gym.pdf
+- https://ideas.repec.org/a/aea/aecrev/v96y2006i3p694-719.html
+- https://filings.xbrl.org/724500HUXGTQC07CAZ61/2025-12-31/ESEF/NL/0/724500HUXGTQC07CAZ61-2025-12-31-1-en/reports/724500HUXGTQC07CAZ61-2025-12-31-1-en.html
+- https://quartr.com/events/basic-fit-n-v-bfit-q4-2025_3YBhKsD4
+- https://ng.investing.com/news/earnings/basicfit-posts-16-revenue-rise-adds-218000-members-confirms-fy25-targets-2150798
+- https://quartr.com/events/basic-fit-n-v-bfit-q1-2025-tu_3YBhy7lJ
+- https://www.basic-fit.com/es-es/home
+- https://ng.investing.com/news/stock-market-news/basicfit-shares-down-after-175-mln-clever-fit-deal-ubs-notes-slower-rollout-2165257
+- https://www.europeactive.eu/blog/news-2/partner-spotlight-basic-fit-acquires-clever-fit-entering-franchise-market-and-securing-german-market-leadership-122
+- https://www.brusselstimes.com/1814786/basic-fit-becomes-europes-largest-gym-chain-after-clever-fit-deal
+- https://en.wikipedia.org/wiki/Planet_Fitness
+- https://www.deloitte.com/es/es/services/consulting/perspectives/informe-sector-fitness-en-espana.html
+- https://www.bolsamania.com/noticias/empresas/economia--el-sector-fitness-supera-los-3200-millones-en-2025-y-los-8-millones-de-usuarios-segun-espana-activa--22368264.html
+- https://www.dbk.es/en/detalle-nota/gimnasios-2026
+- https://www.xataka.com/magnet/gimnasio-se-ha-convertido-nuevo-supermercado-vivagym-compra-synergym-crea-primer-gigante-iberico-fitness
+- https://www.healthclubmanagement.co.uk/health-club-management-features/Research-Record-highs/38441
+- https://www.elespanol.com/malaga/20260428/vivagym-absorbe-synergym-crea-gigante-fitness-gimnasios-sede-malaga/1003744225136_0.html
+- https://www.healthclubmanagement.co.uk/health-club-management-news/VivaGym-becomes-dominant-force-in-Iberia-with-Synergym-acquisition/362895
+- https://www.xataka.com/magnet/competencia-acaba-aprobar-que-cada-vez-gimnasios-espana-sean-realidad-gimnasio
+- https://www.elespanol.com/malaga/economia/20260222/imperio-sergey-leonard-crearon-synergym-malaga-cadena-low-cost-gimnasios-toda-espana-dl/1003744138910_0.html
+- https://www.eldebate.com/espana/andalucia/malaga/20260216/empresa-malaguena-aspira-ganar-100-millones-euros-moldeando-musculos-clientes_384410.html
+- https://en.wikipedia.org/wiki/New_Year%27s_resolution
+- https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/gimnasiosmalaga280125
+- https://www.ocu.org/reclamar/lista-reclamaciones-publicas/reclamaci-C3-B3n-formal-contra-basi/1e97722cb47794a001
+- https://www.genbeta.com/actualidad/multazo-a-gimnasio-madrid-grabar-clases-movil-aepd-no-encontro-autorizacion-contrato

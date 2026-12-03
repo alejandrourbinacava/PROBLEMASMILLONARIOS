@@ -1,0 +1,8820 @@
+{
+ "fps": 25,
+ "total": 13410,
+ "marca": {
+  "nombre": "SHEIN",
+  "color": "#111111",
+  "claro": "#FFF0F6",
+  "oscuro": "#111111",
+  "acento": "#FF6FB0",
+  "estilo": {
+   "nombre": "vox_jh_shein",
+   "cortes": [
+    "corte"
+   ],
+   "grano": 0.06,
+   "vineta": 0.2
+  }
+ },
+ "escenas": [
+  {
+   "id": "e00_anim",
+   "f0": 0,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Kantar vía Modaes, 23-01-2024",
+   "pasos": [
+    0,
+    74
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "España, 2023",
+      "x": 120,
+      "y": 900,
+      "tam": 76,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        122,
+        952
+       ],
+       [
+        482,
+        952
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "fijo": true,
+      "k": "traza",
+      "dt": 16
+     },
+     {
+      "t": "Más gente compra ropa en una tienda que no tiene tiendas",
+      "x": 124,
+      "y": 994,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "dt": 20
+     },
+     {
+      "t": "…que en Pull&Bear",
+      "x": 124,
+      "y": 790,
+      "color": "rojo",
+      "tam": 44,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 1
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 190,
+   "fondoClip": [
+    {
+     "src": "busy_shopping_street_90.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e01_anim",
+   "f0": 190,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Kantar vía Modaes, 23-01-2024 · Kantar vía Modaes, 20-02-2025",
+   "pasos": [
+    4,
+    178,
+    248,
+    383
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Compradores de moda en España",
+      "x": 960,
+      "y": 140,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "src": "g_portatil",
+      "x": 520,
+      "y": 560,
+      "w": 520,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "src": "g_camisa",
+      "x": 384.79999999999995,
+      "y": 352.2325783972126,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "dt": 12
+     },
+     {
+      "src": "g_camiseta",
+      "x": 520.0,
+      "y": 352.2325783972126,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "dt": 16
+     },
+     {
+      "src": "g_jersey",
+      "x": 655.2,
+      "y": 352.2325783972126,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "dt": 20
+     },
+     {
+      "src": "g_maniqui",
+      "x": 384.79999999999995,
+      "y": 475.5672473867596,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "dt": 24
+     },
+     {
+      "src": "g_camisa",
+      "x": 520.0,
+      "y": 475.5672473867596,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "dt": 28
+     },
+     {
+      "src": "g_jersey",
+      "x": 655.2,
+      "y": 475.5672473867596,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "dt": 32
+     },
+     {
+      "t": "Shein",
+      "x": 520,
+      "y": 620,
+      "tam": 56,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 10
+     },
+     {
+      "x": 1400,
+      "y": 360,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "p": 1
+     },
+     {
+      "t": "Pull&Bear",
+      "x": 1400,
+      "y": 620,
+      "tam": 56,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "2023 · según el panel de Kantar",
+      "x": 960,
+      "y": 700,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "x": 300,
+      "y": 790,
+      "w": 521,
+      "color": "rojo",
+      "h": 70,
+      "dur": 30,
+      "k": "barra",
+      "dt": 10
+     },
+     {
+      "t": "5,21 M",
+      "x": 911,
+      "y": 790,
+      "tam": 50,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 36
+     },
+     {
+      "x": 1060,
+      "y": 790,
+      "w": 420,
+      "color": "azul",
+      "h": 70,
+      "dur": 30,
+      "k": "barra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "4,20 M",
+      "x": 1570,
+      "y": 790,
+      "tam": 50,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "t": "2024",
+      "x": 960,
+      "y": 900,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "t": "Pull&Bear: fuera del top 10",
+      "x": 1400,
+      "y": 960,
+      "color": "azul",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "x": 300,
+      "y": 960,
+      "w": 585,
+      "color": "rojo",
+      "h": 70,
+      "dur": 30,
+      "k": "barra",
+      "p": 3
+     },
+     {
+      "t": "5,85 M",
+      "x": 975,
+      "y": 960,
+      "tam": 50,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 26
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 620,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 650,
+   "fondoClip": [
+    {
+     "src": "clothes_shop_assistant_customer_d0.mp4",
+     "desde": 0.0,
+     "rate": 0.614,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e02_anim",
+   "f0": 650,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "FashionUnited, 17-03-2026 · Modaes",
+   "pasos": [
+    4,
+    58,
+    201
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Pero esto no es la historia de *un hundimiento*",
+      "x": 960,
+      "y": 160,
+      "tam": 66,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 40,
+      "k": "titulo"
+     },
+     {
+      "src": "g_perchero",
+      "x": 470,
+      "y": 980,
+      "w": 560,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "t": "Pull&Bear · 2025",
+      "x": 1300,
+      "y": 330,
+      "tam": 52,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "2.546 M€",
+      "x": 1300,
+      "y": 480,
+      "tam": 130,
+      "a": "c",
+      "color": "tinta",
+      "k": "cifra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "en ventas",
+      "x": 1300,
+      "y": 580,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "+3 %",
+      "x": 1300,
+      "y": 660,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "1.er semestre de 2026",
+      "x": 1300,
+      "y": 800,
+      "tam": 48,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "Casi +9 %",
+      "x": 1300,
+      "y": 880,
+      "color": "rojo",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 947
+  },
+  {
+   "id": "e03_anim",
+   "f0": 947,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    46,
+    107
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_perchero",
+      "x": 480,
+      "y": 820,
+      "w": 440,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "t": "una cadena que sigue creciendo",
+      "x": 480,
+      "y": 880,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "src": "g_portatil",
+      "x": 1440,
+      "y": 700,
+      "w": 520,
+      "k": "foto",
+      "p": 1
+     },
+     {
+      "src": "g_camisa",
+      "x": 1304.8,
+      "y": 492.2325783972126,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "src": "g_camiseta",
+      "x": 1440.0,
+      "y": 492.2325783972126,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "src": "g_jersey",
+      "x": 1575.1999999999998,
+      "y": 492.2325783972126,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "src": "g_maniqui",
+      "x": 1304.8,
+      "y": 615.5672473867596,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "src": "g_camisa",
+      "x": 1440.0,
+      "y": 615.5672473867596,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "src": "g_jersey",
+      "x": 1575.1999999999998,
+      "y": 615.5672473867596,
+      "w": 76.46749477351918,
+      "k": "foto",
+      "p": 1,
+      "dt": 28
+     },
+     {
+      "t": "una web china que llega a más españoles",
+      "x": 1440,
+      "y": 880,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "¿Cómo encajan *las dos cosas*?",
+      "x": 960,
+      "y": 200,
+      "tam": 84,
+      "a": "c",
+      "marca": 2,
+      "dtMarca": 14,
+      "k": "titulo",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 520,
+      "z": 1.0,
+      "dur": 20
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 1099
+  },
+  {
+   "id": "e04_anim",
+   "f0": 1099,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    71,
+    142
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "El viaje",
+      "x": 960,
+      "y": 170,
+      "tam": 60,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "src": "g_perchero",
+      "x": 360,
+      "y": 450,
+      "w": 240,
+      "k": "foto",
+      "dt": 2
+     },
+     {
+      "x": 360,
+      "y": 500,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "dt": 4
+     },
+     {
+      "t": "La familia Inditex",
+      "x": 360,
+      "y": 600,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        420,
+        500
+       ],
+       [
+        860,
+        500
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "src": "g_jersey",
+      "x": 960,
+      "y": 450,
+      "w": 170,
+      "k": "foto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "x": 960,
+      "y": 500,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "Un barrio de Cantón",
+      "x": 960,
+      "y": 600,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "t": "«la Coruña de China»",
+      "x": 960,
+      "y": 690,
+      "tam": 48,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "pts": [
+       [
+        1020,
+        500
+       ],
+       [
+        1460,
+        500
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 2
+     },
+     {
+      "x": 1560,
+      "y": 500,
+      "r": 14,
+      "color": "tinta",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "Una aduana: 3 €",
+      "x": 1560,
+      "y": 600,
+      "color": "ama",
+      "tam": 40,
+      "a": "c",
+      "tinta": "tinta",
+      "k": "pildora",
+      "p": 2,
+      "dt": 18
+     },
+     {
+      "src": "g_paquete",
+      "x": 1560,
+      "y": 420,
+      "w": 220,
+      "k": "foto",
+      "p": 2,
+      "dt": 22
+     }
+    ],
+    "cam": [
+     {
+      "x": 760,
+      "y": 520,
+      "z": 1.05
+     },
+     {
+      "p": 2,
+      "x": 1060,
+      "y": 520,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 1306
+  },
+  {
+   "id": "e05_anim",
+   "f0": 1306,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 1",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "La tienda *de toda la vida*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Pull&Bear, una de las cadenas de Inditex",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 1484,
+   "fondoClip": [
+    {
+     "src": "clothes_shop_assistant_customer_d0.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e06_anim",
+   "f0": 1484,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "FashionUnited, 17-03-2026 · Vozpópuli",
+   "pasos": [
+    4,
+    115,
+    155,
+    230
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Grupo Inditex · 2025",
+      "x": 520,
+      "y": 170,
+      "tam": 56,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "39.864 M€",
+      "x": 520,
+      "y": 330,
+      "tam": 120,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "en ventas",
+      "x": 520,
+      "y": 420,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "6.220 M€",
+      "x": 520,
+      "y": 560,
+      "tam": 120,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "de beneficio",
+      "x": 520,
+      "y": 650,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "x": 1380,
+      "y": 380,
+      "w": 600,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     },
+     {
+      "t": "En España: más de +8 %",
+      "x": 1380,
+      "y": 640,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "1.er semestre de 2026",
+      "x": 1380,
+      "y": 780,
+      "tam": 46,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "t": "2.980 M€",
+      "x": 1380,
+      "y": 880,
+      "tam": 100,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "su mayor beneficio en un semestre",
+      "x": 1380,
+      "y": 980,
+      "tam": 46,
+      "a": "c",
+      "k": "nota",
+      "p": 3,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 600,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 1861,
+   "fondoClip": [
+    {
+     "src": "busy_shopping_street_90.mp4",
+     "desde": 0.0,
+     "rate": 0.618,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e07_anim",
+   "f0": 1861,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "FashionUnited, 17-03-2026",
+   "pasos": [
+    4,
+    100,
+    210,
+    300,
+    365,
+    397
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Cuánto crecieron sus ventas en 2025",
+      "x": 900,
+      "y": 150,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "x": 620,
+      "y": 300,
+      "w": 610.0,
+      "etiqueta": "Bershka",
+      "valor": "+12,2 %",
+      "color": "azul",
+      "h": 70,
+      "tamE": 40,
+      "tamV": 50,
+      "k": "barra",
+      "p": 1
+     },
+     {
+      "t": "ventas: 3.286 M€",
+      "x": 1680,
+      "y": 300,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "x": 620,
+      "y": 420,
+      "w": 635.0,
+      "etiqueta": "Stradivarius",
+      "valor": "+12,7 %",
+      "color": "azul",
+      "h": 70,
+      "tamE": 40,
+      "tamV": 50,
+      "k": "barra",
+      "p": 2
+     },
+     {
+      "t": "ventas: 3.002 M€",
+      "x": 1680,
+      "y": 420,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "x": 620,
+      "y": 540,
+      "w": 775.0,
+      "etiqueta": "Oysho",
+      "valor": "+15,5 %",
+      "color": "azul",
+      "h": 70,
+      "tamE": 40,
+      "tamV": 50,
+      "k": "barra",
+      "p": 3
+     },
+     {
+      "x": 620,
+      "y": 660,
+      "w": 155.0,
+      "etiqueta": "Pull&Bear",
+      "valor": "+3,1 %",
+      "color": "rojo",
+      "h": 70,
+      "tamE": 40,
+      "tamV": 50,
+      "colorE": "rojo",
+      "k": "barra",
+      "p": 4
+     },
+     {
+      "x": 620,
+      "y": 780,
+      "w": 50.0,
+      "etiqueta": "Zara",
+      "valor": "+1 %",
+      "color": "texto",
+      "h": 70,
+      "tamE": 40,
+      "tamV": 50,
+      "k": "barra",
+      "p": 5
+     },
+     {
+      "x": 500,
+      "y": 660,
+      "rx": 170,
+      "ry": 60,
+      "k": "circulo",
+      "p": 5,
+      "dt": 10
+     },
+     {
+      "t": "las que menos crecieron",
+      "x": 1100,
+      "y": 900,
+      "tam": 52,
+      "a": "c",
+      "k": "nota",
+      "p": 5,
+      "dt": 20
+     },
+     {
+      "src": "g_perchero",
+      "x": 1660,
+      "y": 1020,
+      "w": 280,
+      "k": "foto",
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 4,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 2336
+  },
+  {
+   "id": "e08_anim",
+   "f0": 2336,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "FashionUnited, 17-03-2026 · Forbes · The Objective",
+   "pasos": [
+    4,
+    141,
+    208
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Pull&Bear · beneficio antes de impuestos, 2025",
+      "x": 960,
+      "y": 150,
+      "tam": 52,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "422 M€",
+      "x": 560,
+      "y": 380,
+      "tam": 150,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "−7,9 %",
+      "x": 560,
+      "y": 520,
+      "color": "rojo",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora",
+      "dt": 14
+     },
+     {
+      "t": "La única cadena del grupo que baja",
+      "x": 560,
+      "y": 620,
+      "color": "azul",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "dt": 20
+     },
+     {
+      "t": "−36 M€",
+      "x": 1340,
+      "y": 380,
+      "tam": 120,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "frente al año anterior",
+      "x": 1340,
+      "y": 480,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "src": "g_persiana",
+      "x": 1340,
+      "y": 1000,
+      "w": 300,
+      "k": "foto",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "791 tiendas · 9 menos",
+      "x": 760,
+      "y": 860,
+      "tam": 56,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 600,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 2634
+  },
+  {
+   "id": "e09_anim",
+   "f0": 2634,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "FashionUnited, 17-03-2026",
+   "pasos": [
+    4,
+    48,
+    166
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Pull&Bear no se muere. *Se queda atrás*",
+      "x": 960,
+      "y": 180,
+      "tam": 76,
+      "a": "c",
+      "marca": 1,
+      "dtMarca": 6,
+      "k": "titulo"
+     },
+     {
+      "t": "frente a hermanas que buscan al mismo cliente joven",
+      "x": 960,
+      "y": 290,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "x": 560,
+      "y": 640,
+      "w": 640,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "t": "Bershka y Stradivarius",
+      "x": 1380,
+      "y": 500,
+      "tam": 50,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "× 4",
+      "x": 1380,
+      "y": 660,
+      "tam": 170,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "crecieron cuatro veces más rápido",
+      "x": 1380,
+      "y": 790,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 990,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 2886,
+   "fondoClip": [
+    {
+     "src": "busy_shopping_street_90.mp4",
+     "desde": 0.0,
+     "rate": 0.906,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e10_anim",
+   "f0": 2886,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    88
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Otra tienda en el bolsillo",
+      "x": 120,
+      "y": 900,
+      "tam": 76,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        122,
+        952
+       ],
+       [
+        902,
+        952
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "fijo": true,
+      "k": "traza",
+      "dt": 16
+     },
+     {
+      "t": "una que no cierra nunca",
+      "x": 124,
+      "y": 994,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "p": 1
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 3011,
+   "fondoClip": [
+    {
+     "src": "woman_smiling_phone_hand_106.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e11_anim",
+   "f0": 3011,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 2",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Una tienda *sin tiendas*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Shein: nace en China en 2012 · sede en Singapur desde 2021",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 3191,
+   "fondoClip": [
+    {
+     "src": "online_shopping_phone_hands_parcel_62.mp4",
+     "desde": 0.0,
+     "rate": 0.849,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e12_anim",
+   "f0": 3191,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Modaes (borrador del folleto) · cuenta nuestra",
+   "pasos": [
+    4,
+    144,
+    205,
+    247
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "según el borrador del folleto de salida a bolsa · 1.er trimestre de 2026",
+      "x": 960,
+      "y": 120,
+      "tam": 26,
+      "a": "c",
+      "k": "texto"
+     },
+     {
+      "src": "g_portatil",
+      "x": 620,
+      "y": 800,
+      "w": 760,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "src": "g_camisa",
+      "x": 422.40000000000003,
+      "y": 500.0322299651568,
+      "w": 111.76018466898951,
+      "k": "foto",
+      "dt": 12
+     },
+     {
+      "src": "g_camiseta",
+      "x": 620.0,
+      "y": 500.0322299651568,
+      "w": 111.76018466898951,
+      "k": "foto",
+      "dt": 16
+     },
+     {
+      "src": "g_jersey",
+      "x": 817.6,
+      "y": 500.0322299651568,
+      "w": 111.76018466898951,
+      "k": "foto",
+      "dt": 20
+     },
+     {
+      "src": "g_maniqui",
+      "x": 422.40000000000003,
+      "y": 680.2905923344947,
+      "w": 111.76018466898951,
+      "k": "foto",
+      "dt": 24
+     },
+     {
+      "src": "g_camisa",
+      "x": 620.0,
+      "y": 680.2905923344947,
+      "w": 111.76018466898951,
+      "k": "foto",
+      "dt": 28
+     },
+     {
+      "src": "g_jersey",
+      "x": 817.6,
+      "y": 680.2905923344947,
+      "w": 111.76018466898951,
+      "k": "foto",
+      "dt": 32
+     },
+     {
+      "t": "4.700",
+      "x": 1450,
+      "y": 370,
+      "tam": 170,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "diseños nuevos al día, de media",
+      "x": 1450,
+      "y": 480,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "≈ 196",
+      "x": 1450,
+      "y": 640,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "por hora",
+      "x": 1450,
+      "y": 730,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "src": "g_reloj",
+      "x": 1300,
+      "y": 900,
+      "w": 110,
+      "k": "foto",
+      "p": 3
+     },
+     {
+      "t": "≈ 26",
+      "x": 1480,
+      "y": 850,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "en los 8 minutos de este vídeo (cuenta nuestra)",
+      "x": 1420,
+      "y": 975,
+      "tam": 42,
+      "a": "c",
+      "k": "nota",
+      "p": 3,
+      "dt": 16
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 1000,
+      "y": 600,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 3571
+  },
+  {
+   "id": "e13_anim",
+   "f0": 3571,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Sacra · Yicai",
+   "pasos": [
+    4,
+    118
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Cómo, sin llenar almacenes de ropa *que nadie quiere*?",
+      "x": 960,
+      "y": 170,
+      "tam": 66,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 40,
+      "k": "titulo"
+     },
+     {
+      "x": 620,
+      "y": 590,
+      "w": 720,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "t": "Probar y repetir",
+      "x": 1400,
+      "y": 560,
+      "color": "rojo",
+      "tam": 60,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "como lo llaman en el sector",
+      "x": 1400,
+      "y": 660,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 990,
+      "y": 540,
+      "z": 1.0,
+      "dur": 20
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 3759,
+   "fondoClip": [
+    {
+     "src": "warehouse_shelves_boxes_stacked_18.mp4",
+     "desde": 0.18,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e14_anim",
+   "f0": 3759,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Sacra · Yicai",
+   "pasos": [
+    4,
+    62,
+    88,
+    112
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_jersey",
+      "x": 250,
+      "y": 540,
+      "w": 120,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "src": "g_jersey",
+      "x": 330,
+      "y": 540,
+      "w": 120,
+      "k": "foto",
+      "dt": 8
+     },
+     {
+      "src": "g_jersey",
+      "x": 410,
+      "y": 540,
+      "w": 120,
+      "k": "foto",
+      "dt": 12
+     },
+     {
+      "t": "tirada pequeña",
+      "x": 330,
+      "y": 600,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        470,
+        460
+       ],
+       [
+        640,
+        460
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "src": "g_portatil",
+      "x": 860,
+      "y": 560,
+      "w": 360,
+      "k": "foto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "src": "g_camisa",
+      "x": 766.4,
+      "y": 413.69947735191636,
+      "w": 52.939034843205576,
+      "k": "foto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "src": "g_camiseta",
+      "x": 860.0,
+      "y": 413.69947735191636,
+      "w": 52.939034843205576,
+      "k": "foto",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "src": "g_jersey",
+      "x": 953.5999999999999,
+      "y": 413.69947735191636,
+      "w": 52.939034843205576,
+      "k": "foto",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "src": "g_maniqui",
+      "x": 766.4,
+      "y": 499.08501742160274,
+      "w": 52.939034843205576,
+      "k": "foto",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "src": "g_camisa",
+      "x": 860.0,
+      "y": 499.08501742160274,
+      "w": 52.939034843205576,
+      "k": "foto",
+      "p": 1,
+      "dt": 28
+     },
+     {
+      "src": "g_jersey",
+      "x": 953.5999999999999,
+      "y": 499.08501742160274,
+      "w": 52.939034843205576,
+      "k": "foto",
+      "p": 1,
+      "dt": 32
+     },
+     {
+      "t": "a la venta",
+      "x": 860,
+      "y": 600,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        1070,
+        460
+       ],
+       [
+        1240,
+        460
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 2
+     },
+     {
+      "t": "¿Se vende?",
+      "x": 1360,
+      "y": 460,
+      "color": "ama",
+      "tam": 44,
+      "a": "c",
+      "tinta": "tinta",
+      "k": "pildora",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1338,
+        560
+       ],
+       [
+        1354,
+        578
+       ],
+       [
+        1386,
+        540
+       ]
+      ],
+      "color": "azul",
+      "w": 8,
+      "dur": 10,
+      "k": "traza",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        1360,
+        620
+       ],
+       [
+        1360,
+        700
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 3
+     },
+     {
+      "src": "g_jersey",
+      "x": 1010,
+      "y": 800,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "src": "g_jersey",
+      "x": 1110,
+      "y": 800,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 9
+     },
+     {
+      "src": "g_jersey",
+      "x": 1210,
+      "y": 800,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "src": "g_jersey",
+      "x": 1310,
+      "y": 800,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 15
+     },
+     {
+      "src": "g_jersey",
+      "x": 1410,
+      "y": 800,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 18
+     },
+     {
+      "src": "g_jersey",
+      "x": 1510,
+      "y": 800,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 21
+     },
+     {
+      "src": "g_jersey",
+      "x": 1610,
+      "y": 800,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 24
+     },
+     {
+      "src": "g_jersey",
+      "x": 1010,
+      "y": 910,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 21
+     },
+     {
+      "src": "g_jersey",
+      "x": 1110,
+      "y": 910,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 24
+     },
+     {
+      "src": "g_jersey",
+      "x": 1210,
+      "y": 910,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 27
+     },
+     {
+      "src": "g_jersey",
+      "x": 1310,
+      "y": 910,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 30
+     },
+     {
+      "src": "g_jersey",
+      "x": 1410,
+      "y": 910,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 33
+     },
+     {
+      "src": "g_jersey",
+      "x": 1510,
+      "y": 910,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 36
+     },
+     {
+      "src": "g_jersey",
+      "x": 1610,
+      "y": 910,
+      "w": 110,
+      "k": "foto",
+      "p": 3,
+      "dt": 39
+     },
+     {
+      "t": "Repetir, ya en grandes cantidades",
+      "x": 1300,
+      "y": 1000,
+      "tam": 48,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 1080,
+      "y": 640,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 3967
+  },
+  {
+   "id": "e15_anim",
+   "f0": 3967,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    62,
+    138
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Te suena?",
+      "x": 960,
+      "y": 150,
+      "tam": 60,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        1080,
+        230
+       ],
+       [
+        1080,
+        900
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "t": "Zara",
+      "x": 560,
+      "y": 280,
+      "color": "azul",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "src": "g_maniqui",
+      "x": 380,
+      "y": 860,
+      "w": 170,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "t": "fabricar poco",
+      "x": 560,
+      "y": 480,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "mirar qué pide la gente",
+      "x": 560,
+      "y": 540,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "reponer rápido",
+      "x": 560,
+      "y": 600,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "t": "Shein",
+      "x": 1500,
+      "y": 280,
+      "color": "rojo",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "La misma idea, *llevada al extremo*",
+      "x": 1500,
+      "y": 520,
+      "tam": 60,
+      "a": "c",
+      "marca": 2,
+      "ancho": 700,
+      "dtMarca": 24,
+      "k": "titulo",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "4.700 diseños nuevos al día",
+      "x": 1500,
+      "y": 700,
+      "tam": 26,
+      "a": "c",
+      "color": "rojo",
+      "k": "texto",
+      "p": 2,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 540,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 4163
+  },
+  {
+   "id": "e16_anim",
+   "f0": 4163,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Chinesellers (boletín sobre comercio chino)",
+   "pasos": [
+    4,
+    128,
+    298
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Panyu, un distrito de Cantón",
+      "x": 900,
+      "y": 150,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "desde 2015, centro de suministro de Shein",
+      "x": 900,
+      "y": 230,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "x": 900,
+      "y": 560,
+      "r": 26,
+      "color": "rojo",
+      "k": "punto",
+      "dt": 6
+     },
+     {
+      "x": 990.0,
+      "y": 560.0,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 2
+     },
+     {
+      "x": 824.8547758548027,
+      "y": 613.4198186765663,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 3
+     },
+     {
+      "x": 909.7477387829377,
+      "y": 472.32228993653996,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 976.951926698653,
+      "y": 636.8084063906215,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 5
+     },
+     {
+      "x": 764.0179348677276,
+      "y": 541.9390155567813,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "x": 1026.1740835752855,
+      "y": 497.8096717473725,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 7
+     },
+     {
+      "x": 858.8489596456093,
+      "y": 679.9327119036196,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "x": 818.7628418369271,
+      "y": 442.38536492130186,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 9
+     },
+     {
+      "x": 1075.2002414409358,
+      "y": 607.6822169446708,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "x": 717.6413810605502,
+      "y": 618.8228328996076,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 11
+     },
+     {
+      "x": 987.1714548331786,
+      "y": 414.43603154510913,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "x": 968.6816379609689,
+      "y": 720.7087839773341,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 13
+     },
+     {
+      "x": 696.1979500538175,
+      "y": 472.53550932003077,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "x": 1139.5819976753442,
+      "y": 517.5636792617208,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 15
+     },
+     {
+      "x": 754.4762038270794,
+      "y": 721.8457374114026,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "x": 861.4371368930684,
+      "y": 357.1016811050624,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 17
+     },
+     {
+      "x": 1118.4061242612638,
+      "y": 695.373488348108,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "x": 606.4893461051745,
+      "y": 572.8609625584314,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 19
+     },
+     {
+      "x": 1113.1270159096039,
+      "y": 393.5253640935575,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "x": 891.126877500068,
+      "y": 800.906163820225,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 21
+     },
+     {
+      "x": 683.7244733538255,
+      "y": 371.1752544419086,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 22
+     },
+     {
+      "x": 1239.7988195150826,
+      "y": 589.3379394160486,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 23
+     },
+     {
+      "x": 613.7654921322364,
+      "y": 717.6904416492737,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "x": 917.8033669546166,
+      "y": 491.3832466441516,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 25
+     },
+     {
+      "x": 952.7446163836349,
+      "y": 627.6178794462712,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 26
+     },
+     {
+      "x": 790.5902283956478,
+      "y": 535.2801375009424,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 27
+     },
+     {
+      "x": 1013.0224481087212,
+      "y": 517.123737482829,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 28
+     },
+     {
+      "x": 850.0519646680162,
+      "y": 658.8132535752744,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 29
+     },
+     {
+      "x": 845.4442728167376,
+      "y": 452.87586213459133,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "x": 1045.4497587095393,
+      "y": 614.60041124961,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 31
+     },
+     {
+      "x": 733.0988869002657,
+      "y": 597.6020680321907,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 32
+     },
+     {
+      "x": 995.880065449451,
+      "y": 438.3203320741301,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 33
+     },
+     {
+      "x": 939.5344437587562,
+      "y": 707.9593768341447,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 34
+     },
+     {
+      "x": 729.9664579914422,
+      "y": 466.10132088234064,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 35
+     },
+     {
+      "x": 1120.5232050730833,
+      "y": 540.5391479634267,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 36
+     },
+     {
+      "x": 746.9755592616117,
+      "y": 694.6636305271418,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 37
+     },
+     {
+      "x": 892.6707832028493,
+      "y": 373.08301430595947,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 38
+     },
+     {
+      "x": 1080.045172188072,
+      "y": 700.3839062846331,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 39
+     },
+     {
+      "x": 630.4204288157644,
+      "y": 548.5642649853613,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 40
+     },
+     {
+      "x": 1118.0683190806963,
+      "y": 424.3132633964133,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 41
+     },
+     {
+      "x": 858.5597870939864,
+      "y": 780.7736290312138,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 42
+     },
+     {
+      "x": 726.9243911104409,
+      "y": 368.6753496424215,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 43
+     },
+     {
+      "x": 1209.8394993765996,
+      "y": 614.2466147467628,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 44
+     },
+     {
+      "x": 612.8940715057701,
+      "y": 683.2550050566005,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 45
+     },
+     {
+      "x": 1005.1915186416878,
+      "y": 313.5555379062124,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 46
+     },
+     {
+      "x": 1047.5550646647748,
+      "y": 803.6087922010909,
+      "r": 8,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 47
+     },
+     {
+      "t": "300–400 proveedores principales a su alrededor",
+      "x": 900,
+      "y": 900,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "t": "esquema",
+      "x": 1180,
+      "y": 340,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "t": "«la Coruña de China»",
+      "x": 1560,
+      "y": 700,
+      "tam": 70,
+      "a": "c",
+      "k": "nota",
+      "p": 2
+     },
+     {
+      "x": 1560,
+      "y": 430,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 540,
+      "z": 1.04
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 4535,
+   "fondoClip": [
+    {
+     "src": "machine_rollers_boxes_factory_40.mp4",
+     "desde": 0.0,
+     "rate": 0.506,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e17_anim",
+   "f0": 4535,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Modaes",
+   "pasos": [
+    4,
+    89,
+    174
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Proveedores de Shein",
+      "x": 960,
+      "y": 160,
+      "tam": 58,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "5.000–7.500",
+      "x": 960,
+      "y": 360,
+      "tam": 150,
+      "a": "c",
+      "color": "azul",
+      "fija": true,
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "según el año · según la prensa del sector",
+      "x": 960,
+      "y": 470,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        360,
+        640
+       ],
+       [
+        1560,
+        640
+       ],
+       [
+        1560,
+        740
+       ],
+       [
+        360,
+        740
+       ]
+      ],
+      "color": "#CBBFBC",
+      "k": "mancha",
+      "p": 2
+     },
+     {
+      "x": 360,
+      "y": 690,
+      "w": 72,
+      "color": "rojo",
+      "h": 100,
+      "dur": 16,
+      "k": "barra",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "6 %",
+      "x": 502,
+      "y": 690,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "t": "el mayor de todos, sobre el total de sus compras",
+      "x": 960,
+      "y": 800,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "t": "ninguno es imprescindible",
+      "x": 960,
+      "y": 920,
+      "tam": 56,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 34
+     },
+     {
+      "x": 1600,
+      "y": 300,
+      "w": 360,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 600,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 4823,
+   "fondoClip": [
+    {
+     "src": "employee_handling_package_8.mp4",
+     "desde": 0.0,
+     "rate": 0.516,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e18_anim",
+   "f0": 4823,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Euronews, 24-08-2026 (folleto)",
+   "pasos": [
+    4,
+    48,
+    188,
+    238,
+    344
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Según su folleto",
+      "x": 2400,
+      "y": 170,
+      "tam": 50,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "sale": 3
+     },
+     {
+      "src": "g_nave",
+      "x": 2400,
+      "y": 480,
+      "w": 640,
+      "k": "foto",
+      "dt": 6,
+      "sale": 3
+     },
+     {
+      "t": "> 90 %",
+      "x": 2400,
+      "y": 620,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1,
+      "sale": 3
+     },
+     {
+      "t": "de lo que ingresó en 2025: productos en almacenes de China",
+      "x": 2400,
+      "y": 720,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10,
+      "sale": 3
+     },
+     {
+      "t": "En Europa: 18 almacenes",
+      "x": 2400,
+      "y": 820,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "sale": 3
+     },
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 50,
+      "k": "traza",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "p": 3,
+      "dt": 30
+     },
+     {
+      "pts": [
+       [
+        2050,
+        300
+       ],
+       [
+        1700,
+        380
+       ],
+       [
+        1380,
+        420
+       ]
+      ],
+      "color": "rojo",
+      "w": 6,
+      "dur": 30,
+      "k": "flecha",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "t": "desde China,",
+      "x": 1790,
+      "y": 250,
+      "tam": 26,
+      "a": "c",
+      "color": "rojo",
+      "k": "texto",
+      "p": 3,
+      "dt": 20
+     },
+     {
+      "t": "paquete a paquete",
+      "x": 1790,
+      "y": 290,
+      "tam": 26,
+      "a": "c",
+      "color": "rojo",
+      "k": "texto",
+      "p": 3,
+      "dt": 22
+     },
+     {
+      "x": 693,
+      "y": 512,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 36
+     },
+     {
+      "x": 1339,
+      "y": 373,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 39
+     },
+     {
+      "x": 1058,
+      "y": 648,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 42
+     },
+     {
+      "x": 442,
+      "y": 945,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 45
+     },
+     {
+      "x": 778,
+      "y": 106,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 48
+     },
+     {
+      "x": 1003,
+      "y": 336,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 51
+     },
+     {
+      "x": 614,
+      "y": 1041,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 54
+     },
+     {
+      "x": 175,
+      "y": 92,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 57
+     },
+     {
+      "x": 581,
+      "y": 336,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 60
+     },
+     {
+      "x": 976,
+      "y": 859,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 63
+     },
+     {
+      "x": 333,
+      "y": 732,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 66
+     },
+     {
+      "x": 704,
+      "y": 975,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 69
+     },
+     {
+      "x": 477,
+      "y": 66,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 72
+     },
+     {
+      "x": 882,
+      "y": 97,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 75
+     },
+     {
+      "t": "puntos ilustrativos",
+      "x": 1180,
+      "y": 1110,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 3,
+      "dt": 40
+     },
+     {
+      "src": "g_paquete",
+      "x": 1650,
+      "y": 1000,
+      "w": 260,
+      "k": "foto",
+      "p": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 2400,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 1000,
+      "y": 580,
+      "z": 0.92,
+      "dur": 36
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 5208
+  },
+  {
+   "id": "e19_anim",
+   "f0": 5208,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "CNMC, Panel de Hogares, 05-06-2026",
+   "pasos": [
+    4,
+    247,
+    305,
+    354
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "El último paquete que recibiste",
+      "x": 960,
+      "y": 150,
+      "tam": 58,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "compradores por internet en España · 2.º semestre de 2025",
+      "x": 960,
+      "y": 230,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "x": 1500,
+      "y": 440,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "t": "Shein · Temu · AliExpress · Miravia",
+      "x": 600,
+      "y": 420,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        200,
+        620
+       ],
+       [
+        1720,
+        620
+       ],
+       [
+        1720,
+        740
+       ],
+       [
+        200,
+        740
+       ]
+      ],
+      "color": "#CBBFBC",
+      "k": "mancha",
+      "p": 2
+     },
+     {
+      "x": 200,
+      "y": 680,
+      "w": 375.44,
+      "color": "rojo",
+      "h": 120,
+      "dur": 24,
+      "k": "barra",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "24,7 %",
+      "x": 387.72,
+      "y": 680,
+      "tam": 54,
+      "a": "c",
+      "color": "blanco",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "x": 575.44,
+      "y": 680,
+      "w": 726.56,
+      "color": "azul",
+      "h": 120,
+      "dur": 24,
+      "k": "barra",
+      "p": 3
+     },
+     {
+      "t": "Amazon · 47,8 %",
+      "x": 938.72,
+      "y": 680,
+      "tam": 54,
+      "a": "c",
+      "color": "blanco",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 22
+     },
+     {
+      "t": "el resto",
+      "x": 1507.2,
+      "y": 680,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 3,
+      "dt": 26
+     },
+     {
+      "t": "casi uno de cada cuatro",
+      "x": 580,
+      "y": 840,
+      "tam": 56,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 30
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 5619,
+   "fondoClip": [
+    {
+     "src": "courier_delivering_parcel_shop_22.mp4",
+     "desde": 0.0,
+     "rate": 0.685,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e20_anim",
+   "f0": 5619,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "CNMC, informe postal 2025 (05-08-2026)",
+   "pasos": [
+    4,
+    109,
+    188
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Paquetes enviados en España",
+      "x": 700,
+      "y": 150,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        260,
+        880
+       ],
+       [
+        1100,
+        880
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 16,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        340.0,
+        638
+       ],
+       [
+        560.0,
+        638
+       ],
+       [
+        560.0,
+        876
+       ],
+       [
+        340.0,
+        876
+       ]
+      ],
+      "color": "#CBBFBC",
+      "k": "mancha",
+      "dt": 4
+     },
+     {
+      "t": "2019",
+      "x": 450,
+      "y": 930,
+      "tam": 42,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        750.0,
+        286
+       ],
+       [
+        970.0,
+        286
+       ],
+       [
+        970.0,
+        876
+       ],
+       [
+        750.0,
+        876
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "dt": 12
+     },
+     {
+      "t": "2025",
+      "x": 860,
+      "y": 930,
+      "tam": 42,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 12
+     },
+     {
+      "t": "1.335 M",
+      "x": 860,
+      "y": 240,
+      "tam": 80,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "dt": 18
+     },
+     {
+      "t": "+148 %",
+      "x": 600,
+      "y": 520,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "src": "g_paquete",
+      "x": 1500,
+      "y": 620,
+      "w": 420,
+      "k": "foto",
+      "dt": 10
+     },
+     {
+      "t": "Por primera vez, más paquetes *que cartas*",
+      "x": 1500,
+      "y": 800,
+      "tam": 56,
+      "a": "c",
+      "marca": 2,
+      "ancho": 700,
+      "dtMarca": 20,
+      "k": "titulo",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 5892
+  },
+  {
+   "id": "e21_anim",
+   "f0": 5892,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 3",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Cuando el cliente *descubre Shein*",
+      "x": 116,
+      "y": 820,
+      "tam": 104,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "¿Qué le pasa a la tienda?",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 5956,
+   "fondoClip": [
+    {
+     "src": "online_shopping_phone_hands_parcel_62.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e22_anim",
+   "f0": 5956,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "IESE Insight, 15-12-2022",
+   "pasos": [
+    4,
+    186,
+    300
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Escuela de negocios IESE",
+      "x": 600,
+      "y": 160,
+      "tam": 54,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "5,76 M",
+      "x": 400,
+      "y": 340,
+      "tam": 100,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "compras analizadas",
+      "x": 400,
+      "y": 420,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "237.000",
+      "x": 900,
+      "y": 340,
+      "tam": 100,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 10
+     },
+     {
+      "t": "usuarios de la app Fintonic",
+      "x": 900,
+      "y": 420,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "x": 1520,
+      "y": 330,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     },
+     {
+      "titular": "Cuando alguien empieza a comprar en Shein, *reduce lo que compra en otras marcas*",
+      "x": 900,
+      "y": 700,
+      "w": 1150,
+      "marca": 1,
+      "tam": 56,
+      "dtMarca": 50,
+      "rot": -1.0,
+      "cabecera": "Problemas Millonarios · Hemeroteca",
+      "fecha": "15-12-2022",
+      "fuente": "IESE Insight, 15-12-2022",
+      "lineas": 2,
+      "k": "recorte",
+      "p": 1
+     },
+     {
+      "t": "En internet y en tienda",
+      "x": 1520,
+      "y": 940,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 440,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 6303,
+   "fondoClip": [
+    {
+     "src": "employee_handling_package_8.mp4",
+     "desde": 0.0,
+     "rate": 0.433,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e23_anim",
+   "f0": 6303,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Modaes",
+   "pasos": [
+    4,
+    72,
+    149
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "el estudio no habla de Pull&Bear ni da porcentajes",
+      "x": 960,
+      "y": 170,
+      "tam": 56,
+      "a": "c",
+      "k": "nota"
+     },
+     {
+      "t": "pero describe lo mismo que muestran los datos de Kantar",
+      "x": 960,
+      "y": 280,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "src": "g_portatil",
+      "x": 560,
+      "y": 900,
+      "w": 600,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "src": "g_camisa",
+      "x": 404.0,
+      "y": 661.4991289198606,
+      "w": 88.231724738676,
+      "k": "foto",
+      "dt": 14
+     },
+     {
+      "src": "g_camiseta",
+      "x": 560.0,
+      "y": 661.4991289198606,
+      "w": 88.231724738676,
+      "k": "foto",
+      "dt": 18
+     },
+     {
+      "src": "g_jersey",
+      "x": 716.0,
+      "y": 661.4991289198606,
+      "w": 88.231724738676,
+      "k": "foto",
+      "dt": 22
+     },
+     {
+      "src": "g_maniqui",
+      "x": 404.0,
+      "y": 803.808362369338,
+      "w": 88.231724738676,
+      "k": "foto",
+      "dt": 26
+     },
+     {
+      "src": "g_camisa",
+      "x": 560.0,
+      "y": 803.808362369338,
+      "w": 88.231724738676,
+      "k": "foto",
+      "dt": 30
+     },
+     {
+      "src": "g_jersey",
+      "x": 716.0,
+      "y": 803.808362369338,
+      "w": 88.231724738676,
+      "k": "foto",
+      "dt": 34
+     },
+     {
+      "t": "14,3 M",
+      "x": 1380,
+      "y": 560,
+      "tam": 150,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "compradores de moda en tiendas",
+      "x": 1380,
+      "y": 670,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "que solo venden por internet",
+      "x": 1380,
+      "y": 710,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "España, 2024",
+      "x": 1380,
+      "y": 770,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 18
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 6614
+  },
+  {
+   "id": "e24_anim",
+   "f0": 6614,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "folleto vía elDiario.es, 06-08-2026 · Euronews",
+   "pasos": [
+    4,
+    26
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Ingresos de 2025: ≈ 36.000 M€",
+      "x": 124,
+      "y": 400,
+      "color": "ama",
+      "tam": 44,
+      "a": "i",
+      "fijo": true,
+      "tinta": "tinta",
+      "k": "pildora",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "t": "Parte 4",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "El *dinero*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Según su folleto de salida a bolsa",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 6780,
+   "fondoClip": [
+    {
+     "src": "hands_laptop_papers_calculator_charts_144.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e25_anim",
+   "f0": 6780,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "folleto vía elDiario.es, 06-08-2026 · Euronews",
+   "pasos": [
+    4,
+    41
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Shein · 2025",
+      "x": 520,
+      "y": 170,
+      "tam": 56,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo"
+     },
+     {
+      "t": "≈ 36.000 M€",
+      "x": 520,
+      "y": 330,
+      "tam": 120,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "dt": 2
+     },
+     {
+      "t": "de ingresos en el mundo",
+      "x": 520,
+      "y": 420,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 6
+     },
+     {
+      "t": "+8 %",
+      "x": 520,
+      "y": 510,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        300,
+        700
+       ],
+       [
+        1620,
+        700
+       ],
+       [
+        1620,
+        800
+       ],
+       [
+        300,
+        800
+       ]
+      ],
+      "color": "#CBBFBC",
+      "k": "mancha",
+      "p": 1
+     },
+     {
+      "x": 300,
+      "y": 750,
+      "w": 467.28,
+      "color": "rojo",
+      "h": 100,
+      "dur": 24,
+      "k": "barra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "Europa y Reino Unido: su mayor región",
+      "x": 300,
+      "y": 650,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "≈ 12.700 M€",
+      "x": 533.64,
+      "y": 750,
+      "tam": 44,
+      "a": "c",
+      "color": "blanco",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "t": "más de un tercio del total ",
+      "x": 1000,
+      "y": 880,
+      "tam": 52,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "x": 1400,
+      "y": 360,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 440,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 6969,
+   "fondoClip": [
+    {
+     "src": "stock_exchange_trading_floor_screens_31.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e26_anim",
+   "f0": 6969,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Euromonitor vía elEconomista",
+   "pasos": [
+    4,
+    164,
+    220
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Cuota del mercado mundial de la moda",
+      "x": 960,
+      "y": 150,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "según Euromonitor, citado por la prensa",
+      "x": 960,
+      "y": 230,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        300,
+        880
+       ],
+       [
+        1560,
+        880
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 16,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        400.0,
+        786.0
+       ],
+       [
+        600.0,
+        786.0
+       ],
+       [
+        600.0,
+        876
+       ],
+       [
+        400.0,
+        876
+       ]
+      ],
+      "color": "#CBBFBC",
+      "k": "mancha",
+      "dt": 6
+     },
+     {
+      "t": "0,5 %",
+      "x": 500,
+      "y": 740,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "dt": 10
+     },
+     {
+      "t": "Shein · 2021",
+      "x": 500,
+      "y": 930,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        800.0,
+        534.0
+       ],
+       [
+        1000.0,
+        534.0
+       ],
+       [
+        1000.0,
+        876
+       ],
+       [
+        800.0,
+        876
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 1
+     },
+     {
+      "t": "1,9 %",
+      "x": 900,
+      "y": 490,
+      "tam": 64,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "Shein · 2025",
+      "x": 900,
+      "y": 930,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        1200.0,
+        426.0
+       ],
+       [
+        1400.0,
+        426.0
+       ],
+       [
+        1400.0,
+        876
+       ],
+       [
+        1200.0,
+        876
+       ]
+      ],
+      "color": "azul",
+      "k": "mancha",
+      "p": 2
+     },
+     {
+      "t": "2,5 %",
+      "x": 1300,
+      "y": 380,
+      "tam": 64,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "Inditex",
+      "x": 1300,
+      "y": 930,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "src": "g_globo",
+      "x": 1700,
+      "y": 900,
+      "w": 260,
+      "k": "foto",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 7231
+  },
+  {
+   "id": "e27_anim",
+   "f0": 7231,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "folleto vía prensa · Euronews",
+   "pasos": [
+    4,
+    41,
+    99,
+    225
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "La paradoja",
+      "x": 960,
+      "y": 150,
+      "tam": 60,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "Vende cada vez más. *Gana cada vez menos*",
+      "x": 960,
+      "y": 270,
+      "tam": 76,
+      "a": "c",
+      "marca": 1,
+      "dtMarca": 30,
+      "k": "titulo",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        300,
+        900
+       ],
+       [
+        1200,
+        900
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 16,
+      "k": "traza",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        390.0,
+        606
+       ],
+       [
+        610.0,
+        606
+       ],
+       [
+        610.0,
+        896
+       ],
+       [
+        390.0,
+        896
+       ]
+      ],
+      "color": "#CBBFBC",
+      "k": "mancha",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "≈ 2.900 M€",
+      "x": 500,
+      "y": 560,
+      "tam": 64,
+      "a": "c",
+      "color": "texto",
+      "fija": true,
+      "k": "cifra",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "beneficio 2024",
+      "x": 500,
+      "y": 950,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        890.0,
+        719
+       ],
+       [
+        1110.0,
+        719
+       ],
+       [
+        1110.0,
+        896
+       ],
+       [
+        890.0,
+        896
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "≈ 1.775 M€",
+      "x": 1000,
+      "y": 670,
+      "tam": 64,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "t": "beneficio 2025",
+      "x": 1000,
+      "y": 950,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "−38 %",
+      "x": 1450,
+      "y": 620,
+      "color": "rojo",
+      "tam": 60,
+      "a": "c",
+      "k": "pildora",
+      "p": 3
+     },
+     {
+      "src": "g_monedas",
+      "x": 1650,
+      "y": 1000,
+      "w": 150,
+      "k": "foto",
+      "p": 2,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 440,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 7572
+  },
+  {
+   "id": "e28_anim",
+   "f0": 7572,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "SCMP · Euronews · elDiario.es",
+   "pasos": [
+    4,
+    112,
+    183,
+    305
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "1.er trimestre de 2026",
+      "x": 520,
+      "y": 170,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "≈ −85 M€",
+      "x": 520,
+      "y": 340,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "de pérdidas",
+      "x": 520,
+      "y": 440,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "un año antes, en el mismo trimestre,",
+      "x": 520,
+      "y": 520,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "había ganado dinero",
+      "x": 520,
+      "y": 560,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 1420,
+      "y": 320,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     },
+     {
+      "t": "Según Shein: un ajuste contable de ≈ 280 M€",
+      "x": 1000,
+      "y": 720,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "Estados Unidos, ese trimestre",
+      "x": 1000,
+      "y": 850,
+      "tam": 46,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "t": "Ventas −40 %",
+      "x": 1000,
+      "y": 940,
+      "color": "rojo",
+      "tam": 50,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 440,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 600,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 7990,
+   "fondoClip": [
+    {
+     "src": "hands_laptop_papers_calculator_charts_144.mp4",
+     "desde": 0.0,
+     "rate": 0.674,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e29_anim",
+   "f0": 7990,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Euronews · Bloomberg Línea",
+   "pasos": [
+    4,
+    36,
+    95
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Nueva York: no pudo",
+      "x": 124,
+      "y": 300,
+      "color": "rojo",
+      "tam": 44,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "t": "Londres: tampoco",
+      "x": 124,
+      "y": 400,
+      "color": "rojo",
+      "tam": 44,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "t": "Parte 5",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "La *bolsa*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Primero lo intentó en Nueva York y en Londres",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 8149,
+   "fondoClip": [
+    {
+     "src": "stock_exchange_trading_floor_screens_31.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e30_anim",
+   "f0": 8149,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Euronews · Bloomberg Línea",
+   "pasos": [
+    4,
+    102
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 360,
+      "y": 480,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto"
+     },
+     {
+      "t": "Nueva York",
+      "x": 360,
+      "y": 380,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 2
+     },
+     {
+      "pts": [
+       [
+        334,
+        534
+       ],
+       [
+        386,
+        586
+       ]
+      ],
+      "color": "rojo",
+      "w": 8,
+      "dur": 8,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        386,
+        534
+       ],
+       [
+        334,
+        586
+       ]
+      ],
+      "color": "rojo",
+      "w": 8,
+      "dur": 8,
+      "k": "traza",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        440,
+        480
+       ],
+       [
+        860,
+        480
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "dt": 8
+     },
+     {
+      "x": 960,
+      "y": 480,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "dt": 14
+     },
+     {
+      "t": "Londres",
+      "x": 960,
+      "y": 380,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        934,
+        534
+       ],
+       [
+        986,
+        586
+       ]
+      ],
+      "color": "rojo",
+      "w": 8,
+      "dur": 8,
+      "k": "traza",
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        986,
+        534
+       ],
+       [
+        934,
+        586
+       ]
+      ],
+      "color": "rojo",
+      "w": 8,
+      "dur": 8,
+      "k": "traza",
+      "dt": 26
+     },
+     {
+      "t": "en los dos casos, por las dudas de los reguladores",
+      "x": 660,
+      "y": 690,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 30
+     },
+     {
+      "t": "sobre su cadena de suministro en China",
+      "x": 660,
+      "y": 735,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 34
+     },
+     {
+      "pts": [
+       [
+        1040,
+        480
+       ],
+       [
+        1460,
+        480
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "x": 1560,
+      "y": 480,
+      "r": 14,
+      "color": "rojo",
+      "k": "punto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "Hong Kong",
+      "x": 1560,
+      "y": 380,
+      "tam": 56,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        1538,
+        560
+       ],
+       [
+        1554,
+        578
+       ],
+       [
+        1586,
+        540
+       ]
+      ],
+      "color": "azul",
+      "w": 8,
+      "dur": 10,
+      "k": "traza",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "x": 1560,
+      "y": 830,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 760,
+      "y": 540,
+      "z": 1.04
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 580,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 8280,
+   "fondoClip": [
+    {
+     "src": "stamp_official_document_approval_42.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e31_anim",
+   "f0": 8280,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Bloomberg Línea · SCMP · Portafolio",
+   "pasos": [
+    4,
+    90,
+    228,
+    284
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Salida a bolsa · 1-9-2026",
+      "x": 120,
+      "y": 900,
+      "tam": 76,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        122,
+        952
+       ],
+       [
+        872,
+        952
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "fijo": true,
+      "k": "traza",
+      "dt": 16
+     },
+     {
+      "t": "2022: llegó a valer ≈ 86.000 M€",
+      "x": 124,
+      "y": 560,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "fijo": true,
+      "tinta": "tinta",
+      "k": "pildora",
+      "dt": 10
+     },
+     {
+      "t": "Sale a 5,33 € por acción",
+      "x": 124,
+      "y": 650,
+      "color": "rojo",
+      "tam": 40,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "Capta ≈ 1.460 M€",
+      "x": 124,
+      "y": 740,
+      "color": "azul",
+      "tam": 40,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "cae hasta un 10 % durante el día y cierra casi plana",
+      "x": 124,
+      "y": 994,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "p": 3
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 8651,
+   "fondoClip": [
+    {
+     "src": "shipping_containers_logistics_70.mp4",
+     "desde": 0.0,
+     "rate": 0.756,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e32_anim",
+   "f0": 8651,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Bloomberg Línea · SCMP · Portafolio",
+   "pasos": [
+    4,
+    85
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Lo que vale Shein",
+      "x": 960,
+      "y": 140,
+      "tam": 58,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        400,
+        900
+       ],
+       [
+        1400,
+        900
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 16,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        520.0,
+        336
+       ],
+       [
+        780.0,
+        336
+       ],
+       [
+        780.0,
+        896
+       ],
+       [
+        520.0,
+        896
+       ]
+      ],
+      "color": "#CBBFBC",
+      "k": "mancha",
+      "dt": 4
+     },
+     {
+      "t": "≈ 86.000 M€",
+      "x": 650,
+      "y": 290,
+      "tam": 64,
+      "a": "c",
+      "color": "texto",
+      "fija": true,
+      "k": "cifra",
+      "dt": 10
+     },
+     {
+      "t": "2022",
+      "x": 650,
+      "y": 950,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1020.0,
+        749
+       ],
+       [
+        1280.0,
+        749
+       ],
+       [
+        1280.0,
+        896
+       ],
+       [
+        1020.0,
+        896
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "dt": 14
+     },
+     {
+      "t": "≈ 22.600 M€",
+      "x": 1150,
+      "y": 700,
+      "tam": 64,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "dt": 20
+     },
+     {
+      "t": "en su estreno, 2026",
+      "x": 1150,
+      "y": 950,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "t": "una cuarta parte",
+      "x": 1500,
+      "y": 560,
+      "tam": 64,
+      "a": "c",
+      "k": "nota",
+      "p": 1
+     },
+     {
+      "x": 1650,
+      "y": 330,
+      "w": 380,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 530,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 540,
+      "z": 1.0,
+      "dur": 20
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 8796,
+   "fondoClip": [
+    {
+     "src": "stock_exchange_trading_floor_screens_31.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e33_anim",
+   "f0": 8796,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 6",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Su ventaja *se cierra*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "La frontera de los 150 €",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 8880,
+   "fondoClip": [
+    {
+     "src": "airport_security_checkpoint_scanner_23.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e34_anim",
+   "f0": 8880,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Comisión Europea (DG TAXUD · Reglamento (UE) 2026/382)",
+   "pasos": [
+    4,
+    172
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Durante años",
+      "x": 960,
+      "y": 140,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        960,
+        220
+       ],
+       [
+        960,
+        940
+       ]
+      ],
+      "color": "tinta",
+      "w": 6,
+      "dur": 24,
+      "k": "traza"
+     },
+     {
+      "t": "fuera de la UE",
+      "x": 620,
+      "y": 240,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "Unión Europea",
+      "x": 1300,
+      "y": 240,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "src": "g_paquete",
+      "x": 560,
+      "y": 640,
+      "w": 300,
+      "k": "foto",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        740,
+        520
+       ],
+       [
+        1180,
+        520
+       ]
+      ],
+      "color": "azul",
+      "w": 6,
+      "dur": 18,
+      "k": "flecha",
+      "dt": 20
+     },
+     {
+      "t": "Menos de 150 €: sin aranceles",
+      "x": 1400,
+      "y": 600,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "dt": 26
+     },
+     {
+      "src": "g_camiseta",
+      "x": 520,
+      "y": 920,
+      "w": 300,
+      "k": "foto",
+      "p": 1
+     },
+     {
+      "t": "Camiseta de 10 €",
+      "x": 520,
+      "y": 960,
+      "color": "ama",
+      "tam": 40,
+      "a": "c",
+      "tinta": "tinta",
+      "k": "pildora",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "una a una, desde China",
+      "x": 1400,
+      "y": 860,
+      "tam": 56,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "dt": 12
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 9181
+  },
+  {
+   "id": "e35_anim",
+   "f0": 9181,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Comisión Europea (DG TAXUD · Reglamento (UE) 2026/382)",
+   "pasos": [
+    4,
+    132
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        260,
+        420
+       ],
+       [
+        1660,
+        420
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 24,
+      "k": "traza"
+     },
+     {
+      "x": 500,
+      "y": 420,
+      "r": 14,
+      "color": "azul",
+      "k": "punto",
+      "dt": 8
+     },
+     {
+      "t": "13-11-2025",
+      "x": 500,
+      "y": 340,
+      "tam": 52,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 10
+     },
+     {
+      "t": "los gobiernos de la UE acuerdan",
+      "x": 560,
+      "y": 500,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "t": "acabar con la exención",
+      "x": 560,
+      "y": 540,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 18
+     },
+     {
+      "x": 1420,
+      "y": 420,
+      "r": 14,
+      "color": "rojo",
+      "k": "punto",
+      "p": 1
+     },
+     {
+      "t": "1-7-2026",
+      "x": 1420,
+      "y": 340,
+      "tam": 52,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "src": "g_paquete",
+      "x": 1200,
+      "y": 940,
+      "w": 260,
+      "k": "foto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "3 €",
+      "x": 1580,
+      "y": 700,
+      "tam": 150,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "de aduana por artículo",
+      "x": 1580,
+      "y": 800,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 22
+     },
+     {
+      "x": 560,
+      "y": 790,
+      "w": 500,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1020,
+      "y": 580,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 9471,
+   "fondoClip": [
+    {
+     "src": "stamp_official_document_approval_42.mp4",
+     "desde": 0.0,
+     "rate": 0.956,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e36_anim",
+   "f0": 9471,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Comisión Europea, Access2Markets",
+   "pasos": [
+    4,
+    66,
+    111,
+    161
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Se cobra por tipo de producto, no por paquete",
+      "x": 960,
+      "y": 140,
+      "tam": 54,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        960,
+        230
+       ],
+       [
+        960,
+        860
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 20,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "src": "g_camiseta",
+      "x": 330,
+      "y": 470,
+      "w": 200,
+      "k": "foto",
+      "p": 1
+     },
+     {
+      "src": "g_camiseta",
+      "x": 445,
+      "y": 470,
+      "w": 200,
+      "k": "foto",
+      "p": 1,
+      "dt": 3
+     },
+     {
+      "src": "g_camiseta",
+      "x": 560,
+      "y": 470,
+      "w": 200,
+      "k": "foto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "src": "g_camiseta",
+      "x": 675,
+      "y": 470,
+      "w": 200,
+      "k": "foto",
+      "p": 1,
+      "dt": 9
+     },
+     {
+      "src": "g_camiseta",
+      "x": 790,
+      "y": 470,
+      "w": 200,
+      "k": "foto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "src": "g_camiseta",
+      "x": 330,
+      "y": 565,
+      "w": 200,
+      "k": "foto",
+      "p": 1,
+      "dt": 15
+     },
+     {
+      "src": "g_camiseta",
+      "x": 445,
+      "y": 565,
+      "w": 200,
+      "k": "foto",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "src": "g_camiseta",
+      "x": 560,
+      "y": 565,
+      "w": 200,
+      "k": "foto",
+      "p": 1,
+      "dt": 21
+     },
+     {
+      "src": "g_camiseta",
+      "x": 675,
+      "y": 565,
+      "w": 200,
+      "k": "foto",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "src": "g_camiseta",
+      "x": 790,
+      "y": 565,
+      "w": 200,
+      "k": "foto",
+      "p": 1,
+      "dt": 27
+     },
+     {
+      "t": "10 camisetas",
+      "x": 560,
+      "y": 700,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "t": "= 3 €",
+      "x": 560,
+      "y": 800,
+      "color": "rojo",
+      "tam": 56,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "src": "g_camiseta",
+      "x": 1250,
+      "y": 580,
+      "w": 260,
+      "k": "foto",
+      "p": 2
+     },
+     {
+      "t": "+",
+      "x": 1400,
+      "y": 500,
+      "tam": 80,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "calcetines",
+      "x": 1560,
+      "y": 500,
+      "tam": 50,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "1 camiseta + calcetines",
+      "x": 1380,
+      "y": 700,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "= 6 €",
+      "x": 1380,
+      "y": 800,
+      "color": "rojo",
+      "tam": 56,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "t": "previsto hasta 2028",
+      "x": 960,
+      "y": 960,
+      "tam": 56,
+      "a": "c",
+      "k": "nota",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 9696
+  },
+  {
+   "id": "e37_anim",
+   "f0": 9696,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Zonos · RTVC · Euronews",
+   "pasos": [
+    4,
+    159,
+    210
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Y vienen más",
+      "x": 600,
+      "y": 160,
+      "tam": 58,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo"
+     },
+     {
+      "t": "Bruselas: tasa de gestión de ≈ 2 € por paquete",
+      "x": 600,
+      "y": 330,
+      "color": "azul",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "dt": 6
+     },
+     {
+      "t": "cifra todavía provisional ",
+      "x": 600,
+      "y": 420,
+      "tam": 48,
+      "a": "c",
+      "k": "nota",
+      "dt": 24
+     },
+     {
+      "t": "Francia ya cobra la suya, desde marzo",
+      "x": 600,
+      "y": 580,
+      "color": "rojo",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "EE. UU. también eliminó su exención",
+      "x": 600,
+      "y": 740,
+      "color": "tinta",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "x": 1450,
+      "y": 520,
+      "w": 600,
+      "c": 0,
+      "k": "archivo",
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 540,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 9965,
+   "fondoClip": [
+    {
+     "src": "delivery_truck_unloading_boxes_32.mp4",
+     "desde": 0.3,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e38_anim",
+   "f0": 9965,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Euronews · Bloomberg Línea",
+   "pasos": [
+    4,
+    152
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Shein culpa a la caída de sus beneficios a…",
+      "x": 640,
+      "y": 170,
+      "tam": 26,
+      "a": "c",
+      "k": "texto"
+     },
+     {
+      "t": "Los aranceles",
+      "x": 420,
+      "y": 290,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "dt": 8
+     },
+     {
+      "t": "El transporte",
+      "x": 820,
+      "y": 290,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "dt": 14
+     },
+     {
+      "t": "disparado por la guerra de Irán",
+      "x": 820,
+      "y": 370,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 20
+     },
+     {
+      "src": "g_barco",
+      "x": 620,
+      "y": 760,
+      "w": 700,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "titular": "Los aranceles *erosionan su principal ventaja*",
+      "x": 1420,
+      "y": 620,
+      "w": 820,
+      "marca": 1,
+      "tam": 58,
+      "dtMarca": 36,
+      "rot": -1.2,
+      "cabecera": "Un analista, en Euronews",
+      "fecha": "1-9-2026",
+      "fuente": "Euronews, 01-09-2026",
+      "lineas": 2,
+      "k": "recorte",
+      "p": 1
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1020,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 10254
+  },
+  {
+   "id": "e39_anim",
+   "f0": 10254,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Comisión Europea, 17-02-2026",
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 7",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "No es *el único frente*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "17-2-2026: la Comisión Europea abre un procedimiento",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 10466,
+   "fondoClip": [
+    {
+     "src": "brussels_european_commission_building_35.mp4",
+     "desde": 0.0,
+     "rate": 0.902,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e40_anim",
+   "f0": 10466,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Comisión Europea, 17-02-2026",
+   "pasos": [
+    4,
+    115,
+    151
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Ley de servicios digitales: qué investiga",
+      "x": 960,
+      "y": 150,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "src": "g_portatil",
+      "x": 1500,
+      "y": 760,
+      "w": 560,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "src": "g_camisa",
+      "x": 1354.3999999999999,
+      "y": 536.8658536585366,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 12
+     },
+     {
+      "src": "g_camiseta",
+      "x": 1500.0,
+      "y": 536.8658536585366,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 16
+     },
+     {
+      "src": "g_jersey",
+      "x": 1645.6,
+      "y": 536.8658536585366,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 20
+     },
+     {
+      "src": "g_maniqui",
+      "x": 1354.3999999999999,
+      "y": 669.6878048780488,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 24
+     },
+     {
+      "src": "g_camisa",
+      "x": 1500.0,
+      "y": 669.6878048780488,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 28
+     },
+     {
+      "src": "g_jersey",
+      "x": 1645.6,
+      "y": 669.6878048780488,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 32
+     },
+     {
+      "x": 260,
+      "y": 360,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "dt": 6
+     },
+     {
+      "t": "si frena la venta de productos ilegales",
+      "x": 300,
+      "y": 360,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "t": "por parte de vendedores externos",
+      "x": 300,
+      "y": 405,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "x": 260,
+      "y": 540,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 1
+     },
+     {
+      "t": "el riesgo de un diseño adictivo",
+      "x": 300,
+      "y": 540,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 260,
+      "y": 720,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2
+     },
+     {
+      "t": "la transparencia de sus recomendaciones",
+      "x": 300,
+      "y": 720,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 2,
+      "dt": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 10673
+  },
+  {
+   "id": "e41_anim",
+   "f0": 10673,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Comisión Europea · Euronews · Irish Times",
+   "pasos": [
+    4,
+    62,
+    152
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Abrir un procedimiento no prejuzga el resultado",
+      "x": 960,
+      "y": 170,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "src": "g_balanza",
+      "x": 520,
+      "y": 900,
+      "w": 560,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "t": "Multa máxima posible",
+      "x": 1350,
+      "y": 380,
+      "tam": 50,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "6 %",
+      "x": 1350,
+      "y": 520,
+      "tam": 150,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "de su facturación mundial",
+      "x": 1350,
+      "y": 620,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "t": "Shein dice que coopera",
+      "x": 1350,
+      "y": 760,
+      "color": "ama",
+      "tam": 40,
+      "a": "c",
+      "tinta": "tinta",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "A día de hoy, sin resolución",
+      "x": 1350,
+      "y": 860,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 560,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 10901
+  },
+  {
+   "id": "e42_anim",
+   "f0": 10901,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "FashionUnited, 03-06-2026 · Modaes",
+   "pasos": [
+    4,
+    135,
+    353
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "En Francia sí hay multas",
+      "x": 640,
+      "y": 160,
+      "tam": 58,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo"
+     },
+     {
+      "x": 400,
+      "y": 460,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "t": "40 M€",
+      "x": 960,
+      "y": 400,
+      "tam": 110,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "dt": 6
+     },
+     {
+      "t": "2025 · por falsos descuentos",
+      "x": 960,
+      "y": 490,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "t": "> 22 M€",
+      "x": 960,
+      "y": 680,
+      "tam": 110,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "2026 · por el plazo de devolución de 14 días",
+      "x": 960,
+      "y": 770,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "Shein ha anunciado que recurrirá",
+      "x": 900,
+      "y": 850,
+      "tam": 46,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "pts": [
+       [
+        1291,
+        445
+       ],
+       [
+        1290,
+        402
+       ],
+       [
+        1272,
+        384
+       ],
+       [
+        1276,
+        367
+       ],
+       [
+        1316,
+        346
+       ],
+       [
+        1344,
+        335
+       ],
+       [
+        1375,
+        346
+       ],
+       [
+        1429,
+        343
+       ],
+       [
+        1488,
+        355
+       ],
+       [
+        1519,
+        352
+       ],
+       [
+        1555,
+        358
+       ],
+       [
+        1609,
+        356
+       ],
+       [
+        1627,
+        376
+       ],
+       [
+        1658,
+        387
+       ],
+       [
+        1722,
+        387
+       ],
+       [
+        1755,
+        411
+       ],
+       [
+        1789,
+        412
+       ],
+       [
+        1833,
+        412
+       ],
+       [
+        1834,
+        443
+       ],
+       [
+        1789,
+        478
+       ],
+       [
+        1735,
+        493
+       ],
+       [
+        1730,
+        513
+       ],
+       [
+        1690,
+        554
+       ],
+       [
+        1676,
+        583
+       ],
+       [
+        1699,
+        627
+       ],
+       [
+        1668,
+        653
+       ],
+       [
+        1656,
+        694
+       ],
+       [
+        1618,
+        715
+       ],
+       [
+        1596,
+        745
+       ],
+       [
+        1555,
+        744
+       ],
+       [
+        1492,
+        747
+       ],
+       [
+        1465,
+        762
+       ],
+       [
+        1438,
+        788
+       ],
+       [
+        1420,
+        770
+       ],
+       [
+        1402,
+        741
+       ],
+       [
+        1357,
+        718
+       ],
+       [
+        1352,
+        694
+       ],
+       [
+        1375,
+        671
+       ],
+       [
+        1366,
+        636
+       ],
+       [
+        1375,
+        612
+       ],
+       [
+        1352,
+        577
+       ],
+       [
+        1380,
+        542
+       ],
+       [
+        1384,
+        496
+       ],
+       [
+        1411,
+        460
+       ],
+       [
+        1393,
+        440
+       ],
+       [
+        1357,
+        446
+       ],
+       [
+        1326,
+        434
+       ],
+       [
+        1291,
+        445
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1796,
+        577
+       ],
+       [
+        1830,
+        557
+       ],
+       [
+        1845,
+        572
+       ],
+       [
+        1825,
+        595
+       ],
+       [
+        1807,
+        583
+       ],
+       [
+        1796,
+        577
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1291,
+        445
+       ],
+       [
+        1290,
+        402
+       ],
+       [
+        1272,
+        384
+       ],
+       [
+        1276,
+        367
+       ],
+       [
+        1316,
+        346
+       ],
+       [
+        1344,
+        335
+       ],
+       [
+        1375,
+        346
+       ],
+       [
+        1429,
+        343
+       ],
+       [
+        1488,
+        355
+       ],
+       [
+        1519,
+        352
+       ],
+       [
+        1555,
+        358
+       ],
+       [
+        1609,
+        356
+       ],
+       [
+        1627,
+        376
+       ],
+       [
+        1658,
+        387
+       ],
+       [
+        1722,
+        387
+       ],
+       [
+        1755,
+        411
+       ],
+       [
+        1789,
+        412
+       ],
+       [
+        1833,
+        412
+       ],
+       [
+        1834,
+        443
+       ],
+       [
+        1789,
+        478
+       ],
+       [
+        1735,
+        493
+       ],
+       [
+        1730,
+        513
+       ],
+       [
+        1690,
+        554
+       ],
+       [
+        1676,
+        583
+       ],
+       [
+        1699,
+        627
+       ],
+       [
+        1668,
+        653
+       ],
+       [
+        1656,
+        694
+       ],
+       [
+        1618,
+        715
+       ],
+       [
+        1596,
+        745
+       ],
+       [
+        1555,
+        744
+       ],
+       [
+        1492,
+        747
+       ],
+       [
+        1465,
+        762
+       ],
+       [
+        1438,
+        788
+       ],
+       [
+        1420,
+        770
+       ],
+       [
+        1402,
+        741
+       ],
+       [
+        1357,
+        718
+       ],
+       [
+        1352,
+        694
+       ],
+       [
+        1375,
+        671
+       ],
+       [
+        1366,
+        636
+       ],
+       [
+        1375,
+        612
+       ],
+       [
+        1352,
+        577
+       ],
+       [
+        1380,
+        542
+       ],
+       [
+        1384,
+        496
+       ],
+       [
+        1411,
+        460
+       ],
+       [
+        1393,
+        440
+       ],
+       [
+        1357,
+        446
+       ],
+       [
+        1326,
+        434
+       ],
+       [
+        1291,
+        445
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 50,
+      "k": "traza",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1796,
+        577
+       ],
+       [
+        1830,
+        557
+       ],
+       [
+        1845,
+        572
+       ],
+       [
+        1825,
+        595
+       ],
+       [
+        1807,
+        583
+       ],
+       [
+        1796,
+        577
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "p": 2,
+      "dt": 30
+     },
+     {
+      "t": "España: no consta ninguna sanción",
+      "x": 1560,
+      "y": 930,
+      "color": "azul",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1020,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 11308,
+   "fondoClip": [
+    {
+     "src": "sale_discount_sign_shop_68.mp4",
+     "desde": 0.0,
+     "rate": 0.793,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e43_anim",
+   "f0": 11308,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Cómo se fabrica *tanta ropa tan rápido*?",
+      "x": 116,
+      "y": 880,
+      "tam": 84,
+      "a": "i",
+      "marca": 0,
+      "ancho": 1600,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 40,
+      "k": "titulo",
+      "dt": 6
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 11386,
+   "fondoClip": [
+    {
+     "src": "machine_rollers_boxes_factory_40.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e44_anim",
+   "f0": 11386,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Fortune, 13-05-2024 · BoF",
+   "pasos": [
+    4,
+    155,
+    249,
+    310
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Public Eye · 2024",
+      "x": 960,
+      "y": 150,
+      "tam": 58,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo"
+     },
+     {
+      "t": "la ONG suiza entrevistó a 13 trabajadores de 6 talleres proveedores en Cantón",
+      "x": 960,
+      "y": 250,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 6
+     },
+     {
+      "src": "g_reloj",
+      "x": 1800,
+      "y": 940,
+      "w": 150,
+      "k": "foto",
+      "dt": 10
+     },
+     {
+      "x": 560,
+      "y": 480,
+      "w": 975,
+      "etiqueta": "Lo que contaron",
+      "valor": "≈ 75 h",
+      "color": "rojo",
+      "h": 90,
+      "tamE": 34,
+      "tamV": 56,
+      "k": "barra",
+      "p": 1
+     },
+     {
+      "t": "a la semana, con un día libre al mes",
+      "x": 560,
+      "y": 560,
+      "tam": 26,
+      "a": "i",
+      "color": "tinta",
+      "k": "texto",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "x": 560,
+      "y": 690,
+      "w": 780,
+      "etiqueta": "Código de Shein",
+      "valor": "máx. 60 h",
+      "color": "azul",
+      "h": 90,
+      "tamE": 34,
+      "tamV": 56,
+      "k": "barra",
+      "p": 2
+     },
+     {
+      "t": "Shein no reconoce muchas de esas acusaciones",
+      "x": 960,
+      "y": 860,
+      "color": "ama",
+      "tam": 38,
+      "a": "c",
+      "tinta": "tinta",
+      "k": "pildora",
+      "p": 3
+     },
+     {
+      "t": "y dice que la muestra era de solo 13 personas",
+      "x": 960,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 3,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 440,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 11823
+  },
+  {
+   "id": "e45_anim",
+   "f0": 11823,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 8",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "¿Y qué hace *Inditex*?",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Sin plan anti Shein para Pull&Bear · Lefties, precios bajos",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 12015,
+   "fondoClip": [
+    {
+     "src": "spanish_town_street_shops_38.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e46_anim",
+   "f0": 12015,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Merca2, 16-03-2026 · Kantar",
+   "pasos": [
+    4,
+    99
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Lefties",
+      "x": 560,
+      "y": 170,
+      "tam": 72,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo"
+     },
+     {
+      "t": "la cadena de precios bajos de Inditex",
+      "x": 560,
+      "y": 250,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 8
+     },
+     {
+      "t": "La única que abrió más tiendas de las que cerró en 2025",
+      "x": 760,
+      "y": 380,
+      "color": "azul",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "dt": 12
+     },
+     {
+      "x": 400,
+      "y": 600,
+      "w": 804.8000000000001,
+      "etiqueta": "2024",
+      "valor": "5,03 M",
+      "color": "texto",
+      "h": 80,
+      "tamE": 40,
+      "tamV": 50,
+      "k": "barra",
+      "p": 1
+     },
+     {
+      "x": 400,
+      "y": 720,
+      "w": 859.2,
+      "etiqueta": "2025",
+      "valor": "5,37 M",
+      "color": "rojo",
+      "h": 80,
+      "tamE": 40,
+      "tamV": 50,
+      "k": "barra",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "compradores, según Kantar",
+      "x": 400,
+      "y": 820,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "src": "g_perchero",
+      "x": 1640,
+      "y": 1000,
+      "w": 340,
+      "k": "foto",
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 12267
+  },
+  {
+   "id": "e47_anim",
+   "f0": 12267,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Por qué Shein ya vende a *más españoles* que Pull&Bear?",
+      "x": 116,
+      "y": 860,
+      "tam": 84,
+      "a": "i",
+      "marca": 0,
+      "ancho": 1500,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 6
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 12347,
+   "fondoClip": [
+    {
+     "src": "online_shopping_phone_hands_parcel_62.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e48_anim",
+   "f0": 12347,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Modaes · Sacra · Comisión Europea",
+   "pasos": [
+    4,
+    192,
+    270
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_portatil",
+      "x": 520,
+      "y": 620,
+      "w": 560,
+      "k": "foto",
+      "dt": 4
+     },
+     {
+      "src": "g_camisa",
+      "x": 374.40000000000003,
+      "y": 396.8658536585366,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 12
+     },
+     {
+      "src": "g_camiseta",
+      "x": 520.0,
+      "y": 396.8658536585366,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 16
+     },
+     {
+      "src": "g_jersey",
+      "x": 665.6000000000001,
+      "y": 396.8658536585366,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 20
+     },
+     {
+      "src": "g_maniqui",
+      "x": 374.40000000000003,
+      "y": 529.6878048780488,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 24
+     },
+     {
+      "src": "g_camisa",
+      "x": 520.0,
+      "y": 529.6878048780488,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 28
+     },
+     {
+      "src": "g_jersey",
+      "x": 665.6000000000001,
+      "y": 529.6878048780488,
+      "w": 82.34960975609758,
+      "k": "foto",
+      "dt": 32
+     },
+     {
+      "t": "Compite con todas las tiendas a la vez",
+      "x": 520,
+      "y": 720,
+      "color": "rojo",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "dt": 10
+     },
+     {
+      "t": "desde el móvil · 4.700 diseños al día",
+      "x": 520,
+      "y": 800,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "src": "g_jersey",
+      "x": 1060,
+      "y": 520,
+      "w": 100,
+      "k": "foto",
+      "p": 1
+     },
+     {
+      "src": "g_jersey",
+      "x": 1130,
+      "y": 520,
+      "w": 100,
+      "k": "foto",
+      "p": 1,
+      "dt": 3
+     },
+     {
+      "src": "g_jersey",
+      "x": 1200,
+      "y": 520,
+      "w": 100,
+      "k": "foto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        1270,
+        470
+       ],
+       [
+        1400,
+        470
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        1448,
+        470
+       ],
+       [
+        1464,
+        488
+       ],
+       [
+        1496,
+        450
+       ]
+      ],
+      "color": "azul",
+      "w": 8,
+      "dur": 10,
+      "k": "traza",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "t": "Fabrica poco, mira y repite",
+      "x": 1260,
+      "y": 600,
+      "color": "azul",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "src": "g_paquete",
+      "x": 1680,
+      "y": 520,
+      "w": 200,
+      "k": "foto",
+      "p": 2
+     },
+     {
+      "t": "Cruzaba la frontera sin aranceles",
+      "x": 1500,
+      "y": 760,
+      "color": "ama",
+      "tam": 36,
+      "a": "c",
+      "tinta": "tinta",
+      "k": "pildora",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 860,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1040,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 12715
+  },
+  {
+   "id": "e49_anim",
+   "f0": 12715,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Kantar vía Modaes · FashionUnited",
+   "pasos": [
+    4,
+    37
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 560,
+      "y": 470,
+      "w": 640,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "Pull&Bear sigue creciendo",
+      "x": 560,
+      "y": 760,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "dt": 8
+     },
+     {
+      "t": "pero vende a menos gente",
+      "x": 1360,
+      "y": 300,
+      "tam": 54,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "x": 1100,
+      "y": 470,
+      "w": 420,
+      "etiqueta": "Pull&Bear",
+      "valor": "4,20 M",
+      "color": "azul",
+      "h": 70,
+      "tamE": 36,
+      "tamV": 46,
+      "k": "barra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "x": 1100,
+      "y": 590,
+      "w": 585,
+      "etiqueta": "Shein",
+      "valor": "5,85 M",
+      "color": "rojo",
+      "h": 70,
+      "tamE": 36,
+      "tamV": 46,
+      "k": "barra",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "que una web que hace diez años",
+      "x": 1360,
+      "y": 720,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "t": "casi nadie conocía en España",
+      "x": 1360,
+      "y": 760,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 26
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 520,
+      "z": 1.0,
+      "dur": 20
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 12858,
+   "fondoClip": [
+    {
+     "src": "clothes_shop_assistant_customer_d0.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e50_anim",
+   "f0": 12858,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Comisión Europea · folleto · CNMC, Panel de Hogares, 05-06-2026",
+   "pasos": [
+    4,
+    54,
+    79,
+    123
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "La frontera, más cara: 3 € por artículo",
+      "x": 560,
+      "y": 240,
+      "color": "rojo",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "t": "Bruselas investiga",
+      "x": 560,
+      "y": 360,
+      "color": "azul",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "Gana menos: −38 %",
+      "x": 560,
+      "y": 480,
+      "color": "ama",
+      "tam": 38,
+      "a": "c",
+      "tinta": "tinta",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "src": "g_paquete",
+      "x": 560,
+      "y": 900,
+      "w": 300,
+      "k": "foto",
+      "p": 3
+     },
+     {
+      "t": "Y aun así…",
+      "x": 1360,
+      "y": 300,
+      "tam": 56,
+      "a": "c",
+      "color": "texto",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "t": "24,7 %",
+      "x": 1360,
+      "y": 480,
+      "tam": 150,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "de los compradores online recibió",
+      "x": 1360,
+      "y": 590,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "t": "su último paquete de una plataforma china",
+      "x": 1360,
+      "y": 635,
+      "tam": 26,
+      "a": "c",
+      "color": "tinta",
+      "k": "texto",
+      "p": 3,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 980,
+      "y": 540,
+      "z": 1.0,
+      "dur": 22
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    },
+    "claro": true
+   },
+   "f1": 13140
+  },
+  {
+   "id": "e51_anim",
+   "f0": 13140,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    62,
+    132,
+    163
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "La pregunta ya no es si Pull&Bear sobrevive",
+      "x": 120,
+      "y": 600,
+      "tam": 56,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 6,
+      "sale": 1
+     },
+     {
+      "t": "¿Quién decide qué se pone *un chaval de 18 años*?",
+      "x": 116,
+      "y": 700,
+      "tam": 80,
+      "a": "i",
+      "marca": 1,
+      "ancho": 1500,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 20,
+      "k": "titulo",
+      "p": 1
+     },
+     {
+      "t": "Un diseñador en Galicia",
+      "x": 124,
+      "y": 900,
+      "color": "azul",
+      "tam": 48,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "o un algoritmo en Singapur",
+      "x": 760,
+      "y": 900,
+      "color": "rojo",
+      "tam": 48,
+      "a": "i",
+      "fijo": true,
+      "k": "pildora",
+      "p": 3
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#EFE6E4",
+     "rojo": "#B23A48",
+     "azul": "#3B3355",
+     "ama": "#F6D365",
+     "texto": "#6A5A5E"
+    }
+   },
+   "f1": 13410,
+   "fondoClip": [
+    {
+     "src": "busy_shopping_street_90.mp4",
+     "desde": 0.0,
+     "rate": 0.849,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  }
+ ],
+ "tiempos_reales": true,
+ "medios": {
+  "busy_shopping_street_90.mp4": "parallax2/proyecto/stock_estanco/busy_shopping_street_90.mp4",
+  "clothes_shop_assistant_customer_d0.mp4": "parallax2/proyecto/stock_loteria/clothes_shop_assistant_customer_d0.mp4",
+  "woman_smiling_phone_hand_106.mp4": "parallax2/proyecto/stock_farmacia/woman_smiling_phone_hand_106.mp4",
+  "online_shopping_phone_hands_parcel_62.mp4": "parallax2/proyecto/stock_farmacia/online_shopping_phone_hands_parcel_62.mp4",
+  "warehouse_shelves_boxes_stacked_18.mp4": "parallax2/proyecto/stock_farmacia/warehouse_shelves_boxes_stacked_18.mp4",
+  "machine_rollers_boxes_factory_40.mp4": "parallax2/proyecto/stock_estanco/machine_rollers_boxes_factory_40.mp4",
+  "employee_handling_package_8.mp4": "parallax2/proyecto/stock_loteria/employee_handling_package_8.mp4",
+  "courier_delivering_parcel_shop_22.mp4": "parallax2/proyecto/stock_farmacia/courier_delivering_parcel_shop_22.mp4",
+  "hands_laptop_papers_calculator_charts_144.mp4": "parallax2/proyecto/stock_mercadona/hands_laptop_papers_calculator_charts_144.mp4",
+  "stock_exchange_trading_floor_screens_31.mp4": "parallax2/proyecto/stock_aerolinea/stock_exchange_trading_floor_screens_31.mp4",
+  "stamp_official_document_approval_42.mp4": "parallax2/proyecto/stock_gasolinera/stamp_official_document_approval_42.mp4",
+  "shipping_containers_logistics_70.mp4": "parallax2/proyecto/stock_aeropuerto/shipping_containers_logistics_70.mp4",
+  "airport_security_checkpoint_scanner_23.mp4": "parallax2/proyecto/stock_aeropuerto/airport_security_checkpoint_scanner_23.mp4",
+  "delivery_truck_unloading_boxes_32.mp4": "parallax2/proyecto/stock_bar/delivery_truck_unloading_boxes_32.mp4",
+  "brussels_european_commission_building_35.mp4": "parallax2/proyecto/stock_aerolinea/brussels_european_commission_building_35.mp4",
+  "sale_discount_sign_shop_68.mp4": "parallax2/proyecto/stock_gimnasio/sale_discount_sign_shop_68.mp4",
+  "spanish_town_street_shops_38.mp4": "parallax2/proyecto/stock_loteria/spanish_town_street_shops_38.mp4",
+  "grano.jpg": "vox/media/comun/grano.jpg",
+  "plato_0.jpg": "vox/media/comun/plato_0.jpg",
+  "plato_1.jpg": "vox/media/comun/plato_1.jpg",
+  "plato_2.jpg": "vox/media/comun/plato_2.jpg",
+  "plato_3.jpg": "vox/media/comun/plato_3.jpg",
+  "plato_4.jpg": "vox/media/comun/plato_4.jpg",
+  "plato_5.jpg": "vox/media/comun/plato_5.jpg",
+  "g_accesorios.webp": "vox/media/shein/g_accesorios.webp",
+  "g_avion.webp": "vox/media/shein/g_avion.webp",
+  "g_balanza.webp": "vox/media/shein/g_balanza.webp",
+  "g_barco.webp": "vox/media/shein/g_barco.webp",
+  "g_camisa.webp": "vox/media/shein/g_camisa.webp",
+  "g_camiseta.webp": "vox/media/shein/g_camiseta.webp",
+  "g_compradora.webp": "vox/media/shein/g_compradora.webp",
+  "g_fabrica.webp": "vox/media/shein/g_fabrica.webp",
+  "g_fajos.webp": "vox/media/shein/g_fajos.webp",
+  "g_globo.webp": "vox/media/shein/g_globo.webp",
+  "g_jersey.webp": "vox/media/shein/g_jersey.webp",
+  "g_maniqui.webp": "vox/media/shein/g_maniqui.webp",
+  "g_mazo.webp": "vox/media/shein/g_mazo.webp",
+  "g_monedas.webp": "vox/media/shein/g_monedas.webp",
+  "g_nave.webp": "vox/media/shein/g_nave.webp",
+  "g_paquete.webp": "vox/media/shein/g_paquete.webp",
+  "g_perchero.webp": "vox/media/shein/g_perchero.webp",
+  "g_periodico.webp": "vox/media/shein/g_periodico.webp",
+  "g_persiana.webp": "vox/media/shein/g_persiana.webp",
+  "g_portatil.webp": "vox/media/shein/g_portatil.webp",
+  "g_reloj.webp": "vox/media/shein/g_reloj.webp"
+ },
+ "tema": "shein",
+ "piel": "anim"
+}

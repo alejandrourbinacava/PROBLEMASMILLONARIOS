@@ -1,0 +1,11679 @@
+{
+ "fps": 25,
+ "total": 13468,
+ "marca": {
+  "nombre": "VAPEO",
+  "color": "#2C5F5D",
+  "claro": "#E2E4DE",
+  "oscuro": "#12201F",
+  "acento": "#F4E04D",
+  "estilo": {
+   "nombre": "vox_jh_vapers",
+   "cortes": [
+    "corte"
+   ],
+   "grano": 0.06,
+   "vineta": 0.2
+  }
+ },
+ "escenas": [
+  {
+   "id": "e00_anim",
+   "f0": 0,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    0
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "España · 1 de diciembre de 2026",
+      "x": 120,
+      "y": 900,
+      "tam": 62,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        122,
+        952
+       ],
+       [
+        1052,
+        952
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "fijo": true,
+      "k": "traza",
+      "dt": 16
+     },
+     {
+      "t": "Entra en vigor una norma nueva",
+      "x": 124,
+      "y": 994,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "dt": 20
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 99,
+   "fondoClip": [
+    {
+     "src": "empty_street_night_shop_lights_34.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e01_anim",
+   "f0": 99,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Real Decreto 1044/2026 (BOE, 30-11-2026)",
+   "pasos": [
+    4,
+    41,
+    55,
+    69
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 600,
+      "y": 520,
+      "w": 860,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "Prohibido desde hoy",
+      "x": 1450,
+      "y": 190,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 4
+     },
+     {
+      "t": "Mango",
+      "x": 1450,
+      "y": 300,
+      "color": "rojo",
+      "tam": 60,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "t": "Fresa",
+      "x": 1450,
+      "y": 440,
+      "color": "rojo",
+      "tam": 60,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "Sandía",
+      "x": 1450,
+      "y": 580,
+      "color": "rojo",
+      "tam": 60,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1285.0,
+        304
+       ],
+       [
+        1615.0,
+        296
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        1285.0,
+        444
+       ],
+       [
+        1615.0,
+        436
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        1285.0,
+        584
+       ],
+       [
+        1615.0,
+        576
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "Solo sabor a tabaco",
+      "x": 1450,
+      "y": 760,
+      "color": "azul",
+      "tam": 56,
+      "a": "c",
+      "k": "pildora",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        1170,
+        830
+       ],
+       [
+        1730,
+        830
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "k": "traza",
+      "p": 3,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 1000,
+      "y": 550,
+      "z": 1.02,
+      "dur": 40
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 227,
+   "fondoClip": [
+    {
+     "src": "pear_lemon_still_life_fruit_88.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e02_anim",
+   "f0": 227,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "UPEV, vía Infobae, 30-11-2026",
+   "pasos": [
+    4,
+    171,
+    311
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 580,
+      "y": 400,
+      "w": 900,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "En tu barrio",
+      "x": 580,
+      "y": 720,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "+65 %",
+      "x": 1460,
+      "y": 330,
+      "tam": 200,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "de lo que factura el vapeo",
+      "x": 1460,
+      "y": 460,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "son líquidos con sabores",
+      "x": 1460,
+      "y": 505,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "x": 260,
+      "y": 860,
+      "w": 1400,
+      "color": "gris",
+      "h": 70,
+      "dur": 16,
+      "k": "barra",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "x": 260,
+      "y": 860,
+      "w": 910,
+      "color": "rojo",
+      "h": 70,
+      "dur": 24,
+      "k": "barra",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "t": "Sabores",
+      "x": 715,
+      "y": 860,
+      "tam": 26,
+      "a": "c",
+      "color": "blanco",
+      "k": "texto",
+      "p": 1,
+      "dt": 40
+     },
+     {
+      "t": "Resto",
+      "x": 1415,
+      "y": 860,
+      "tam": 26,
+      "a": "c",
+      "color": "blanco",
+      "k": "texto",
+      "p": 1,
+      "dt": 40
+     },
+     {
+      "t": "dos de cada tres euros",
+      "x": 1460,
+      "y": 660,
+      "tam": 64,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "dt": 50
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 28
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 572,
+   "fondoClip": [
+    {
+     "src": "busy_shopping_street_90.mp4",
+     "desde": 0.0,
+     "rate": 0.672,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e03_anim",
+   "f0": 572,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    63,
+    105
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Esa tienda no cierra *mañana*",
+      "x": 160,
+      "y": 330,
+      "tam": 86,
+      "a": "i",
+      "marca": 0,
+      "dtMarca": 26,
+      "k": "titulo"
+     },
+     {
+      "t": "No es un final",
+      "x": 160,
+      "y": 540,
+      "tam": 72,
+      "a": "i",
+      "color": "gris",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "Es una cuenta atrás",
+      "x": 160,
+      "y": 680,
+      "tam": 79,
+      "a": "i",
+      "color": "rojo",
+      "k": "titulo",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        160,
+        750
+       ],
+       [
+        960,
+        750
+       ]
+      ],
+      "color": "rojo",
+      "w": 6,
+      "dur": 14,
+      "k": "traza",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "src": "g_reloj",
+      "x": 1450,
+      "y": 920,
+      "w": 320,
+      "k": "foto",
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 560,
+      "z": 1.04
+     },
+     {
+      "p": 2,
+      "x": 900,
+      "y": 580,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 709
+  },
+  {
+   "id": "e04_anim",
+   "f0": 709,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Sin registro oficial (Sanidad / Hacienda)",
+   "pasos": [
+    4,
+    27,
+    97,
+    136
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 50,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "dt": 30
+     },
+     {
+      "t": "¿Cuántas tiendas de vapeo hay en España?",
+      "x": 960,
+      "y": 110,
+      "tam": 52,
+      "a": "c",
+      "fijo": true,
+      "k": "titulo",
+      "p": 1,
+      "sale": 3
+     },
+     {
+      "t": "?",
+      "x": 760,
+      "y": 640,
+      "tam": 420,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "No existe un censo oficial",
+      "x": 960,
+      "y": 990,
+      "color": "tinta",
+      "tam": 44,
+      "a": "c",
+      "fijo": true,
+      "k": "pildora",
+      "p": 2,
+      "sale": 3
+     },
+     {
+      "src": "g_estanco",
+      "x": 2500,
+      "y": 880,
+      "w": 380,
+      "k": "foto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "Cualquier comercio puede venderlos",
+      "x": 2500,
+      "y": 330,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "t": "sin necesidad de ser un estanco",
+      "x": 2500,
+      "y": 950,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 720,
+      "y": 560,
+      "z": 0.7
+     },
+     {
+      "p": 3,
+      "x": 2500,
+      "y": 620,
+      "z": 1.0,
+      "dur": 34
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 983
+  },
+  {
+   "id": "e05_anim",
+   "f0": 983,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    55,
+    96,
+    146
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "1",
+      "x": 200,
+      "y": 320,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo"
+     },
+     {
+      "t": "Un negocio que nadie ha contado",
+      "x": 300,
+      "y": 320,
+      "tam": 62,
+      "a": "i",
+      "k": "titulo",
+      "dt": 4
+     },
+     {
+      "t": "2",
+      "x": 200,
+      "y": 500,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "Un impuesto que apenas recauda",
+      "x": 300,
+      "y": 500,
+      "tam": 62,
+      "a": "i",
+      "k": "titulo",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "3",
+      "x": 200,
+      "y": 680,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "Le prohíben lo que *más vende*",
+      "x": 300,
+      "y": 680,
+      "tam": 62,
+      "a": "i",
+      "marca": 2,
+      "dtMarca": 20,
+      "k": "titulo",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "x": 2350,
+      "y": 520,
+      "w": 760,
+      "c": 0,
+      "k": "archivo",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        3127.0,
+        304.0
+       ],
+       [
+        3127.0,
+        348.0
+       ],
+       [
+        3035.0,
+        400
+       ],
+       [
+        3035.0,
+        800
+       ],
+       [
+        3265.0,
+        800
+       ],
+       [
+        3265.0,
+        400
+       ],
+       [
+        3173.0,
+        348.0
+       ],
+       [
+        3173.0,
+        304.0
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 30,
+      "k": "traza",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        3110.9,
+        304.0
+       ],
+       [
+        3110.9,
+        240.0
+       ],
+       [
+        3189.1,
+        240.0
+       ],
+       [
+        3189.1,
+        304.0
+       ],
+       [
+        3110.9,
+        304.0
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 14,
+      "k": "traza",
+      "p": 3,
+      "dt": 26
+     },
+     {
+      "t": "10 ml",
+      "x": 3150,
+      "y": 870,
+      "tam": 70,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 30
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 2700,
+      "y": 560,
+      "z": 1.0,
+      "dur": 34
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 1214,
+   "fondoClip": [
+    {
+     "src": "paying_cash_counter_34.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e06_anim",
+   "f0": 1214,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 1",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Una tienda *en cada esquina*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Cuántas son y cuánto cuesta abrir",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 1301,
+   "fondoClip": [
+    {
+     "src": "spanish_town_street_old_buildings_36.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e07_anim",
+   "f0": 1301,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "L'Express Franchise · UPEV, vía Infobae / OKDiario, 30-11-2026",
+   "pasos": [
+    4,
+    126,
+    238
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        960,
+        200
+       ],
+       [
+        960,
+        780
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 20,
+      "k": "traza",
+      "sale": 2
+     },
+     {
+      "t": "Un portal de franquicias",
+      "x": 500,
+      "y": 240,
+      "color": "azul",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "sale": 2
+     },
+     {
+      "t": "≈ 600",
+      "x": 500,
+      "y": 450,
+      "tam": 200,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "dt": 6
+     },
+     {
+      "t": "tiendas especializadas",
+      "x": 500,
+      "y": 590,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14,
+      "sale": 2
+     },
+     {
+      "t": "La patronal, UPEV",
+      "x": 1420,
+      "y": 240,
+      "color": "rojo",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "sale": 2
+     },
+     {
+      "t": "+450",
+      "x": 1420,
+      "y": 450,
+      "tam": 200,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "pequeñas empresas",
+      "x": 1420,
+      "y": 590,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 14,
+      "sale": 2
+     },
+     {
+      "x": 960,
+      "y": 1180,
+      "w": 900,
+      "c": 0,
+      "k": "archivo",
+      "p": 2
+     },
+     {
+      "t": "ninguna de las dos es oficial",
+      "x": 960,
+      "y": 1480,
+      "tam": 64,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 1150,
+      "z": 0.92,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 1599,
+   "fondoClip": [
+    {
+     "src": "residential_neighbourhood_street_day_39.mp4",
+     "desde": 0.0,
+     "rate": 0.399,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e08_anim",
+   "f0": 1599,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Contribución de UPEV a TRIS 2025/0044/ES (Afi), abril de 2025",
+   "pasos": [
+    4,
+    115,
+    226
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 1520,
+      "y": 330,
+      "w": 560,
+      "c": 0,
+      "k": "archivo",
+      "sale": 2
+     },
+     {
+      "titular": "Estudio de Afi para el sector: la cadena del vapeo generó *317 millones* de valor añadido en 2023",
+      "x": 700,
+      "y": 560,
+      "w": 1060,
+      "marca": 1,
+      "tam": 56,
+      "dtMarca": 40,
+      "rot": -1,
+      "cabecera": "Problemas Millonarios · Documentos",
+      "fecha": "abril de 2025",
+      "fuente": "Contribución de UPEV a TRIS (Afi)",
+      "lineas": 2,
+      "k": "recorte",
+      "dt": 6,
+      "sale": 2
+     },
+     {
+      "t": "4.630",
+      "x": 2300,
+      "y": 430,
+      "tam": 200,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "empleos",
+      "x": 2300,
+      "y": 560,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "x": 2950,
+      "y": 420,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "Directos",
+      "x": 2160,
+      "y": 700,
+      "color": "tinta",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "Indirectos",
+      "x": 2500,
+      "y": 700,
+      "color": "tinta",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "t": "Inducidos",
+      "x": 2840,
+      "y": 700,
+      "color": "tinta",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 26
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 2400,
+      "y": 540,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 1946,
+   "fondoClip": [
+    {
+     "src": "man_working_laptop_desk_58.mp4",
+     "desde": 0.0,
+     "rate": 0.806,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e09_anim",
+   "f0": 1946,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "L'Express Franchise (estimación)",
+   "pasos": [
+    4,
+    97,
+    188,
+    250
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Por qué *en cada esquina*?",
+      "x": 960,
+      "y": 170,
+      "tam": 84,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 20,
+      "k": "titulo"
+     },
+     {
+      "x": 560,
+      "y": 560,
+      "w": 640,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "x": 1000,
+      "y": 380,
+      "cols": 2,
+      "filas": 3,
+      "cw": 420,
+      "ch": 120,
+      "color": "tinta",
+      "w": 3,
+      "k": "tabla",
+      "p": 1
+     },
+     {
+      "t": "Inversión media",
+      "x": 1210,
+      "y": 680,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "≈ 20.000 €",
+      "x": 1630,
+      "y": 680,
+      "tam": 58,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "Reforma y mobiliario",
+      "x": 1210,
+      "y": 440,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "t": "5.000–20.000 €",
+      "x": 1630,
+      "y": 440,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "Mercancía inicial",
+      "x": 1210,
+      "y": 560,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3
+     },
+     {
+      "t": "≈ 6.000 €",
+      "x": 1630,
+      "y": 560,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "x": 1630,
+      "y": 680,
+      "rx": 190,
+      "ry": 62,
+      "k": "circulo",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "t": "Abrir una tienda, según un portal de franquicias",
+      "x": 1420,
+      "y": 860,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1100,
+      "y": 560,
+      "z": 1.02,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 2242,
+   "fondoClip": [
+    {
+     "src": "keys_handover_86.mp4",
+     "desde": 0.0,
+     "rate": 0.756,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e10_anim",
+   "f0": 2242,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "L'Express Franchise · franquiciasaldia.es",
+   "pasos": [
+    4,
+    77
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Lo que cuesta entrar",
+      "x": 960,
+      "y": 260,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 2
+     },
+     {
+      "x": 560,
+      "y": 400,
+      "w": 850,
+      "etiqueta": "Inversión media",
+      "valor": "≈ 20.000 €",
+      "color": "tinta",
+      "h": 64,
+      "k": "barra",
+      "dt": 4
+     },
+     {
+      "x": 560,
+      "y": 540,
+      "w": 298,
+      "etiqueta": "Algunas franquicias",
+      "valor": "desde 7.000 €",
+      "color": "rojo",
+      "h": 64,
+      "k": "barra",
+      "dt": 16
+     },
+     {
+      "t": "Sin canon",
+      "x": 640,
+      "y": 740,
+      "color": "rojo",
+      "tam": 50,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "según un directorio del sector",
+      "x": 640,
+      "y": 820,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "x": 1450,
+      "y": 800,
+      "w": 560,
+      "c": 0,
+      "k": "archivo",
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 560,
+      "z": 1.02,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 2377,
+   "fondoClip": [
+    {
+     "src": "signing_documents_desk_53.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e11_anim",
+   "f0": 2377,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    65,
+    107,
+    160
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 560,
+      "y": 480,
+      "w": 860,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "Un local pequeño",
+      "x": 1450,
+      "y": 250,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 4
+     },
+     {
+      "t": "un mostrador",
+      "x": 1450,
+      "y": 300,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "t": "unas estanterías",
+      "x": 1450,
+      "y": 350,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 20
+     },
+     {
+      "t": "La *clave* del negocio",
+      "x": 1450,
+      "y": 500,
+      "tam": 72,
+      "a": "c",
+      "marca": 1,
+      "dtMarca": 16,
+      "k": "titulo",
+      "p": 1
+     },
+     {
+      "t": "El aparato",
+      "x": 1450,
+      "y": 680,
+      "color": "azul",
+      "tam": 50,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "lo que ves en el escaparate",
+      "x": 1450,
+      "y": 760,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "no es lo que da dinero",
+      "x": 1450,
+      "y": 900,
+      "tam": 66,
+      "a": "c",
+      "k": "nota",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 580,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 2593,
+   "fondoClip": [
+    {
+     "src": "woman_behind_counter_73.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e12_anim",
+   "f0": 2593,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    53,
+    84,
+    144
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "El truco de *las maquinillas*",
+      "x": 960,
+      "y": 150,
+      "tam": 80,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 24,
+      "k": "titulo"
+     },
+     {
+      "t": "Maquinilla",
+      "x": 120,
+      "y": 420,
+      "tam": 56,
+      "a": "i",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        480,
+        420
+       ],
+       [
+        1800,
+        420
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 24,
+      "k": "traza",
+      "p": 1
+     },
+     {
+      "x": 560,
+      "y": 420,
+      "r": 26,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "El mango · una vez",
+      "x": 560,
+      "y": 330,
+      "color": "azul",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "x": 820,
+      "y": 420,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2
+     },
+     {
+      "x": 1040,
+      "y": 420,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "x": 1260,
+      "y": 420,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "x": 1480,
+      "y": 420,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 18
+     },
+     {
+      "x": 1700,
+      "y": 420,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "t": "Las cuchillas · una y otra vez",
+      "x": 1260,
+      "y": 490,
+      "tam": 26,
+      "a": "c",
+      "color": "rojo",
+      "k": "texto",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "t": "Vapeo",
+      "x": 120,
+      "y": 740,
+      "tam": 56,
+      "a": "i",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        480,
+        740
+       ],
+       [
+        1340,
+        740
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 20,
+      "k": "traza",
+      "p": 3
+     },
+     {
+      "x": 560,
+      "y": 740,
+      "r": 26,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "t": "El aparato · una vez",
+      "x": 560,
+      "y": 650,
+      "color": "azul",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 760,
+      "y": 740,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "x": 900,
+      "y": 740,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 21
+     },
+     {
+      "x": 1040,
+      "y": 740,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 26
+     },
+     {
+      "x": 1180,
+      "y": 740,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 31
+     },
+     {
+      "x": 1320,
+      "y": 740,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 36
+     },
+     {
+      "t": "El líquido · una y otra vez",
+      "x": 1040,
+      "y": 810,
+      "tam": 26,
+      "a": "c",
+      "color": "rojo",
+      "k": "texto",
+      "p": 3,
+      "dt": 36
+     },
+     {
+      "x": 1640,
+      "y": 760,
+      "w": 460,
+      "c": 0,
+      "k": "archivo",
+      "p": 3,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 2790,
+   "fondoClip": [
+    {
+     "src": "cash_register_small_shop_payment_9.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e13_anim",
+   "f0": 2790,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "BOE, RD 1044/2026 (art. 28)",
+   "pasos": [
+    4,
+    96,
+    147,
+    161
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        494.0,
+        274.4
+       ],
+       [
+        494.0,
+        322.8
+       ],
+       [
+        390.0,
+        380
+       ],
+       [
+        390.0,
+        820
+       ],
+       [
+        650.0,
+        820
+       ],
+       [
+        650.0,
+        380
+       ],
+       [
+        546.0,
+        322.8
+       ],
+       [
+        546.0,
+        274.4
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 30,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        475.8,
+        274.4
+       ],
+       [
+        475.8,
+        203.99999999999997
+       ],
+       [
+        564.2,
+        203.99999999999997
+       ],
+       [
+        564.2,
+        274.4
+       ],
+       [
+        475.8,
+        274.4
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 14,
+      "k": "traza",
+      "dt": 18
+     },
+     {
+      "pts": [
+       [
+        400.0,
+        812
+       ],
+       [
+        640.0,
+        812
+       ],
+       [
+        640.0,
+        451.6
+       ],
+       [
+        400.0,
+        451.6
+       ]
+      ],
+      "color": "azul",
+      "op": 0.35,
+      "k": "mancha",
+      "dt": 26
+     },
+     {
+      "t": "10 ml",
+      "x": 520,
+      "y": 890,
+      "tam": 80,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 20
+     },
+     {
+      "t": "máximo por frasco de recarga",
+      "x": 520,
+      "y": 960,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 26
+     },
+     {
+      "pts": [
+       [
+        1000,
+        732
+       ],
+       [
+        1000,
+        820
+       ],
+       [
+        1260,
+        820
+       ],
+       [
+        1260,
+        732
+       ],
+       [
+        1000,
+        732
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 20,
+      "k": "traza",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        1010,
+        742
+       ],
+       [
+        1250,
+        742
+       ],
+       [
+        1250,
+        812
+       ],
+       [
+        1010,
+        812
+       ]
+      ],
+      "color": "azul",
+      "op": 0.35,
+      "k": "mancha",
+      "p": 1,
+      "dt": 14,
+      "sale": 2
+     },
+     {
+      "t": "2 ml",
+      "x": 1130,
+      "y": 890,
+      "tam": 80,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "máximo por depósito",
+      "x": 1130,
+      "y": 960,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "t": "se acaba",
+      "x": 1420,
+      "y": 790,
+      "tam": 70,
+      "a": "c",
+      "k": "nota",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        1010,
+        700
+       ],
+       [
+        860,
+        560
+       ],
+       [
+        690,
+        520
+       ]
+      ],
+      "color": "rojo",
+      "w": 5,
+      "dur": 16,
+      "k": "flecha",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "y hay que volver",
+      "x": 900,
+      "y": 430,
+      "tam": 60,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 18
+     },
+     {
+      "x": 1620,
+      "y": 520,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "p": 3,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 560,
+      "z": 1.05
+     },
+     {
+      "p": 3,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 2984,
+   "fondoClip": [
+    {
+     "src": "paying_cash_counter_34.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e14_anim",
+   "f0": 2984,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    23,
+    59,
+    178
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Y cuánto *deja*?",
+      "x": 160,
+      "y": 200,
+      "tam": 96,
+      "a": "i",
+      "marca": 0,
+      "dtMarca": 20,
+      "k": "titulo"
+     },
+     {
+      "x": 1420,
+      "y": 480,
+      "w": 780,
+      "c": 0,
+      "k": "archivo",
+      "dt": 4
+     },
+     {
+      "t": "Sin datos oficiales",
+      "x": 160,
+      "y": 420,
+      "color": "rojo",
+      "tam": 46,
+      "a": "i",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "Fuente: blogs de planes de negocio",
+      "x": 160,
+      "y": 560,
+      "color": "azul",
+      "tam": 38,
+      "a": "i",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "sin metodología pública",
+      "x": 165,
+      "y": 640,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "tómalo como una estimación",
+      "x": 640,
+      "y": 830,
+      "tam": 66,
+      "a": "c",
+      "k": "nota",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 3215,
+   "fondoClip": [
+    {
+     "src": "hands_using_calculator_invoices_58.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e15_anim",
+   "f0": 3215,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "modelosdeplandenegocios.com (estimación, sin metodología pública)",
+   "pasos": [
+    4,
+    144,
+    233
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Margen bruto estimado, según blogs de planes de negocio",
+      "x": 1020,
+      "y": 240,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 2
+     },
+     {
+      "pts": [
+       [
+        560,
+        700
+       ],
+       [
+        1760,
+        700
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        560,
+        685
+       ],
+       [
+        560,
+        715
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        1160,
+        685
+       ],
+       [
+        1160,
+        715
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        1760,
+        685
+       ],
+       [
+        1760,
+        715
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "dt": 10
+     },
+     {
+      "t": "0 %",
+      "x": 560,
+      "y": 750,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "t": "50 %",
+      "x": 1160,
+      "y": 750,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "t": "100 %",
+      "x": 1760,
+      "y": 750,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "t": "Desechable",
+      "x": 530,
+      "y": 420,
+      "tam": 50,
+      "a": "d",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        1100,
+        385
+       ],
+       [
+        1220,
+        385
+       ],
+       [
+        1220,
+        455
+       ],
+       [
+        1100,
+        455
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "dt": 10
+     },
+     {
+      "t": "45–55 %",
+      "x": 1250,
+      "y": 420,
+      "tam": 56,
+      "a": "i",
+      "color": "rojo",
+      "k": "rotulo",
+      "dt": 16
+     },
+     {
+      "t": "Líquidos de gama alta",
+      "x": 530,
+      "y": 570,
+      "tam": 41,
+      "a": "d",
+      "k": "titulo",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        1220,
+        535
+       ],
+       [
+        1280,
+        535
+       ],
+       [
+        1280,
+        605
+       ],
+       [
+        1220,
+        605
+       ]
+      ],
+      "color": "azul",
+      "k": "mancha",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "55–60 %",
+      "x": 1310,
+      "y": 570,
+      "tam": 56,
+      "a": "i",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "De cada 100 € que vende la tienda",
+      "x": 960,
+      "y": 1260,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "x": 360,
+      "y": 1320,
+      "cols": 10,
+      "filas": 1,
+      "cw": 120,
+      "ch": 120,
+      "color": "tinta",
+      "w": 3,
+      "sobra": 12,
+      "k": "tabla",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        360,
+        1320
+       ],
+       [
+        480,
+        1320
+       ],
+       [
+        480,
+        1440
+       ],
+       [
+        360,
+        1440
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 2,
+      "dt": 30
+     },
+     {
+      "pts": [
+       [
+        480,
+        1320
+       ],
+       [
+        720,
+        1320
+       ],
+       [
+        720,
+        1440
+       ],
+       [
+        480,
+        1440
+       ]
+      ],
+      "color": "rojo",
+      "op": 0.35,
+      "k": "mancha",
+      "p": 2,
+      "dt": 40
+     },
+     {
+      "t": "le quedan limpios entre 10 y 30 €",
+      "x": 760,
+      "y": 1550,
+      "tam": 60,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 46
+     },
+     {
+      "src": "g_monedas",
+      "x": 1720,
+      "y": 1450,
+      "w": 150,
+      "k": "foto",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 1360,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 3564
+  },
+  {
+   "id": "e16_anim",
+   "f0": 3564,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 2",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "El aparato *y el sabor*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "De dónde viene lo que se vende",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 3711,
+   "fondoClip": [
+    {
+     "src": "shipping_containers_logistics_70.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e17_anim",
+   "f0": 3711,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "TMTPost, 28-4-2025",
+   "pasos": [
+    4,
+    90,
+    198
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 640,
+      "y": 560,
+      "rx": 430,
+      "ry": 300,
+      "color": "tinta",
+      "w": 4,
+      "dur": 24,
+      "k": "circulo"
+     },
+     {
+      "t": "China",
+      "x": 640,
+      "y": 220,
+      "tam": 80,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 10
+     },
+     {
+      "x": 840,
+      "y": 640,
+      "r": 20,
+      "color": "rojo",
+      "k": "punto",
+      "dt": 20
+     },
+     {
+      "t": "Bao'an",
+      "x": 800,
+      "y": 640,
+      "tam": 56,
+      "a": "d",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 24
+     },
+     {
+      "t": "un distrito de Shenzhen",
+      "x": 800,
+      "y": 700,
+      "tam": 26,
+      "a": "d",
+      "k": "texto",
+      "dt": 28
+     },
+     {
+      "pts": [
+       [
+        900,
+        600
+       ],
+       [
+        1180,
+        420
+       ]
+      ],
+      "color": "rojo",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1
+     },
+     {
+      "t": "+95 %",
+      "x": 1500,
+      "y": 380,
+      "tam": 180,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "de los cigarrillos electrónicos",
+      "x": 1500,
+      "y": 500,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "t": "que se fabrican en China",
+      "x": 1500,
+      "y": 545,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 22
+     },
+     {
+      "src": "g_barco",
+      "x": 2800,
+      "y": 620,
+      "w": 900,
+      "k": "foto",
+      "p": 2
+     },
+     {
+      "t": "≈ 10.100 M€",
+      "x": 2800,
+      "y": 790,
+      "tam": 140,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "exportó China en vapeadores en 2024",
+      "x": 2800,
+      "y": 900,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 16
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 2800,
+      "y": 600,
+      "z": 1.0,
+      "dur": 32
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 4015
+  },
+  {
+   "id": "e18_anim",
+   "f0": 4015,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Afi para UPEV (contribución a TRIS, 2025) · TMTPost, 28-4-2025",
+   "pasos": [
+    4,
+    30,
+    192,
+    234
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 50,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "dt": 30
+     },
+     {
+      "t": "Pero los líquidos, no",
+      "x": 960,
+      "y": 110,
+      "tam": 57,
+      "a": "c",
+      "fijo": true,
+      "k": "titulo",
+      "sale": 2
+     },
+     {
+      "x": 1276,
+      "y": 322,
+      "r": 22,
+      "color": "rojo",
+      "k": "punto",
+      "p": 1
+     },
+     {
+      "t": "Cataluña",
+      "x": 1236,
+      "y": 262,
+      "tam": 44,
+      "a": "d",
+      "k": "titulo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "80 %",
+      "x": 1580,
+      "y": 260,
+      "tam": 170,
+      "a": "i",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "de la producción",
+      "x": 1585,
+      "y": 370,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "t": "de líquidos de España",
+      "x": 1585,
+      "y": 410,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 22
+     },
+     {
+      "src": "g_barco",
+      "x": 2380,
+      "y": 1050,
+      "w": 420,
+      "k": "foto",
+      "p": 2
+     },
+     {
+      "t": "Desde Shenzhen",
+      "x": 2380,
+      "y": 1120,
+      "color": "tinta",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        2100,
+        960
+       ],
+       [
+        1700,
+        700
+       ],
+       [
+        1306,
+        362
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 40,
+      "k": "flecha",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "el aparato cruza medio mundo",
+      "x": 2180,
+      "y": 820,
+      "tam": 52,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 30
+     },
+     {
+      "t": "el sabor, aquí al lado",
+      "x": 1156,
+      "y": 462,
+      "tam": 60,
+      "a": "c",
+      "k": "nota",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 780,
+      "y": 600,
+      "z": 0.82
+     },
+     {
+      "p": 1,
+      "x": 1300,
+      "y": 500,
+      "z": 0.95,
+      "dur": 30
+     },
+     {
+      "p": 2,
+      "x": 1500,
+      "y": 640,
+      "z": 0.7,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 4287
+  },
+  {
+   "id": "e19_anim",
+   "f0": 4287,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 3",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Quién *compra*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Los datos de Sanidad",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 4467,
+   "fondoClip": [
+    {
+     "src": "doctor_consultation_patient_office_27.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e20_anim",
+   "f0": 4467,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "EDADES 2024, Plan Nacional sobre Drogas",
+   "pasos": [
+    4,
+    203,
+    252
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Ha usado alguna vez un cigarrillo electrónico · de 15 a 64 años",
+      "x": 880,
+      "y": 170,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 2
+     },
+     {
+      "pts": [
+       [
+        380,
+        900
+       ],
+       [
+        1420,
+        900
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "x": 1300,
+      "y": 330,
+      "r": 18,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "dt": 8
+     },
+     {
+      "t": "19 %",
+      "x": 1300,
+      "y": 240,
+      "tam": 110,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "dt": 10
+     },
+     {
+      "t": "2024",
+      "x": 1300,
+      "y": 960,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "x": 500,
+      "y": 585.0,
+      "r": 18,
+      "color": "tinta",
+      "pulso": false,
+      "k": "punto",
+      "p": 1
+     },
+     {
+      "t": "10,5 %",
+      "x": 500,
+      "y": 495.0,
+      "tam": 110,
+      "a": "c",
+      "color": "tinta",
+      "k": "cifra",
+      "p": 1,
+      "dt": 2
+     },
+     {
+      "t": "2020",
+      "x": 500,
+      "y": 960,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        500,
+        585
+       ],
+       [
+        1300,
+        330
+       ]
+      ],
+      "color": "rojo",
+      "w": 6,
+      "dur": 24,
+      "k": "traza",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "casi el doble en cuatro años",
+      "x": 1000,
+      "y": 640,
+      "tam": 58,
+      "a": "c",
+      "k": "nota",
+      "p": 2
+     },
+     {
+      "x": 1660,
+      "y": 640,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 980,
+      "y": 560,
+      "z": 1.03,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 4761,
+   "fondoClip": [
+    {
+     "src": "crowd_plaza_aerial_bw_67.mp4",
+     "desde": 0.0,
+     "rate": 0.944,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e21_anim",
+   "f0": 4761,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "EDADES 2024, Plan Nacional sobre Drogas · OEDA, infografía EDADES 2024",
+   "pasos": [
+    4,
+    57,
+    118,
+    198,
+    275
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "12 %",
+      "x": 420,
+      "y": 330,
+      "tam": 180,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra"
+     },
+     {
+      "t": "lo usó en el último año",
+      "x": 420,
+      "y": 460,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "Más mujeres que hombres",
+      "x": 1330,
+      "y": 250,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "x": 1060,
+      "y": 420,
+      "w": 588,
+      "etiqueta": "Mujeres",
+      "valor": "14,7 %",
+      "color": "rojo",
+      "h": 70,
+      "k": "barra",
+      "p": 2
+     },
+     {
+      "x": 1060,
+      "y": 540,
+      "w": 372,
+      "etiqueta": "Hombres",
+      "valor": "9,3 %",
+      "color": "azul",
+      "h": 70,
+      "k": "barra",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "x": 560,
+      "y": 800,
+      "w": 620,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "x": 2500,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3
+     },
+     {
+      "x": 2556,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3
+     },
+     {
+      "x": 2612,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3
+     },
+     {
+      "x": 2668,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3
+     },
+     {
+      "x": 2724,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3
+     },
+     {
+      "x": 2780,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 1
+     },
+     {
+      "x": 2836,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 1
+     },
+     {
+      "x": 2892,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 1
+     },
+     {
+      "x": 2948,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 1
+     },
+     {
+      "x": 3004,
+      "y": 300,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 1
+     },
+     {
+      "x": 2500,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 2
+     },
+     {
+      "x": 2556,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 2
+     },
+     {
+      "x": 2612,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 2
+     },
+     {
+      "x": 2668,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 2
+     },
+     {
+      "x": 2724,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 2
+     },
+     {
+      "x": 2780,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 3
+     },
+     {
+      "x": 2836,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 3
+     },
+     {
+      "x": 2892,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 3
+     },
+     {
+      "x": 2948,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 3
+     },
+     {
+      "x": 3004,
+      "y": 356,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 3
+     },
+     {
+      "x": 2500,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "x": 2556,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "x": 2612,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "x": 2668,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "x": 2724,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 4
+     },
+     {
+      "x": 2780,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 5
+     },
+     {
+      "x": 2836,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 5
+     },
+     {
+      "x": 2892,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 5
+     },
+     {
+      "x": 2948,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 5
+     },
+     {
+      "x": 3004,
+      "y": 412,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 5
+     },
+     {
+      "x": 2500,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "x": 2556,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "x": 2612,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "x": 2668,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "x": 2724,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "x": 2780,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 7
+     },
+     {
+      "x": 2836,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 7
+     },
+     {
+      "x": 2892,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 7
+     },
+     {
+      "x": 2948,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 7
+     },
+     {
+      "x": 3004,
+      "y": 468,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 7
+     },
+     {
+      "x": 2500,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "x": 2556,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "x": 2612,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "x": 2668,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "x": 2724,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "x": 2780,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 9
+     },
+     {
+      "x": 2836,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 9
+     },
+     {
+      "x": 2892,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 9
+     },
+     {
+      "x": 2948,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 9
+     },
+     {
+      "x": 3004,
+      "y": 524,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 9
+     },
+     {
+      "x": 2500,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 2556,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 2612,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 2668,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 2724,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 2780,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 11
+     },
+     {
+      "x": 2836,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 11
+     },
+     {
+      "x": 2892,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 11
+     },
+     {
+      "x": 2948,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 11
+     },
+     {
+      "x": 3004,
+      "y": 580,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 11
+     },
+     {
+      "x": 2500,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "x": 2556,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "x": 2612,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "x": 2668,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "x": 2724,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "x": 2780,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 13
+     },
+     {
+      "x": 2836,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 13
+     },
+     {
+      "x": 2892,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 13
+     },
+     {
+      "x": 2948,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 13
+     },
+     {
+      "x": 3004,
+      "y": 636,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 13
+     },
+     {
+      "x": 2500,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 14
+     },
+     {
+      "x": 2556,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 14
+     },
+     {
+      "x": 2612,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 14
+     },
+     {
+      "x": 2668,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 14
+     },
+     {
+      "x": 2724,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 14
+     },
+     {
+      "x": 2780,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 15
+     },
+     {
+      "x": 2836,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 15
+     },
+     {
+      "x": 2892,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 15
+     },
+     {
+      "x": 2948,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 15
+     },
+     {
+      "x": 3004,
+      "y": 692,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 15
+     },
+     {
+      "x": 2500,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "x": 2556,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "x": 2612,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "x": 2668,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "x": 2724,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "x": 2780,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 17
+     },
+     {
+      "x": 2836,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 17
+     },
+     {
+      "x": 2892,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 17
+     },
+     {
+      "x": 2948,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 17
+     },
+     {
+      "x": 3004,
+      "y": 748,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 17
+     },
+     {
+      "x": 2500,
+      "y": 804,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 18
+     },
+     {
+      "x": 2556,
+      "y": 804,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 18
+     },
+     {
+      "x": 2612,
+      "y": 804,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 18
+     },
+     {
+      "x": 2668,
+      "y": 804,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 18
+     },
+     {
+      "x": 2724,
+      "y": 804,
+      "r": 17,
+      "color": "gris",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 18
+     },
+     {
+      "x": 2780,
+      "y": 804,
+      "r": 17,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 19
+     },
+     {
+      "x": 2836,
+      "y": 804,
+      "r": 17,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 19
+     },
+     {
+      "x": 2892,
+      "y": 804,
+      "r": 17,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 19
+     },
+     {
+      "x": 2948,
+      "y": 804,
+      "r": 17,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 19
+     },
+     {
+      "x": 3004,
+      "y": 804,
+      "r": 17,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 3,
+      "dt": 19
+     },
+     {
+      "t": "5 de cada 100",
+      "x": 3140,
+      "y": 420,
+      "tam": 84,
+      "a": "i",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 20
+     },
+     {
+      "t": "lo usaron en el último mes",
+      "x": 3145,
+      "y": 510,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 3,
+      "dt": 26
+     },
+     {
+      "t": "Perfil más frecuente: 15–24 años",
+      "x": 3140,
+      "y": 660,
+      "color": "azul",
+      "tam": 38,
+      "a": "i",
+      "k": "pildora",
+      "p": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 3100,
+      "y": 540,
+      "z": 1.0,
+      "dur": 32
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 5127,
+   "fondoClip": [
+    {
+     "src": "busy_shopping_street_90.mp4",
+     "desde": 0.0,
+     "rate": 0.635,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e22_anim",
+   "f0": 5127,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "ESTUDES 2025, Ministerio de Sanidad (5-11-2025)",
+   "pasos": [
+    4,
+    43,
+    213,
+    257
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "El dato que *más pesa*",
+      "x": 960,
+      "y": 150,
+      "tam": 84,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 20,
+      "k": "titulo"
+     },
+     {
+      "t": "Encuesta ESTUDES 2025 · estudiantes de 14 a 18 años",
+      "x": 960,
+      "y": 250,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 260,
+      "y": 540,
+      "w": 1400,
+      "color": "gris",
+      "h": 110,
+      "dur": 16,
+      "k": "barra",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "x": 260,
+      "y": 540,
+      "w": 693,
+      "color": "rojo",
+      "h": 110,
+      "dur": 26,
+      "k": "barra",
+      "p": 2
+     },
+     {
+      "t": "49,5 %",
+      "x": 606,
+      "y": 350,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "lo ha probado",
+      "x": 606,
+      "y": 445,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        960,
+        460
+       ],
+       [
+        960,
+        620
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 18,
+      "k": "traza",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "t": "la mitad",
+      "x": 960,
+      "y": 650,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "t": "Chicas 50,5 %",
+      "x": 420,
+      "y": 790,
+      "color": "rojo",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 3
+     },
+     {
+      "t": "Chicos 48,5 %",
+      "x": 840,
+      "y": 790,
+      "color": "azul",
+      "tam": 42,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 1500,
+      "y": 820,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 5441,
+   "fondoClip": [
+    {
+     "src": "hands_table_notes_topdown_84.mp4",
+     "desde": 0.0,
+     "rate": 0.887,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e23_anim",
+   "f0": 5441,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "ESTUDES 2025, Ministerio de Sanidad",
+   "pasos": [
+    4,
+    95,
+    146,
+    179
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "2023",
+      "x": 420,
+      "y": 800,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "2025",
+      "x": 1000,
+      "y": 800,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "pts": [
+       [
+        300,
+        750
+       ],
+       [
+        1120,
+        750
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 16,
+      "k": "traza"
+     },
+     {
+      "x": 420,
+      "y": 315.99999999999994,
+      "r": 18,
+      "color": "tinta",
+      "pulso": false,
+      "k": "punto",
+      "dt": 4
+     },
+     {
+      "t": "54,6 %",
+      "x": 420,
+      "y": 225.99999999999994,
+      "tam": 100,
+      "a": "c",
+      "color": "tinta",
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "x": 1000,
+      "y": 520.0,
+      "r": 18,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "dt": 14
+     },
+     {
+      "t": "49,5 %",
+      "x": 1000,
+      "y": 620.0,
+      "tam": 100,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        420,
+        315.99999999999994
+       ],
+       [
+        1000,
+        520.0
+       ]
+      ],
+      "color": "rojo",
+      "w": 6,
+      "dur": 20,
+      "k": "traza",
+      "dt": 18
+     },
+     {
+      "t": "Percepción de riesgo: en máximos",
+      "x": 1500,
+      "y": 280,
+      "color": "azul",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "Pero sigue siendo la mitad",
+      "x": 1500,
+      "y": 460,
+      "tam": 52,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "x": 1500,
+      "y": 720,
+      "w": 520,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "Venderles *está prohibido*",
+      "x": 960,
+      "y": 1010,
+      "tam": 100,
+      "a": "c",
+      "marca": 3,
+      "dtMarca": 14,
+      "k": "titulo",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 640,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 5669,
+   "fondoClip": [
+    {
+     "src": "doctor_writing_prescription_desk_26.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e24_anim",
+   "f0": 5669,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "El Periòdic, 16-7-2026",
+   "pasos": [
+    4,
+    32,
+    168,
+    256
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "#D2CABB",
+      "k": "mancha"
+     },
+     {
+      "pts": [
+       [
+        124,
+        305
+       ],
+       [
+        121,
+        200
+       ],
+       [
+        77,
+        157
+       ],
+       [
+        88,
+        114
+       ],
+       [
+        187,
+        64
+       ],
+       [
+        253,
+        36
+       ],
+       [
+        330,
+        64
+       ],
+       [
+        462,
+        57
+       ],
+       [
+        605,
+        86
+       ],
+       [
+        682,
+        79
+       ],
+       [
+        770,
+        93
+       ],
+       [
+        902,
+        89
+       ],
+       [
+        946,
+        136
+       ],
+       [
+        1023,
+        164
+       ],
+       [
+        1177,
+        164
+       ],
+       [
+        1260,
+        222
+       ],
+       [
+        1342,
+        225
+       ],
+       [
+        1450,
+        225
+       ],
+       [
+        1452,
+        300
+       ],
+       [
+        1342,
+        386
+       ],
+       [
+        1210,
+        422
+       ],
+       [
+        1199,
+        472
+       ],
+       [
+        1100,
+        572
+       ],
+       [
+        1067,
+        644
+       ],
+       [
+        1122,
+        751
+       ],
+       [
+        1045,
+        815
+       ],
+       [
+        1018,
+        915
+       ],
+       [
+        924,
+        965
+       ],
+       [
+        869,
+        1040
+       ],
+       [
+        770,
+        1037
+       ],
+       [
+        616,
+        1044
+       ],
+       [
+        550,
+        1080
+       ],
+       [
+        484,
+        1144
+       ],
+       [
+        440,
+        1101
+       ],
+       [
+        396,
+        1030
+       ],
+       [
+        286,
+        972
+       ],
+       [
+        275,
+        915
+       ],
+       [
+        330,
+        858
+       ],
+       [
+        308,
+        772
+       ],
+       [
+        330,
+        715
+       ],
+       [
+        275,
+        629
+       ],
+       [
+        341,
+        543
+       ],
+       [
+        352,
+        429
+       ],
+       [
+        418,
+        343
+       ],
+       [
+        374,
+        293
+       ],
+       [
+        286,
+        307
+       ],
+       [
+        209,
+        279
+       ],
+       [
+        124,
+        305
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 50,
+      "k": "traza"
+     },
+     {
+      "pts": [
+       [
+        1358,
+        629
+       ],
+       [
+        1441,
+        579
+       ],
+       [
+        1480,
+        615
+       ],
+       [
+        1430,
+        672
+       ],
+       [
+        1386,
+        644
+       ],
+       [
+        1358,
+        629
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "dt": 30
+     },
+     {
+      "t": "¿Cómo llega *a sus manos*?",
+      "x": 960,
+      "y": 120,
+      "tam": 80,
+      "a": "c",
+      "marca": 0,
+      "fijo": true,
+      "dtMarca": 20,
+      "k": "titulo",
+      "sale": 2
+     },
+     {
+      "x": 1047,
+      "y": 808,
+      "r": 20,
+      "color": "rojo",
+      "k": "punto",
+      "p": 1
+     },
+     {
+      "t": "Alicante",
+      "x": 1087,
+      "y": 778,
+      "tam": 54,
+      "a": "i",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "Guardia Civil · julio de 2026",
+      "x": 1091,
+      "y": 838,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "titular": "Venta a menores constatada en *9 de 10* establecimientos inspeccionados",
+      "x": 2700,
+      "y": 430,
+      "w": 1000,
+      "marca": 3,
+      "tam": 58,
+      "dtMarca": 10,
+      "rot": 1,
+      "cabecera": "Problemas Millonarios · Hemeroteca",
+      "fecha": "16 jul. 2026",
+      "fuente": "El Periòdic, 16-7-2026",
+      "lineas": 2,
+      "k": "recorte",
+      "p": 2
+     },
+     {
+      "x": 2200,
+      "y": 800,
+      "cols": 10,
+      "filas": 1,
+      "cw": 100,
+      "ch": 100,
+      "color": "tinta",
+      "w": 3,
+      "sobra": 10,
+      "k": "tabla",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        2200,
+        800
+       ],
+       [
+        2300,
+        800
+       ],
+       [
+        2300,
+        900
+       ],
+       [
+        2200,
+        900
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        2300,
+        800
+       ],
+       [
+        2400,
+        800
+       ],
+       [
+        2400,
+        900
+       ],
+       [
+        2300,
+        900
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 3,
+      "dt": 19
+     },
+     {
+      "pts": [
+       [
+        2400,
+        800
+       ],
+       [
+        2500,
+        800
+       ],
+       [
+        2500,
+        900
+       ],
+       [
+        2400,
+        900
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 3,
+      "dt": 22
+     },
+     {
+      "pts": [
+       [
+        2500,
+        800
+       ],
+       [
+        2600,
+        800
+       ],
+       [
+        2600,
+        900
+       ],
+       [
+        2500,
+        900
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 3,
+      "dt": 25
+     },
+     {
+      "pts": [
+       [
+        2600,
+        800
+       ],
+       [
+        2700,
+        800
+       ],
+       [
+        2700,
+        900
+       ],
+       [
+        2600,
+        900
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 3,
+      "dt": 28
+     },
+     {
+      "pts": [
+       [
+        2700,
+        800
+       ],
+       [
+        2800,
+        800
+       ],
+       [
+        2800,
+        900
+       ],
+       [
+        2700,
+        900
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 3,
+      "dt": 31
+     },
+     {
+      "pts": [
+       [
+        2800,
+        800
+       ],
+       [
+        2900,
+        800
+       ],
+       [
+        2900,
+        900
+       ],
+       [
+        2800,
+        900
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 3,
+      "dt": 34
+     },
+     {
+      "pts": [
+       [
+        2900,
+        800
+       ],
+       [
+        3000,
+        800
+       ],
+       [
+        3000,
+        900
+       ],
+       [
+        2900,
+        900
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 3,
+      "dt": 37
+     },
+     {
+      "pts": [
+       [
+        3000,
+        800
+       ],
+       [
+        3100,
+        800
+       ],
+       [
+        3100,
+        900
+       ],
+       [
+        3000,
+        900
+       ]
+      ],
+      "color": "rojo",
+      "k": "mancha",
+      "p": 3,
+      "dt": 40
+     },
+     {
+      "t": "9 de 10 establecimientos inspeccionados",
+      "x": 2700,
+      "y": 950,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 40
+     },
+     {
+      "src": "g_periodico",
+      "x": 3430,
+      "y": 900,
+      "w": 360,
+      "k": "foto",
+      "p": 2,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 780,
+      "y": 600,
+      "z": 0.8
+     },
+     {
+      "p": 1,
+      "x": 1100,
+      "y": 780,
+      "z": 1.4,
+      "dur": 28
+     },
+     {
+      "p": 2,
+      "x": 2700,
+      "y": 620,
+      "z": 1.0,
+      "dur": 32
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 6028
+  },
+  {
+   "id": "e25_anim",
+   "f0": 6028,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "El Periòdic, 16-7-2026",
+   "pasos": [
+    4,
+    91,
+    151
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 560,
+      "y": 430,
+      "w": 820,
+      "c": 0,
+      "k": "archivo"
+     },
+     {
+      "t": "12",
+      "x": 1350,
+      "y": 330,
+      "tam": 220,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "máquinas expendedoras",
+      "x": 1350,
+      "y": 480,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "t": "sin control de edad",
+      "x": 1350,
+      "y": 525,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        1050,
+        780
+       ],
+       [
+        1650,
+        780
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 16,
+      "k": "traza",
+      "p": 1
+     },
+     {
+      "x": 1050,
+      "y": 780,
+      "r": 18,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 1
+     },
+     {
+      "x": 1650,
+      "y": 780,
+      "r": 18,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "una máquina",
+      "x": 1050,
+      "y": 840,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "un instituto",
+      "x": 1650,
+      "y": 840,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "≈ 50 metros",
+      "x": 1350,
+      "y": 720,
+      "tam": 60,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "t": "Propuestas de sanción, no multas firmes",
+      "x": 560,
+      "y": 760,
+      "color": "tinta",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 6279,
+   "fondoClip": [
+    {
+     "src": "vending_machine_drinks_73.mp4",
+     "desde": 0.0,
+     "rate": 0.555,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e26_anim",
+   "f0": 6279,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 4",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "El dinero *público*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Un impuesto nuevo desde 2024",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 6434,
+   "fondoClip": [
+    {
+     "src": "euro_coins_78.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e27_anim",
+   "f0": 6434,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ley 7/2024 · Agencia Tributaria",
+   "pasos": [
+    4,
+    140
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Impuesto por cada mililitro de líquido",
+      "x": 700,
+      "y": 250,
+      "tam": 26,
+      "a": "c",
+      "k": "texto"
+     },
+     {
+      "x": 200,
+      "y": 330,
+      "cols": 2,
+      "filas": 2,
+      "cw": 500,
+      "ch": 170,
+      "color": "tinta",
+      "w": 3,
+      "k": "tabla"
+     },
+     {
+      "t": "Hasta 15 mg/ml de nicotina",
+      "x": 450,
+      "y": 390,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 6
+     },
+     {
+      "t": "o sin nicotina",
+      "x": 450,
+      "y": 440,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "0,15 €",
+      "x": 950,
+      "y": 415,
+      "tam": 90,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "dt": 12
+     },
+     {
+      "t": "Más de 15 mg/ml",
+      "x": 450,
+      "y": 585,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "0,20 €",
+      "x": 950,
+      "y": 585,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "x": 1550,
+      "y": 480,
+      "w": 600,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "t": "Ley 7/2024",
+      "x": 1550,
+      "y": 700,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.02
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 6620,
+   "fondoClip": [
+    {
+     "src": "legal_text_book_pages_law_47.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e28_anim",
+   "f0": 6620,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Agencia Tributaria · cálculo sobre la tarifa oficial",
+   "pasos": [
+    4,
+    77,
+    184
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Se cobra desde el 1 de abril de 2025",
+      "x": 960,
+      "y": 190,
+      "color": "tinta",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "pts": [
+       [
+        307.0,
+        379.2
+       ],
+       [
+        307.0,
+        425.4
+       ],
+       [
+        215.0,
+        480
+       ],
+       [
+        215.0,
+        900
+       ],
+       [
+        445.0,
+        900
+       ],
+       [
+        445.0,
+        480
+       ],
+       [
+        353.0,
+        425.4
+       ],
+       [
+        353.0,
+        379.2
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 30,
+      "k": "traza",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        290.9,
+        379.2
+       ],
+       [
+        290.9,
+        312.0
+       ],
+       [
+        369.1,
+        312.0
+       ],
+       [
+        369.1,
+        379.2
+       ],
+       [
+        290.9,
+        379.2
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 14,
+      "k": "traza",
+      "dt": 26
+     },
+     {
+      "pts": [
+       [
+        225.0,
+        892
+       ],
+       [
+        435.0,
+        892
+       ],
+       [
+        435.0,
+        548.6
+       ],
+       [
+        225.0,
+        548.6
+       ]
+      ],
+      "color": "azul",
+      "op": 0.35,
+      "k": "mancha",
+      "dt": 34
+     },
+     {
+      "t": "10 ml",
+      "x": 330,
+      "y": 960,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 24
+     },
+     {
+      "t": "10 ml",
+      "x": 760,
+      "y": 540,
+      "tam": 100,
+      "a": "c",
+      "color": "tinta",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "×",
+      "x": 965,
+      "y": 540,
+      "tam": 90,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "0,15 €",
+      "x": 1170,
+      "y": 540,
+      "tam": 100,
+      "a": "c",
+      "color": "azul",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "t": "=",
+      "x": 1390,
+      "y": 540,
+      "tam": 90,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 26
+     },
+     {
+      "t": "1,50 €",
+      "x": 1610,
+      "y": 540,
+      "tam": 100,
+      "a": "c",
+      "color": "rojo",
+      "fija": true,
+      "k": "cifra",
+      "p": 1,
+      "dt": 32
+     },
+     {
+      "t": "de impuesto por frasco",
+      "x": 1610,
+      "y": 640,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 38
+     },
+     {
+      "x": 1610,
+      "y": 540,
+      "rx": 190,
+      "ry": 80,
+      "k": "circulo",
+      "p": 1,
+      "dt": 44
+     },
+     {
+      "t": "Y encima, IVA del 21 %",
+      "x": 1610,
+      "y": 780,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "x": 1000,
+      "y": 860,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 6865,
+   "fondoClip": [
+    {
+     "src": "cash_register_small_shop_payment_9.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e29_anim",
+   "f0": 6865,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "AEAT, Informe anual de recaudación 2025",
+   "pasos": [
+    4,
+    23,
+    105,
+    160
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Cuánto *recaudó*?",
+      "x": 160,
+      "y": 180,
+      "tam": 96,
+      "a": "i",
+      "marca": 0,
+      "dtMarca": 20,
+      "k": "titulo"
+     },
+     {
+      "x": 1400,
+      "y": 400,
+      "w": 700,
+      "c": 0,
+      "k": "archivo",
+      "dt": 4
+     },
+     {
+      "t": "30 M€",
+      "x": 160,
+      "y": 400,
+      "tam": 200,
+      "a": "i",
+      "color": "azul",
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "en su primer año · Agencia Tributaria",
+      "x": 165,
+      "y": 560,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        200,
+        900
+       ],
+       [
+        290,
+        900
+       ],
+       [
+        290,
+        740
+       ],
+       [
+        200,
+        740
+       ]
+      ],
+      "color": "azul",
+      "op": 0.8,
+      "k": "mancha",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        320,
+        900
+       ],
+       [
+        410,
+        900
+       ],
+       [
+        410,
+        740
+       ],
+       [
+        320,
+        740
+       ]
+      ],
+      "color": "azul",
+      "op": 0.8,
+      "k": "mancha",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        440,
+        900
+       ],
+       [
+        530,
+        900
+       ],
+       [
+        530,
+        740
+       ],
+       [
+        440,
+        740
+       ]
+      ],
+      "color": "azul",
+      "op": 0.8,
+      "k": "mancha",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        560,
+        900
+       ],
+       [
+        650,
+        900
+       ],
+       [
+        650,
+        740
+       ],
+       [
+        560,
+        740
+       ]
+      ],
+      "color": "azul",
+      "op": 0.8,
+      "k": "mancha",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        680,
+        900
+       ],
+       [
+        770,
+        900
+       ],
+       [
+        770,
+        740
+       ],
+       [
+        680,
+        740
+       ]
+      ],
+      "color": "azul",
+      "op": 0.8,
+      "k": "mancha",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        800,
+        900
+       ],
+       [
+        890,
+        900
+       ],
+       [
+        890,
+        740
+       ],
+       [
+        800,
+        740
+       ]
+      ],
+      "color": "azul",
+      "op": 0.8,
+      "k": "mancha",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "t": "jul",
+      "x": 245,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2
+     },
+     {
+      "t": "ago",
+      "x": 365,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "sep",
+      "x": 485,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "oct",
+      "x": 605,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "nov",
+      "x": 725,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "t": "dic",
+      "x": 845,
+      "y": 940,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "t": "poco más de 4 M€ al mes",
+      "x": 560,
+      "y": 690,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "t": "«impacto menor»",
+      "x": 1400,
+      "y": 800,
+      "tam": 80,
+      "a": "c",
+      "k": "nota",
+      "p": 3
+     },
+     {
+      "t": "dice la propia Hacienda",
+      "x": 1400,
+      "y": 900,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 12
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 7087,
+   "fondoClip": [
+    {
+     "src": "counting_coins_36.mp4",
+     "desde": 0.34,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e30_anim",
+   "f0": 7087,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "AEAT, Informe anual de recaudación 2025",
+   "pasos": [
+    4,
+    153,
+    234
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Impuesto sobre el tabaco · 2025",
+      "x": 300,
+      "y": 330,
+      "tam": 56,
+      "a": "i",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "x": 300,
+      "y": 460,
+      "w": 3670,
+      "valor": "7.340 M€",
+      "color": "tinta",
+      "h": 120,
+      "tamV": 110,
+      "dur": 110,
+      "k": "barra",
+      "dt": 6
+     },
+     {
+      "src": "g_cajetilla",
+      "x": 3870,
+      "y": 380,
+      "w": 170,
+      "k": "foto",
+      "dt": 90
+     },
+     {
+      "t": "Impuesto sobre el vapeo · 2025",
+      "x": 300,
+      "y": 660,
+      "tam": 56,
+      "a": "i",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 10
+     },
+     {
+      "x": 300,
+      "y": 780,
+      "w": 15,
+      "valor": "30 M€",
+      "color": "rojo",
+      "h": 120,
+      "tamV": 110,
+      "k": "barra",
+      "dt": 14
+     },
+     {
+      "t": "ni el 0,5 %",
+      "x": 980,
+      "y": 960,
+      "tam": 150,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "sale": 2
+     },
+     {
+      "src": "g_cajetilla",
+      "x": 1130,
+      "y": 1470,
+      "w": 150,
+      "k": "foto",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "¿Se vende poco?",
+      "x": 700,
+      "y": 1600,
+      "color": "azul",
+      "tam": 60,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "¿O una parte no se declara?",
+      "x": 1560,
+      "y": 1600,
+      "color": "rojo",
+      "tam": 60,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 14
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 560,
+      "z": 1.0
+     },
+     {
+      "p": 0,
+      "dt": 16,
+      "x": 3300,
+      "y": 560,
+      "z": 1.0,
+      "dur": 100
+     },
+     {
+      "p": 1,
+      "x": 2300,
+      "y": 700,
+      "z": 0.4,
+      "dur": 30
+     },
+     {
+      "p": 2,
+      "x": 1130,
+      "y": 1560,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 7447
+  },
+  {
+   "id": "e31_anim",
+   "f0": 7447,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "UPEV, vía Vozpópuli, 12-6-2026",
+   "pasos": [
+    4,
+    41,
+    135,
+    213
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "La respuesta de la patronal",
+      "x": 960,
+      "y": 200,
+      "tam": 70,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo"
+     },
+     {
+      "t": "Producto vendido en España",
+      "x": 960,
+      "y": 320,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 260,
+      "y": 430,
+      "w": 1400,
+      "color": "gris",
+      "h": 100,
+      "dur": 16,
+      "k": "barra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 1100,
+      "y": 430,
+      "w": 560,
+      "color": "rojo",
+      "h": 100,
+      "dur": 20,
+      "k": "barra",
+      "p": 1,
+      "dt": 18
+     },
+     {
+      "t": "40 % ilegal",
+      "x": 1380,
+      "y": 430,
+      "tam": 60,
+      "a": "c",
+      "color": "blanco",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 34
+     },
+     {
+      "t": "según la patronal",
+      "x": 1380,
+      "y": 520,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 36
+     },
+     {
+      "t": "Parte interesada · sin metodología pública",
+      "x": 560,
+      "y": 690,
+      "color": "tinta",
+      "tam": 36,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "x": 1400,
+      "y": 770,
+      "w": 600,
+      "c": 0,
+      "k": "archivo",
+      "p": 3
+     },
+     {
+      "t": "pero hay hechos",
+      "x": 560,
+      "y": 860,
+      "tam": 66,
+      "a": "c",
+      "k": "nota",
+      "p": 3,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 7711,
+   "fondoClip": [
+    {
+     "src": "warehouse_shelves_boxes_stacked_18.mp4",
+     "desde": 0.0,
+     "rate": 0.745,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e32_anim",
+   "f0": 7711,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ministerio de Hacienda / AEAT, 28-5-2026",
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Peligros (Granada) · mayo de 2026",
+      "x": 120,
+      "y": 900,
+      "tam": 76,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        122,
+        952
+       ],
+       [
+        1112,
+        952
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "fijo": true,
+      "k": "traza",
+      "dt": 16
+     },
+     {
+      "t": "Hacienda y la Guardia Civil desmantelan una nave",
+      "x": 124,
+      "y": 994,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "texto",
+      "dt": 20
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 7911,
+   "fondoClip": [
+    {
+     "src": "stack_of_cigarette_cartons_22.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e33_anim",
+   "f0": 7911,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ministerio de Hacienda / AEAT, 28-5-2026",
+   "pasos": [
+    4,
+    51
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "src": "g_nave",
+      "x": 560,
+      "y": 700,
+      "w": 900,
+      "k": "foto",
+      "dt": 2
+     },
+     {
+      "t": "Presuntamente preparaba líquidos de forma ilegal",
+      "x": 560,
+      "y": 790,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "8.000",
+      "x": 1450,
+      "y": 330,
+      "tam": 180,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "dt": 4
+     },
+     {
+      "t": "envases listos para la venta",
+      "x": 1450,
+      "y": 450,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 12
+     },
+     {
+      "t": "≈ 890.000 €",
+      "x": 1450,
+      "y": 640,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "en material",
+      "x": 1450,
+      "y": 740,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 980,
+      "y": 560,
+      "z": 1.02,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 8033
+  },
+  {
+   "id": "e34_anim",
+   "f0": 8033,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Ministerio de Hacienda / AEAT, 28-5-2026",
+   "pasos": [
+    4,
+    81,
+    204
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "x": 160,
+      "y": 280,
+      "cols": 4,
+      "filas": 1,
+      "cw": 400,
+      "ch": 260,
+      "color": "tinta",
+      "w": 3,
+      "k": "tabla"
+     },
+     {
+      "t": "170",
+      "x": 360,
+      "y": 380,
+      "tam": 130,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "dt": 6
+     },
+     {
+      "t": "comercios",
+      "x": 360,
+      "y": 480,
+      "tam": 22,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "inspeccionados",
+      "x": 360,
+      "y": 512,
+      "tam": 22,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "t": "8",
+      "x": 760,
+      "y": 380,
+      "tam": 130,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra",
+      "dt": 12
+     },
+     {
+      "t": "comunidades",
+      "x": 760,
+      "y": 490,
+      "tam": 22,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "t": "3",
+      "x": 1160,
+      "y": 380,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1
+     },
+     {
+      "t": "detenidos",
+      "x": 1160,
+      "y": 490,
+      "tam": 22,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "t": "4",
+      "x": 1560,
+      "y": 380,
+      "tam": 130,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "empresas",
+      "x": 1560,
+      "y": 480,
+      "tam": 22,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "t": "investigadas",
+      "x": 1560,
+      "y": 512,
+      "tam": 22,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "t": "Nadie ha sido *condenado*",
+      "x": 160,
+      "y": 740,
+      "tam": 74,
+      "a": "i",
+      "marca": 2,
+      "dtMarca": 16,
+      "k": "titulo",
+      "p": 2
+     },
+     {
+      "t": "presunto delito contra la Hacienda Pública",
+      "x": 165,
+      "y": 840,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "x": 1450,
+      "y": 820,
+      "w": 560,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 8275,
+   "fondoClip": [
+    {
+     "src": "old_archive_folders_59.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e35_anim",
+   "f0": 8275,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 5",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Y así *llegamos a hoy*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Real Decreto 1044/2026",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 8413,
+   "fondoClip": [
+    {
+     "src": "government_building_50.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e36_anim",
+   "f0": 8413,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "El Español · Noticias de Álava, 25-11-2026 · BOE-A-2026-25082",
+   "pasos": [
+    4,
+    60,
+    119,
+    177
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        160,
+        600
+       ],
+       [
+        1760,
+        600
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 30,
+      "k": "traza"
+     },
+     {
+      "x": 300,
+      "y": 600,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "dt": 6
+     },
+     {
+      "t": "24 nov.",
+      "x": 300,
+      "y": 680,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 6
+     },
+     {
+      "t": "Aprobado en el Consejo de Ministros",
+      "x": 200,
+      "y": 520,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "x": 1150,
+      "y": 600,
+      "r": 14,
+      "color": "tinta",
+      "pulso": false,
+      "k": "punto",
+      "dt": 16
+     },
+     {
+      "t": "29 nov.",
+      "x": 1150,
+      "y": 680,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 16
+     },
+     {
+      "t": "Elecciones generales",
+      "x": 1150,
+      "y": 740,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 20,
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        300,
+        440
+       ],
+       [
+        300,
+        420
+       ],
+       [
+        1150,
+        420
+       ],
+       [
+        1150,
+        440
+       ]
+      ],
+      "color": "rojo",
+      "w": 5,
+      "dur": 20,
+      "k": "traza",
+      "dt": 24
+     },
+     {
+      "t": "5 días antes",
+      "x": 725.0,
+      "y": 360,
+      "color": "rojo",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "dt": 34
+     },
+     {
+      "t": "el texto se conoció después",
+      "x": 700,
+      "y": 860,
+      "tam": 58,
+      "a": "c",
+      "k": "nota",
+      "p": 1
+     },
+     {
+      "x": 1320,
+      "y": 600,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2
+     },
+     {
+      "t": "30 nov.",
+      "x": 1320,
+      "y": 680,
+      "tam": 50,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "BOE",
+      "x": 1320,
+      "y": 500,
+      "color": "tinta",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "x": 1600,
+      "y": 250,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "x": 1490,
+      "y": 600,
+      "r": 22,
+      "color": "rojo",
+      "k": "punto",
+      "p": 3
+     },
+     {
+      "t": "1 dic.",
+      "x": 1490,
+      "y": 680,
+      "tam": 50,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "t": "En vigor",
+      "x": 1490,
+      "y": 780,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 540,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 540,
+      "z": 1.04,
+      "dur": 28
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 8625,
+   "fondoClip": [
+    {
+     "src": "signing_official_form_pen_48.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e37_anim",
+   "f0": 8625,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "BOE, RD 1044/2026",
+   "pasos": [
+    4,
+    19,
+    128
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Qué *dice*?",
+      "x": 160,
+      "y": 160,
+      "tam": 96,
+      "a": "i",
+      "marca": 0,
+      "dtMarca": 12,
+      "k": "titulo"
+     },
+     {
+      "titular": "Los cigarrillos electrónicos y sus recargas solo podrán tener *sabor a tabaco*",
+      "x": 760,
+      "y": 560,
+      "w": 1060,
+      "marca": 1,
+      "tam": 60,
+      "dtMarca": 40,
+      "rot": -1,
+      "cabecera": "Problemas Millonarios · Hemeroteca",
+      "fecha": "30 nov. 2026",
+      "fuente": "BOE, Real Decreto 1044/2026",
+      "lineas": 2,
+      "k": "recorte",
+      "p": 1
+     },
+     {
+      "t": "Con nicotina",
+      "x": 1560,
+      "y": 480,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "Sin nicotina",
+      "x": 1560,
+      "y": 600,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "las dos, solo sabor a tabaco",
+      "x": 1560,
+      "y": 680,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 20
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 1000,
+      "y": 540,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 8793
+  },
+  {
+   "id": "e38_anim",
+   "f0": 8793,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "BOE, RD 1044/2026 (arts. 3 y 52)",
+   "pasos": [
+    4,
+    135,
+    193
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Por primera vez, el decreto define el vapeador desechable",
+      "x": 960,
+      "y": 200,
+      "tam": 26,
+      "a": "c",
+      "k": "texto"
+     },
+     {
+      "x": 360,
+      "y": 330,
+      "cols": 2,
+      "filas": 1,
+      "cw": 600,
+      "ch": 360,
+      "color": "tinta",
+      "w": 3,
+      "k": "tabla",
+      "dt": 6
+     },
+     {
+      "t": "Los desechables",
+      "x": 660,
+      "y": 410,
+      "color": "azul",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora",
+      "dt": 12
+     },
+     {
+      "t": "Sus sabores",
+      "x": 1260,
+      "y": 410,
+      "color": "rojo",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora",
+      "dt": 18
+     },
+     {
+      "t": "No se prohíben",
+      "x": 660,
+      "y": 580,
+      "tam": 57,
+      "a": "c",
+      "color": "azul",
+      "k": "titulo",
+      "p": 1
+     },
+     {
+      "t": "Prohibidos",
+      "x": 1260,
+      "y": 580,
+      "tam": 80,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "x": 1260,
+      "y": 580,
+      "rx": 230,
+      "ry": 70,
+      "k": "circulo",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "les alcanza por el sabor",
+      "x": 960,
+      "y": 850,
+      "tam": 60,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.04
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 9032
+  },
+  {
+   "id": "e39_anim",
+   "f0": 9032,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "BOE, disposición transitoria única (fechas aproximadas: cálculo)",
+   "pasos": [
+    4,
+    50,
+    253,
+    309
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Los *plazos*",
+      "x": 760,
+      "y": 220,
+      "tam": 100,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 14,
+      "k": "titulo"
+     },
+     {
+      "pts": [
+       [
+        180,
+        600
+       ],
+       [
+        2580,
+        600
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 36,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "x": 300,
+      "y": 600,
+      "r": 20,
+      "color": "tinta",
+      "pulso": false,
+      "k": "punto",
+      "dt": 12
+     },
+     {
+      "t": "1 dic. 2026",
+      "x": 300,
+      "y": 680,
+      "tam": 46,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 12
+     },
+     {
+      "t": "en vigor",
+      "x": 300,
+      "y": 740,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        300,
+        520
+       ],
+       [
+        300,
+        500
+       ],
+       [
+        1500,
+        500
+       ],
+       [
+        1500,
+        520
+       ]
+      ],
+      "color": "azul",
+      "w": 5,
+      "dur": 24,
+      "k": "traza",
+      "p": 1
+     },
+     {
+      "t": "10 meses: fabricar e importar lo anterior",
+      "x": 900.0,
+      "y": 430,
+      "color": "azul",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "x": 1500,
+      "y": 600,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "t": "≈ oct. 2027",
+      "x": 1500,
+      "y": 680,
+      "tam": 46,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        300,
+        800
+       ],
+       [
+        300,
+        820
+       ],
+       [
+        2460,
+        820
+       ],
+       [
+        2460,
+        800
+       ]
+      ],
+      "color": "rojo",
+      "w": 5,
+      "dur": 30,
+      "k": "traza",
+      "p": 2
+     },
+     {
+      "t": "18 meses: seguir vendiéndolo",
+      "x": 1860,
+      "y": 890,
+      "color": "rojo",
+      "tam": 38,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "x": 2460,
+      "y": 600,
+      "r": 20,
+      "color": "rojo",
+      "k": "punto",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "t": "≈ jun. 2028",
+      "x": 2460,
+      "y": 680,
+      "tam": 46,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 24
+     },
+     {
+      "t": "los sabores, en la estantería hasta entonces",
+      "x": 1740,
+      "y": 1010,
+      "tam": 54,
+      "a": "c",
+      "k": "nota",
+      "p": 3
+     },
+     {
+      "src": "g_reloj",
+      "x": 2460,
+      "y": 540,
+      "w": 150,
+      "k": "foto",
+      "p": 3,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 900,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1100,
+      "y": 560,
+      "z": 1.0,
+      "dur": 26
+     },
+     {
+      "p": 2,
+      "x": 1400,
+      "y": 640,
+      "z": 0.7,
+      "dur": 30
+     },
+     {
+      "p": 3,
+      "x": 1400,
+      "y": 700,
+      "z": 0.7,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 9463
+  },
+  {
+   "id": "e40_anim",
+   "f0": 9463,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Reglamento (UE) 2023/1542 · Acta Sanidad–UPEV, 27-7-2026",
+   "pasos": [
+    4,
+    36,
+    124
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        180,
+        600
+       ],
+       [
+        2580,
+        600
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 10,
+      "k": "traza"
+     },
+     {
+      "x": 300,
+      "y": 600,
+      "r": 20,
+      "color": "tinta",
+      "pulso": false,
+      "k": "punto",
+      "dt": 6
+     },
+     {
+      "t": "1 dic. 2026",
+      "x": 300,
+      "y": 680,
+      "tam": 46,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 6
+     },
+     {
+      "t": "en vigor",
+      "x": 300,
+      "y": 740,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "x": 1500,
+      "y": 600,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "sale": 1
+     },
+     {
+      "t": "≈ oct. 2027",
+      "x": 1500,
+      "y": 680,
+      "tam": 46,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "sale": 1
+     },
+     {
+      "x": 2460,
+      "y": 600,
+      "r": 14,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "sale": 1
+     },
+     {
+      "t": "≈ jun. 2028",
+      "x": 2460,
+      "y": 680,
+      "tam": 46,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "sale": 1
+     },
+     {
+      "src": "g_reloj",
+      "x": 2460,
+      "y": 540,
+      "w": 150,
+      "k": "foto",
+      "sale": 1
+     },
+     {
+      "t": "Un *segundo reloj*",
+      "x": 612.0,
+      "y": 300,
+      "tam": 96,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 8,
+      "k": "titulo",
+      "dt": 4
+     },
+     {
+      "t": "Reglamento europeo de pilas y baterías · según Sanidad",
+      "x": 612.0,
+      "y": 400,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 612.0,
+      "y": 600,
+      "r": 26,
+      "color": "rojo",
+      "k": "punto",
+      "p": 2
+     },
+     {
+      "t": "18 feb. 2027",
+      "x": 612.0,
+      "y": 680,
+      "tam": 56,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "t": "Fuera del mercado",
+      "x": 612.0,
+      "y": 820,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "aparatos con una batería que no se puede extraer",
+      "x": 612.0,
+      "y": 900,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 20
+     },
+     {
+      "src": "g_reloj",
+      "x": 1450,
+      "y": 920,
+      "w": 170,
+      "k": "foto",
+      "p": 2,
+      "dt": 24
+     }
+    ],
+    "cam": [
+     {
+      "x": 1400,
+      "y": 600,
+      "z": 0.62
+     },
+     {
+      "p": 0,
+      "dt": 6,
+      "x": 900,
+      "y": 520,
+      "z": 0.95,
+      "dur": 36
+     },
+     {
+      "p": 2,
+      "x": 800,
+      "y": 640,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 9743
+  },
+  {
+   "id": "e41_anim",
+   "f0": 9743,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    82
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "No llega de Madrid",
+      "x": 120,
+      "y": 740,
+      "tam": 84,
+      "a": "i",
+      "color": "blanco",
+      "fijo": true,
+      "sombra": true,
+      "k": "rotulo",
+      "dt": 6
+     },
+     {
+      "t": "Llega de la UE, por la batería",
+      "x": 120,
+      "y": 860,
+      "tam": 69,
+      "a": "i",
+      "color": "ama",
+      "fijo": true,
+      "sombra": true,
+      "k": "titulo",
+      "p": 1
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 9877,
+   "fondoClip": [
+    {
+     "src": "brussels_european_commission_building_35.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e42_anim",
+   "f0": 9877,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "CNMC, IPN/CNMC/040/24, 10-4-2025",
+   "pasos": [
+    4,
+    40,
+    195
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "No fue una norma *sin críticas*",
+      "x": 960,
+      "y": 150,
+      "tam": 80,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 16,
+      "k": "titulo"
+     },
+     {
+      "x": 1450,
+      "y": 540,
+      "w": 700,
+      "c": 0,
+      "k": "archivo",
+      "dt": 6
+     },
+     {
+      "t": "CNMC",
+      "x": 160,
+      "y": 360,
+      "color": "azul",
+      "tam": 48,
+      "a": "i",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "pidió pruebas de que prohibir sabores",
+      "x": 165,
+      "y": 450,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "reduce el consumo de los jóvenes",
+      "x": 165,
+      "y": 500,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "t": "Limita la libertad de empresa",
+      "x": 160,
+      "y": 660,
+      "color": "rojo",
+      "tam": 44,
+      "a": "i",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        400,
+        710
+       ],
+       [
+        400,
+        790
+       ]
+      ],
+      "color": "rojo",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "t": "Debería ir en una ley",
+      "x": 160,
+      "y": 860,
+      "tam": 57,
+      "a": "i",
+      "k": "titulo",
+      "p": 2,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        160,
+        920
+       ],
+       [
+        860,
+        920
+       ]
+      ],
+      "color": "ama",
+      "w": 5,
+      "dur": 14,
+      "k": "traza",
+      "p": 2,
+      "dt": 26
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 10161,
+   "fondoClip": [
+    {
+     "src": "law_books_54.mp4",
+     "desde": 0.0,
+     "rate": 0.544,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e43_anim",
+   "f0": 10161,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Acta Sanidad–UPEV, 27-7-2026 · contribución de UPEV a TRIS",
+   "pasos": [
+    4,
+    49,
+    119,
+    210
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "La paradoja *más curiosa*",
+      "x": 960,
+      "y": 160,
+      "tam": 84,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 20,
+      "k": "titulo"
+     },
+     {
+      "t": "La patronal de las tiendas pedía más regulación, no menos",
+      "x": 960,
+      "y": 270,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "t": "Solo tiendas especializadas",
+      "x": 960,
+      "y": 400,
+      "color": "azul",
+      "tam": 52,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "Bazares",
+      "x": 400,
+      "y": 600,
+      "color": "tinta",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        270.0,
+        604
+       ],
+       [
+        530.0,
+        596
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "t": "Gasolineras",
+      "x": 960,
+      "y": 600,
+      "color": "tinta",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        790.0,
+        604
+       ],
+       [
+        1130.0,
+        596
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "t": "Máquinas",
+      "x": 1520,
+      "y": 600,
+      "color": "tinta",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora",
+      "p": 3,
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        1380.0,
+        604
+       ],
+       [
+        1660.0,
+        596
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 3,
+      "dt": 22
+     },
+     {
+      "x": 960,
+      "y": 840,
+      "w": 420,
+      "c": 0,
+      "k": "archivo",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "x": 1520,
+      "y": 840,
+      "w": 420,
+      "c": 1,
+      "k": "archivo",
+      "p": 3,
+      "dt": 16
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 10438,
+   "fondoClip": [
+    {
+     "src": "aerial_view_gas_station_road_8.mp4",
+     "desde": 0.0,
+     "rate": 0.916,
+     "en": 0
+    },
+    {
+     "src": "vending_machine_drinks_73.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 210
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e44_anim",
+   "f0": 10438,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "eldiario.es, 21-7-2026 · El Español, 25-11-2026",
+   "pasos": [
+    4,
+    26,
+    146
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Esa medida *existía*",
+      "x": 960,
+      "y": 160,
+      "tam": 88,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 16,
+      "k": "titulo"
+     },
+     {
+      "pts": [
+       [
+        200,
+        560
+       ],
+       [
+        1700,
+        560
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 24,
+      "k": "traza"
+     },
+     {
+      "x": 400,
+      "y": 560,
+      "r": 14,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 1
+     },
+     {
+      "t": "Julio de 2026",
+      "x": 400,
+      "y": 640,
+      "tam": 48,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "Proyecto de ley antitabaco",
+      "x": 400,
+      "y": 460,
+      "color": "azul",
+      "tam": 40,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "incluía: solo tiendas especializadas",
+      "x": 400,
+      "y": 710,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "x": 1500,
+      "y": 560,
+      "r": 14,
+      "color": "tinta",
+      "pulso": false,
+      "k": "punto",
+      "p": 2
+     },
+     {
+      "t": "Cortes disueltas",
+      "x": 1500,
+      "y": 640,
+      "tam": 48,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "por las elecciones · según El Español",
+      "x": 1500,
+      "y": 710,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "t": "la ley, en el aire",
+      "x": 1500,
+      "y": 440,
+      "tam": 66,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "src": "g_escritura",
+      "x": 960,
+      "y": 1010,
+      "w": 460,
+      "gris": 0.8,
+      "k": "foto",
+      "p": 2,
+      "dt": 6
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 10704
+  },
+  {
+   "id": "e45_anim",
+   "f0": 10704,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "El Español, 25-11-2026",
+   "pasos": [
+    4,
+    98,
+    184
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "pts": [
+       [
+        960,
+        160
+       ],
+       [
+        960,
+        960
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 20,
+      "k": "traza"
+     },
+     {
+      "t": "Lo que querían",
+      "x": 480,
+      "y": 220,
+      "color": "azul",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora"
+     },
+     {
+      "t": "Una ley",
+      "x": 480,
+      "y": 360,
+      "tam": 96,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "dt": 6
+     },
+     {
+      "src": "g_escritura",
+      "x": 480,
+      "y": 690,
+      "w": 460,
+      "gris": 0.9,
+      "op": 0.7,
+      "k": "foto",
+      "dt": 10
+     },
+     {
+      "t": "Decaída",
+      "x": 480,
+      "y": 820,
+      "tam": 66,
+      "a": "c",
+      "color": "rojo",
+      "k": "titulo",
+      "dt": 20
+     },
+     {
+      "pts": [
+       [
+        290.0,
+        364
+       ],
+       [
+        670.0,
+        356
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "dt": 24
+     },
+     {
+      "t": "Lo que temían",
+      "x": 1440,
+      "y": 220,
+      "color": "rojo",
+      "tam": 44,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "Un decreto",
+      "x": 1440,
+      "y": 360,
+      "tam": 96,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 6
+     },
+     {
+      "t": "no necesita al Congreso",
+      "x": 1440,
+      "y": 450,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 12
+     },
+     {
+      "x": 1440,
+      "y": 640,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "t": "Ha salido",
+      "x": 1440,
+      "y": 840,
+      "tam": 90,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "x": 1440,
+      "y": 840,
+      "rx": 220,
+      "ry": 80,
+      "color": "azul",
+      "k": "circulo",
+      "p": 2,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 10912,
+   "fondoClip": [
+    {
+     "src": "signing_official_form_pen_48.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e46_anim",
+   "f0": 10912,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "UPEV (TRIS, 2025) · Moncloa.com, 22-11-2024 · El Español, 25-11-2026",
+   "pasos": [
+    4,
+    28,
+    146,
+    282
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Cuánto *les afecta*?",
+      "x": 960,
+      "y": 160,
+      "tam": 88,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 16,
+      "k": "titulo"
+     },
+     {
+      "t": "Facturación de una tienda",
+      "x": 960,
+      "y": 300,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 260,
+      "y": 400,
+      "w": 1400,
+      "color": "gris",
+      "h": 90,
+      "dur": 16,
+      "k": "barra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 260,
+      "y": 400,
+      "w": 933,
+      "color": "rojo",
+      "h": 90,
+      "dur": 24,
+      "k": "barra",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "pts": [
+       [
+        1193,
+        355
+       ],
+       [
+        1380,
+        355
+       ],
+       [
+        1380,
+        445
+       ],
+       [
+        1193,
+        445
+       ]
+      ],
+      "color": "rojo",
+      "op": 0.4,
+      "k": "mancha",
+      "p": 1,
+      "dt": 40
+     },
+     {
+      "t": "Podrían perder de 2/3 a 4/5",
+      "x": 820,
+      "y": 520,
+      "tam": 46,
+      "a": "c",
+      "color": "rojo",
+      "k": "titulo",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "t": "+90 %",
+      "x": 520,
+      "y": 720,
+      "tam": 160,
+      "a": "c",
+      "color": "rojo",
+      "k": "cifra",
+      "p": 2
+     },
+     {
+      "t": "de las ventas, fuera del circuito legal",
+      "x": 520,
+      "y": 830,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "x": 1450,
+      "y": 700,
+      "w": 560,
+      "c": 0,
+      "k": "archivo",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "Previsiones de una parte interesada que se opone a la norma",
+      "x": 960,
+      "y": 945,
+      "color": "tinta",
+      "tam": 32,
+      "a": "c",
+      "k": "pildora",
+      "p": 3
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 11278,
+   "fondoClip": [
+    {
+     "src": "closed_shutter_shop_empty_street_60.mp4",
+     "desde": 0.0,
+     "rate": 0.766,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e47_anim",
+   "f0": 11278,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Parte 6",
+      "x": 120,
+      "y": 690,
+      "color": "ama",
+      "tam": 40,
+      "a": "i",
+      "tinta": "tinta",
+      "fijo": true,
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "La salida *de emergencia*",
+      "x": 116,
+      "y": 820,
+      "tam": 124,
+      "a": "i",
+      "marca": 0,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 8
+     },
+     {
+      "t": "Otro producto que se vuelva a comprar",
+      "x": 124,
+      "y": 940,
+      "tam": 26,
+      "a": "i",
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "k": "texto",
+      "dt": 22
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 11408,
+   "fondoClip": [
+    {
+     "src": "shopfront_shutter_morning_5.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e48_anim",
+   "f0": 11408,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Asociación de bolsas de nicotina, vía 2Firsts, 19-3-2026",
+   "pasos": [
+    4,
+    65,
+    132,
+    259,
+    314
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Bolsas *de nicotina*",
+      "x": 960,
+      "y": 170,
+      "tam": 90,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 16,
+      "k": "titulo"
+     },
+     {
+      "t": "Pequeños sobres que se colocan entre la encía y el labio",
+      "x": 960,
+      "y": 270,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "pts": [
+       [
+        400,
+        900
+       ],
+       [
+        1360,
+        900
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 16,
+      "k": "traza",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        500,
+        900
+       ],
+       [
+        760,
+        900
+       ],
+       [
+        760,
+        600
+       ],
+       [
+        500,
+        600
+       ]
+      ],
+      "color": "azul",
+      "k": "mancha",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "t": "≈ 5 M",
+      "x": 630,
+      "y": 550,
+      "tam": 64,
+      "a": "c",
+      "color": "azul",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 12
+     },
+     {
+      "t": "latas vendidas en 2025",
+      "x": 630,
+      "y": 950,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        960,
+        900
+       ],
+       [
+        1220,
+        900
+       ],
+       [
+        1220,
+        420
+       ],
+       [
+        960,
+        420
+       ]
+      ],
+      "color": "rojo",
+      "op": 0.55,
+      "k": "mancha",
+      "p": 3
+     },
+     {
+      "t": "8 M",
+      "x": 1090,
+      "y": 370,
+      "tam": 64,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "t": "previsión para 2026",
+      "x": 1090,
+      "y": 950,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        680,
+        500
+       ],
+       [
+        960,
+        360
+       ]
+      ],
+      "color": "rojo",
+      "w": 4,
+      "dur": 14,
+      "k": "flecha",
+      "p": 4
+     },
+     {
+      "t": "60 % más en un año",
+      "x": 1600,
+      "y": 420,
+      "color": "rojo",
+      "tam": 46,
+      "a": "c",
+      "k": "pildora",
+      "p": 4,
+      "dt": 6
+     },
+     {
+      "x": 1600,
+      "y": 760,
+      "w": 480,
+      "c": 0,
+      "k": "archivo",
+      "p": 1,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 11773,
+   "fondoClip": [
+    {
+     "src": "woman_behind_counter_73.mp4",
+     "desde": 0.0,
+     "rate": 0.724,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e49_anim",
+   "f0": 11773,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "Asociación de bolsas de nicotina, vía 2Firsts, 19-3-2026",
+   "pasos": [
+    4,
+    88,
+    205
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "≈ 5 €",
+      "x": 400,
+      "y": 330,
+      "tam": 180,
+      "a": "c",
+      "color": "azul",
+      "k": "cifra"
+     },
+     {
+      "t": "una lata de unas 20 bolsas, de media",
+      "x": 400,
+      "y": 460,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 10
+     },
+     {
+      "src": "g_monedas",
+      "x": 1650,
+      "y": 500,
+      "w": 170,
+      "k": "foto",
+      "dt": 6
+     },
+     {
+      "t": "Impuesto especial (0,10 € por gramo): 28 % del precio",
+      "x": 260,
+      "y": 570,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 260,
+      "y": 660,
+      "w": 1400,
+      "color": "gris",
+      "h": 100,
+      "dur": 16,
+      "k": "barra",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "x": 260,
+      "y": 660,
+      "w": 392,
+      "color": "rojo",
+      "h": 100,
+      "dur": 18,
+      "k": "barra",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "28 %",
+      "x": 456,
+      "y": 660,
+      "tam": 56,
+      "a": "c",
+      "color": "blanco",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 30
+     },
+     {
+      "x": 652,
+      "y": 660,
+      "w": 294,
+      "color": "ama",
+      "h": 100,
+      "dur": 18,
+      "k": "barra",
+      "p": 2
+     },
+     {
+      "pts": [
+       [
+        260,
+        740
+       ],
+       [
+        260,
+        760
+       ],
+       [
+        946,
+        760
+       ],
+       [
+        946,
+        740
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 16,
+      "k": "traza",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "t": "Con el IVA: 49 %",
+      "x": 603,
+      "y": 830,
+      "tam": 60,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2,
+      "dt": 22
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 960,
+      "y": 580,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 12026
+  },
+  {
+   "id": "e50_anim",
+   "f0": 12026,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "BOE, RD 1044/2026 (art. 52) · El Español · 2Firsts, 19-3-2026",
+   "pasos": [
+    4,
+    65,
+    137,
+    243,
+    353
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "El decreto *le pone techo*",
+      "x": 960,
+      "y": 160,
+      "tam": 84,
+      "a": "c",
+      "marca": 0,
+      "dtMarca": 16,
+      "k": "titulo"
+     },
+     {
+      "pts": [
+       [
+        300,
+        680
+       ],
+       [
+        1740,
+        680
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 20,
+      "k": "traza",
+      "dt": 6
+     },
+     {
+      "pts": [
+       [
+        300,
+        665
+       ],
+       [
+        300,
+        695
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        650,
+        665
+       ],
+       [
+        650,
+        695
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        1000,
+        665
+       ],
+       [
+        1000,
+        695
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        1350,
+        665
+       ],
+       [
+        1350,
+        695
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "dt": 12
+     },
+     {
+      "pts": [
+       [
+        1700,
+        665
+       ],
+       [
+        1700,
+        695
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 18,
+      "k": "traza",
+      "dt": 12
+     },
+     {
+      "t": "0 mg",
+      "x": 300,
+      "y": 760,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "t": "5 mg",
+      "x": 650,
+      "y": 760,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "t": "10 mg",
+      "x": 1000,
+      "y": 760,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "t": "15 mg",
+      "x": 1350,
+      "y": 760,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "t": "20 mg",
+      "x": 1700,
+      "y": 760,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        580,
+        420
+       ],
+       [
+        580,
+        700
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 14,
+      "k": "traza",
+      "p": 1
+     },
+     {
+      "t": "Máx. 4 mg por sobre",
+      "x": 580,
+      "y": 380,
+      "tam": 46,
+      "a": "c",
+      "color": "rojo",
+      "k": "titulo",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        370,
+        600
+       ],
+       [
+        370,
+        700
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 10,
+      "k": "traza",
+      "p": 2
+     },
+     {
+      "t": "primera propuesta: menos de 1 mg",
+      "x": 410,
+      "y": 860,
+      "tam": 50,
+      "a": "c",
+      "k": "nota",
+      "p": 2,
+      "dt": 8
+     },
+     {
+      "pts": [
+       [
+        650,
+        640
+       ],
+       [
+        1700,
+        640
+       ],
+       [
+        1700,
+        720
+       ],
+       [
+        650,
+        720
+       ]
+      ],
+      "color": "azul",
+      "op": 0.45,
+      "k": "mancha",
+      "p": 3
+     },
+     {
+      "t": "Lo que se vende hoy: de 5 a 20 mg",
+      "x": 1175.0,
+      "y": 600,
+      "tam": 26,
+      "a": "c",
+      "color": "azul",
+      "k": "texto",
+      "p": 3,
+      "dt": 8
+     },
+     {
+      "x": 1620,
+      "y": 400,
+      "w": 420,
+      "c": 0,
+      "k": "archivo",
+      "p": 3,
+      "dt": 10
+     },
+     {
+      "t": "buena parte tendrá que cambiar de fórmula",
+      "x": 1250,
+      "y": 960,
+      "tam": 58,
+      "a": "c",
+      "k": "nota",
+      "p": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 1000,
+      "y": 560,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 12441,
+   "fondoClip": [
+    {
+     "src": "woman_behind_counter_73.mp4",
+     "desde": 0.0,
+     "rate": 0.64,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e51_anim",
+   "f0": 12441,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "BOE, RD 1044/2026 (art. 52)",
+   "pasos": [
+    4,
+    74,
+    89,
+    105,
+    152
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "El decreto también lo prohíbe en las bolsas",
+      "x": 960,
+      "y": 190,
+      "tam": 26,
+      "a": "c",
+      "k": "texto"
+     },
+     {
+      "t": "Cafeína",
+      "x": 560,
+      "y": 330,
+      "color": "tinta",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora",
+      "dt": 4
+     },
+     {
+      "t": "Taurina",
+      "x": 1360,
+      "y": 330,
+      "color": "tinta",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora",
+      "p": 1
+     },
+     {
+      "t": "CBD",
+      "x": 560,
+      "y": 470,
+      "color": "tinta",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora",
+      "p": 2
+     },
+     {
+      "t": "Sabores que no sean tabaco",
+      "x": 1360,
+      "y": 470,
+      "color": "tinta",
+      "tam": 48,
+      "a": "c",
+      "k": "pildora",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        427.6,
+        334
+       ],
+       [
+        692.4,
+        326
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        1227.6,
+        334
+       ],
+       [
+        1492.4,
+        326
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 1,
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        480.4,
+        474
+       ],
+       [
+        639.6,
+        466
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "pts": [
+       [
+        976.8,
+        474
+       ],
+       [
+        1743.2,
+        466
+       ]
+      ],
+      "color": "rojo",
+      "w": 7,
+      "dur": 10,
+      "k": "traza",
+      "p": 3,
+      "dt": 14
+     },
+     {
+      "t": "la salida de emergencia, a medio cerrar",
+      "x": 960,
+      "y": 640,
+      "tam": 60,
+      "a": "c",
+      "k": "nota",
+      "p": 4
+     },
+     {
+      "src": "g_persiana",
+      "x": 960,
+      "y": 1060,
+      "w": 380,
+      "k": "foto",
+      "p": 4,
+      "dt": 8
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 480,
+      "z": 1.0
+     },
+     {
+      "p": 4,
+      "x": 960,
+      "y": 640,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 12683
+  },
+  {
+   "id": "e52_anim",
+   "f0": 12683,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Cómo ganan dinero las tiendas de *cada esquina*?",
+      "x": 116,
+      "y": 840,
+      "tam": 84,
+      "a": "i",
+      "marca": 0,
+      "ancho": 1400,
+      "color": "blanco",
+      "sombra": true,
+      "fijo": true,
+      "dtMarca": 30,
+      "k": "titulo",
+      "dt": 6
+     }
+    ],
+    "cam": [],
+    "fondo": "clip",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    }
+   },
+   "f1": 12779,
+   "fondoClip": [
+    {
+     "src": "empty_street_night_shop_lights_34.mp4",
+     "desde": 0.4,
+     "rate": 1.0,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e53_anim",
+   "f0": 12779,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    41,
+    90,
+    161,
+    222
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "1",
+      "x": 160,
+      "y": 260,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo"
+     },
+     {
+      "t": "Abrir una cuesta poco",
+      "x": 260,
+      "y": 230,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "dt": 4
+     },
+     {
+      "x": 260,
+      "y": 290,
+      "w": 600,
+      "valor": "≈ 20.000 €",
+      "color": "tinta",
+      "h": 40,
+      "tamV": 40,
+      "k": "barra",
+      "dt": 8
+     },
+     {
+      "t": "2",
+      "x": 160,
+      "y": 480,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1
+     },
+     {
+      "t": "El aparato llega desde Shenzhen",
+      "x": 260,
+      "y": 450,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 1,
+      "dt": 4
+     },
+     {
+      "src": "g_barco",
+      "x": 1200,
+      "y": 520,
+      "w": 420,
+      "k": "foto",
+      "p": 1,
+      "dt": 8
+     },
+     {
+      "t": "3",
+      "x": 160,
+      "y": 700,
+      "tam": 90,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 2
+     },
+     {
+      "t": "Deja margen la recarga que vuelves a comprar",
+      "x": 260,
+      "y": 670,
+      "tam": 26,
+      "a": "i",
+      "k": "texto",
+      "p": 2,
+      "dt": 4
+     },
+     {
+      "pts": [
+       [
+        260,
+        740
+       ],
+       [
+        1100,
+        740
+       ]
+      ],
+      "color": "tinta",
+      "w": 3,
+      "dur": 14,
+      "k": "traza",
+      "p": 2,
+      "dt": 6
+     },
+     {
+      "x": 320,
+      "y": 740,
+      "r": 20,
+      "color": "azul",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "x": 460,
+      "y": 740,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 14
+     },
+     {
+      "x": 590,
+      "y": 740,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 18
+     },
+     {
+      "x": 720,
+      "y": 740,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 22
+     },
+     {
+      "x": 850,
+      "y": 740,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 26
+     },
+     {
+      "x": 980,
+      "y": 740,
+      "r": 12,
+      "color": "rojo",
+      "pulso": false,
+      "k": "punto",
+      "p": 2,
+      "dt": 30
+     },
+     {
+      "pts": [
+       [
+        1478.0,
+        288.8
+       ],
+       [
+        1478.0,
+        330.6
+       ],
+       [
+        1390.0,
+        380
+       ],
+       [
+        1390.0,
+        760
+       ],
+       [
+        1610.0,
+        760
+       ],
+       [
+        1610.0,
+        380
+       ],
+       [
+        1522.0,
+        330.6
+       ],
+       [
+        1522.0,
+        288.8
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 30,
+      "k": "traza",
+      "p": 2,
+      "dt": 10
+     },
+     {
+      "pts": [
+       [
+        1462.6,
+        288.8
+       ],
+       [
+        1462.6,
+        228.0
+       ],
+       [
+        1537.4,
+        228.0
+       ],
+       [
+        1537.4,
+        288.8
+       ],
+       [
+        1462.6,
+        288.8
+       ]
+      ],
+      "color": "tinta",
+      "w": 5,
+      "dur": 14,
+      "k": "traza",
+      "p": 2,
+      "dt": 28
+     },
+     {
+      "t": "No venden el vapor",
+      "x": 2900,
+      "y": 380,
+      "tam": 90,
+      "a": "c",
+      "color": "gris",
+      "k": "rotulo",
+      "p": 3
+     },
+     {
+      "pts": [
+       [
+        2490,
+        384
+       ],
+       [
+        3310,
+        376
+       ]
+      ],
+      "color": "tinta",
+      "w": 7,
+      "dur": 12,
+      "k": "traza",
+      "p": 3,
+      "dt": 16
+     },
+     {
+      "t": "Venden *el sabor*",
+      "x": 2900,
+      "y": 620,
+      "tam": 150,
+      "a": "c",
+      "marca": 4,
+      "dtMarca": 6,
+      "k": "titulo",
+      "p": 3,
+      "dt": 34
+     },
+     {
+      "x": 2900,
+      "y": 900,
+      "w": 440,
+      "c": 0,
+      "k": "archivo",
+      "p": 4
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 3,
+      "x": 2900,
+      "y": 520,
+      "z": 1.0,
+      "dur": 30
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 13024,
+   "fondoClip": [
+    {
+     "src": "pear_lemon_still_life_fruit_88.mp4",
+     "desde": 0.0,
+     "rate": 0.799,
+     "en": 0
+    }
+   ],
+   "velo": "plano"
+  },
+  {
+   "id": "e54_anim",
+   "f0": 13024,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": "ESTUDES 2025 · BOE, RD 1044/2026",
+   "pasos": [
+    4,
+    121
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "Estudiantes de 14 a 18 años que ya lo han probado",
+      "x": 960,
+      "y": 250,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 2
+     },
+     {
+      "x": 260,
+      "y": 420,
+      "w": 1400,
+      "color": "gris",
+      "h": 110,
+      "dur": 10,
+      "k": "barra"
+     },
+     {
+      "x": 260,
+      "y": 420,
+      "w": 693,
+      "color": "rojo",
+      "h": 110,
+      "dur": 20,
+      "k": "barra",
+      "dt": 6
+     },
+     {
+      "t": "La mitad",
+      "x": 606,
+      "y": 420,
+      "tam": 60,
+      "a": "c",
+      "color": "blanco",
+      "k": "rotulo",
+      "dt": 24
+     },
+     {
+      "pts": [
+       [
+        260,
+        760
+       ],
+       [
+        1500,
+        760
+       ]
+      ],
+      "color": "tinta",
+      "w": 4,
+      "dur": 20,
+      "k": "traza",
+      "p": 1
+     },
+     {
+      "x": 300,
+      "y": 760,
+      "r": 14,
+      "color": "tinta",
+      "pulso": false,
+      "k": "punto",
+      "p": 1
+     },
+     {
+      "t": "hoy",
+      "x": 300,
+      "y": 820,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1
+     },
+     {
+      "x": 1500,
+      "y": 760,
+      "r": 22,
+      "color": "rojo",
+      "k": "punto",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "≈ jun. 2028",
+      "x": 1500,
+      "y": 840,
+      "tam": 50,
+      "a": "c",
+      "color": "rojo",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "fecha de caducidad",
+      "x": 900,
+      "y": 680,
+      "tam": 64,
+      "a": "c",
+      "k": "nota",
+      "p": 1,
+      "dt": 24
+     },
+     {
+      "src": "g_reloj",
+      "x": 1720,
+      "y": 900,
+      "w": 180,
+      "k": "foto",
+      "p": 1,
+      "dt": 10
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 500,
+      "z": 1.0
+     },
+     {
+      "p": 1,
+      "x": 1000,
+      "y": 600,
+      "z": 1.0,
+      "dur": 24
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 13213
+  },
+  {
+   "id": "e55_anim",
+   "f0": 13213,
+   "tipo": "anim",
+   "fondo": "marca",
+   "capitulo": null,
+   "fuente": null,
+   "pasos": [
+    4,
+    76,
+    148
+   ],
+   "d": {
+    "comp": "lienzo",
+    "items": [
+     {
+      "t": "¿Funciona la norma?",
+      "x": 960,
+      "y": 200,
+      "color": "tinta",
+      "tam": 50,
+      "a": "c",
+      "k": "pildora",
+      "sale": 2
+     },
+     {
+      "pts": [
+       [
+        860,
+        250
+       ],
+       [
+        520,
+        420
+       ]
+      ],
+      "color": "rojo",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "dt": 8,
+      "sale": 2
+     },
+     {
+      "t": "Sí",
+      "x": 640,
+      "y": 300,
+      "tam": 46,
+      "a": "c",
+      "k": "titulo",
+      "dt": 14,
+      "sale": 2
+     },
+     {
+      "src": "g_persiana",
+      "x": 520,
+      "y": 780,
+      "w": 300,
+      "k": "foto",
+      "dt": 16
+     },
+     {
+      "t": "muchas tiendas cerrarán",
+      "x": 520,
+      "y": 840,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "dt": 22
+     },
+     {
+      "pts": [
+       [
+        1060,
+        250
+       ],
+       [
+        1400,
+        420
+       ]
+      ],
+      "color": "rojo",
+      "w": 5,
+      "dur": 18,
+      "k": "flecha",
+      "p": 1,
+      "sale": 2
+     },
+     {
+      "t": "No",
+      "x": 1280,
+      "y": 300,
+      "tam": 56,
+      "a": "c",
+      "color": "tinta",
+      "k": "rotulo",
+      "p": 1,
+      "dt": 6,
+      "sale": 2
+     },
+     {
+      "t": "Mango",
+      "x": 1400,
+      "y": 520,
+      "color": "rojo",
+      "tam": 56,
+      "a": "c",
+      "k": "pildora",
+      "p": 1,
+      "dt": 10
+     },
+     {
+      "t": "seguirá vendiéndose",
+      "x": 1400,
+      "y": 610,
+      "tam": 26,
+      "a": "c",
+      "k": "texto",
+      "p": 1,
+      "dt": 16
+     },
+     {
+      "t": "Pero ya no *en la esquina*",
+      "x": 960,
+      "y": 1120,
+      "tam": 110,
+      "a": "c",
+      "marca": 2,
+      "dtMarca": 16,
+      "k": "titulo",
+      "p": 2
+     }
+    ],
+    "cam": [
+     {
+      "x": 960,
+      "y": 520,
+      "z": 1.0
+     },
+     {
+      "p": 2,
+      "x": 960,
+      "y": 860,
+      "z": 1.0,
+      "dur": 26
+     }
+    ],
+    "fondo": "papel",
+    "pal": {
+     "papel": "#E2E4DE",
+     "rojo": "#C0392B",
+     "azul": "#2C5F5D",
+     "ama": "#F4E04D",
+     "texto": "#55605A"
+    },
+    "claro": true
+   },
+   "f1": 13468
+  }
+ ],
+ "tiempos_reales": true,
+ "medios": {
+  "empty_street_night_shop_lights_34.mp4": "parallax2/proyecto/stock_farmacia/empty_street_night_shop_lights_34.mp4",
+  "pear_lemon_still_life_fruit_88.mp4": "parallax2/proyecto/stock_mercadona/pear_lemon_still_life_fruit_88.mp4",
+  "busy_shopping_street_90.mp4": "parallax2/proyecto/stock_estanco/busy_shopping_street_90.mp4",
+  "paying_cash_counter_34.mp4": "parallax2/proyecto/stock_estanco/paying_cash_counter_34.mp4",
+  "spanish_town_street_old_buildings_36.mp4": "parallax2/proyecto/stock_farmacia/spanish_town_street_old_buildings_36.mp4",
+  "residential_neighbourhood_street_day_39.mp4": "parallax2/proyecto/stock_farmacia/residential_neighbourhood_street_day_39.mp4",
+  "man_working_laptop_desk_58.mp4": "parallax2/proyecto/stock_estanco/man_working_laptop_desk_58.mp4",
+  "keys_handover_86.mp4": "parallax2/proyecto/stock_estanco/keys_handover_86.mp4",
+  "signing_documents_desk_53.mp4": "parallax2/proyecto/stock_estanco/signing_documents_desk_53.mp4",
+  "woman_behind_counter_73.mp4": "parallax2/proyecto/stock_estanco/woman_behind_counter_73.mp4",
+  "cash_register_small_shop_payment_9.mp4": "parallax2/proyecto/stock_farmacia/cash_register_small_shop_payment_9.mp4",
+  "hands_using_calculator_invoices_58.mp4": "parallax2/proyecto/stock_farmacia/hands_using_calculator_invoices_58.mp4",
+  "shipping_containers_logistics_70.mp4": "parallax2/proyecto/stock_aeropuerto/shipping_containers_logistics_70.mp4",
+  "doctor_consultation_patient_office_27.mp4": "parallax2/proyecto/stock_farmacia/doctor_consultation_patient_office_27.mp4",
+  "crowd_plaza_aerial_bw_67.mp4": "parallax2/proyecto/stock_estanco/crowd_plaza_aerial_bw_67.mp4",
+  "hands_table_notes_topdown_84.mp4": "parallax2/proyecto/stock_estanco/hands_table_notes_topdown_84.mp4",
+  "doctor_writing_prescription_desk_26.mp4": "parallax2/proyecto/stock_farmacia/doctor_writing_prescription_desk_26.mp4",
+  "vending_machine_drinks_73.mp4": "parallax2/proyecto/stock_gimnasio/vending_machine_drinks_73.mp4",
+  "euro_coins_78.mp4": "parallax2/proyecto/stock_estanco/euro_coins_78.mp4",
+  "legal_text_book_pages_law_47.mp4": "parallax2/proyecto/stock_farmacia/legal_text_book_pages_law_47.mp4",
+  "counting_coins_36.mp4": "parallax2/proyecto/stock_estanco/counting_coins_36.mp4",
+  "warehouse_shelves_boxes_stacked_18.mp4": "parallax2/proyecto/stock_farmacia/warehouse_shelves_boxes_stacked_18.mp4",
+  "stack_of_cigarette_cartons_22.mp4": "parallax2/proyecto/stock_estanco/stack_of_cigarette_cartons_22.mp4",
+  "old_archive_folders_59.mp4": "parallax2/proyecto/stock_estanco/old_archive_folders_59.mp4",
+  "government_building_50.mp4": "parallax2/proyecto/stock_estanco/government_building_50.mp4",
+  "signing_official_form_pen_48.mp4": "parallax2/proyecto/stock_farmacia/signing_official_form_pen_48.mp4",
+  "brussels_european_commission_building_35.mp4": "parallax2/proyecto/stock_aerolinea/brussels_european_commission_building_35.mp4",
+  "law_books_54.mp4": "parallax2/proyecto/stock_estanco/law_books_54.mp4",
+  "aerial_view_gas_station_road_8.mp4": "parallax2/proyecto/stock_gasolinera/aerial_view_gas_station_road_8.mp4",
+  "closed_shutter_shop_empty_street_60.mp4": "parallax2/proyecto/stock_aerolinea/closed_shutter_shop_empty_street_60.mp4",
+  "shopfront_shutter_morning_5.mp4": "parallax2/proyecto/stock_loteria/shopfront_shutter_morning_5.mp4",
+  "grano.jpg": "vox/media/comun/grano.jpg",
+  "plato_0.jpg": "vox/media/comun/plato_0.jpg",
+  "plato_1.jpg": "vox/media/comun/plato_1.jpg",
+  "plato_2.jpg": "vox/media/comun/plato_2.jpg",
+  "plato_3.jpg": "vox/media/comun/plato_3.jpg",
+  "plato_4.jpg": "vox/media/comun/plato_4.jpg",
+  "plato_5.jpg": "vox/media/comun/plato_5.jpg",
+  "g_balanza.webp": "vox/media/vapers/g_balanza.webp",
+  "g_barco.webp": "vox/media/vapers/g_barco.webp",
+  "g_cajetilla.webp": "vox/media/vapers/g_cajetilla.webp",
+  "g_escritura.webp": "vox/media/vapers/g_escritura.webp",
+  "g_estanco.webp": "vox/media/vapers/g_estanco.webp",
+  "g_fajos.webp": "vox/media/vapers/g_fajos.webp",
+  "g_mazo.webp": "vox/media/vapers/g_mazo.webp",
+  "g_monedas.webp": "vox/media/vapers/g_monedas.webp",
+  "g_nave.webp": "vox/media/vapers/g_nave.webp",
+  "g_pale.webp": "vox/media/vapers/g_pale.webp",
+  "g_periodico.webp": "vox/media/vapers/g_periodico.webp",
+  "g_persiana.webp": "vox/media/vapers/g_persiana.webp",
+  "g_portatil.webp": "vox/media/vapers/g_portatil.webp",
+  "g_reloj.webp": "vox/media/vapers/g_reloj.webp",
+  "g_tienda.webp": "vox/media/vapers/g_tienda.webp"
+ },
+ "tema": "vapers",
+ "piel": "anim"
+}

@@ -1,7 +1,7 @@
 # Por qué Glovo pierde dinero con muchos pedidos (y sigue repartiendo)
 
 Vídeo del formato Moatseek. Voz local «SR». Guion técnico: `vox/glovo.py`.
-Tesis: El pedido solo da dinero si el repartidor va ocupado; la hora vacía la pagaba el autónomo y ahora la empresa.
+Tesis: Ver notas.md
 
 ## Locución (con la fonética de la voz)
 

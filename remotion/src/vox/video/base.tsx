@@ -84,6 +84,8 @@ const CARAS: [string, string][] = [
   ['D Sans', 'vox/fonts/LibreFranklin-VF.ttf'],
   ['C Mono', 'vox/fonts/CourierPrime-Bold.ttf'],
   ['C Mano', 'vox/fonts/Caveat-VF.ttf'],
+  ['C Cond', 'vox/fonts/Anton-Regular.ttf'],
+  ['C Old', 'vox/fonts/OldStandard-Bold.ttf'],
 ];
 const VARIABLES = new Set(['PlayfairDisplay-VF.ttf', 'LibreFranklin-VF.ttf', 'Caveat-VF.ttf']);
 let cargadas: Promise<void> | null = null;

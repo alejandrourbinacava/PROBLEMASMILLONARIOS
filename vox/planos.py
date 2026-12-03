@@ -167,6 +167,101 @@ def ruta(pts=None, p=0, dt=0, sale=None, color="#FFC244", **k):
     return _i("ruta", p, dt, sale, pts=pts, color=color, **k)
 
 
+# ---- piezas del plano «lienzo» (coordenadas del lienzo; la camara las encuadra)
+def L_traza(pts, p=0, dt=0, sale=None, color="rojo", w=4, dur=18, **k):
+    return _i("traza", p, dt, sale, pts=pts, color=color, w=w, dur=dur, **k)
+
+
+def L_tabla(x, y, cols, filas, cw, ch, p=0, dt=0, sale=None, **k):
+    return _i("tabla", p, dt, sale, x=x, y=y, cols=cols, filas=filas, cw=cw, ch=ch, **k)
+
+
+def L_pildora(t, x, y, p=0, dt=0, sale=None, color="azul", tam=40, a="c", **k):
+    return _i("pildora", p, dt, sale, t=t, x=x, y=y, color=color, tam=tam, a=a, **k)
+
+
+def L_rotulo(t, x, y, p=0, dt=0, sale=None, tam=64, a="c", color="tinta", **k):
+    return _i("rotulo", p, dt, sale, t=t, x=x, y=y, tam=tam, a=a, color=color, **k)
+
+
+def L_texto(t, x, y, p=0, dt=0, sale=None, tam=26, a="c", **k):
+    return _i("texto", p, dt, sale, t=t, x=x, y=y, tam=tam, a=a, **k)
+
+
+def L_titulo(t, x, y, p=0, dt=0, sale=None, tam=84, a="c", marca=None, **k):
+    return _i("titulo", p, dt, sale, t=t, x=x, y=y, tam=tam, a=a, marca=marca, **k)
+
+
+def L_cifra(t, x, y, p=0, dt=0, sale=None, tam=220, a="c", color="rojo", **k):
+    return _i("cifra", p, dt, sale, t=t, x=x, y=y, tam=tam, a=a, color=color, **k)
+
+
+def L_silueta(src, x, y, w, p=0, dt=0, sale=None, color="rojo", **k):
+    return _i("silueta", p, dt, sale, src=src, x=x, y=y, w=w, color=color, **k)
+
+
+def L_foto(src, x, y, w, p=0, dt=0, sale=None, **k):
+    return _i("foto", p, dt, sale, src=src, x=x, y=y, w=w, **k)
+
+
+def L_recorte(titular, x, y, p=0, dt=0, sale=None, w=900, marca=None, **k):
+    """Recorte de prensa recreado: cabecera, fecha, titular con *frase* que se subraya en el paso `marca`, fuente."""
+    return _i("recorte", p, dt, sale, titular=titular, x=x, y=y, w=w, marca=marca, **k)
+
+
+def L_circulo(x, y, rx, ry, p=0, dt=0, sale=None, **k):
+    return _i("circulo", p, dt, sale, x=x, y=y, rx=rx, ry=ry, **k)
+
+
+def L_archivo(x, y, w=1100, c=0, p=0, dt=0, sale=None, **k):
+    return _i("archivo", p, dt, sale, x=x, y=y, w=w, c=c, **k)
+
+
+def L_barra(x, y, w, p=0, dt=0, sale=None, etiqueta=None, valor=None, color="rojo", h=64, **k):
+    """Barra horizontal: x,y = arranque a la izquierda (centro vertical); w = largo final."""
+    return _i("barra", p, dt, sale, x=x, y=y, w=w, etiqueta=etiqueta, valor=valor, color=color, h=h, **k)
+
+
+def L_mancha(pts, p=0, dt=0, sale=None, color="#CFC8BA", **k):
+    return _i("mancha", p, dt, sale, pts=pts, color=color, **k)
+
+
+def L_punto(x, y, p=0, dt=0, sale=None, r=14, color="rojo", **k):
+    return _i("punto", p, dt, sale, x=x, y=y, r=r, color=color, **k)
+
+
+def L_flecha(pts, p=0, dt=0, sale=None, color="rojo", w=5, dur=18, **k):
+    return _i("flecha", p, dt, sale, pts=pts, color=color, w=w, dur=dur, **k)
+
+
+# --- mapa de Espana peninsular a trazo (lon, lat) -> lienzo: x = X0 + (lon + 10) * K, y = Y0 + (44 - lat) * K * 1.3
+ESPANA = [(-8.87, 41.87), (-8.9, 42.6), (-9.3, 42.9), (-9.2, 43.2), (-8.3, 43.55), (-7.7, 43.75), (-7.0, 43.55), (-5.8, 43.6), (-4.5, 43.4),
+          (-3.8, 43.45), (-3.0, 43.35), (-1.8, 43.38), (-1.4, 43.05), (-0.7, 42.85), (0.7, 42.85), (1.45, 42.45), (2.2, 42.43), (3.18, 42.43),
+          (3.2, 41.9), (2.2, 41.3), (1.0, 41.05), (0.9, 40.7), (0.0, 40.0), (-0.3, 39.5), (0.2, 38.75), (-0.5, 38.3), (-0.75, 37.6), (-1.6, 37.25),
+          (-2.1, 36.73), (-3.0, 36.75), (-4.4, 36.7), (-5.0, 36.45), (-5.6, 36.0), (-6.0, 36.3), (-6.4, 36.8), (-7.4, 37.2), (-7.5, 37.6),
+          (-7.0, 38.0), (-7.2, 38.6), (-7.0, 39.0), (-7.5, 39.6), (-6.9, 40.2), (-6.8, 41.0), (-6.2, 41.6), (-6.6, 41.95), (-7.4, 41.85),
+          (-8.1, 42.05), (-8.87, 41.87)]
+MALLORCA = [(2.35, 39.6), (3.1, 39.95), (3.45, 39.7), (3.0, 39.3), (2.6, 39.5), (2.35, 39.6)]
+AEROPUERTOS = {"Santiago": (-8.42, 42.9), "Vigo": (-8.63, 42.23), "Asturias": (-6.03, 43.56), "Madrid": (-3.57, 40.47),
+               "Barcelona": (2.08, 41.3), "Málaga": (-4.5, 36.68), "Palma": (2.74, 39.55), "Girona": (2.76, 41.9), "Reus": (1.17, 41.15)}
+
+
+def geo(lon, lat, X0=0, Y0=0, K=110):
+    return [round(X0 + (lon + 10) * K), round(Y0 + (44 - lat) * K * 1.3)]
+
+
+def L_mapa_espana(X0=0, Y0=0, K=110, p=0, dt=0, color="tinta", tierra="#D2CABB", **k):
+    """Tierra rellena + costa a trazo. Devuelve lista de piezas."""
+    pen = [geo(a, b, X0, Y0, K) for a, b in ESPANA]
+    bal = [geo(a, b, X0, Y0, K) for a, b in MALLORCA]
+    return [L_mancha(pen, p=p, dt=dt, color=tierra), L_mancha(bal, p=p, dt=dt, color=tierra),
+            L_traza(pen, p=p, dt=dt, color=color, w=3, dur=50, **k), L_traza(bal, p=p, dt=dt + 30, color=color, w=3, dur=14, **k)]
+
+
+def L_nota(t, x, y, p=0, dt=0, sale=None, tam=60, a="c", **k):
+    return _i("nota", p, dt, sale, t=t, x=x, y=y, tam=tam, a=a, **k)
+
+
 def quien(nombre, cargo, x=110, y=150, p=0, tam=100):
     """Nombre grande y su cargo debajo (para las citas)."""
     return [tit(nombre, x, y, p=p, a="i", tam=tam), eti(cargo, x + 4, y + tam * 0.78, p=p, dt=5, a="i", tam=27)]
@@ -196,6 +291,23 @@ class Guion:
             e["trans"] = True
         self.S.append(e)
 
+    def lienzo(self, de, pasos, items, cam=None, fondo="papel", fuente=None, clips=None, trans=None, **d):
+        """Plano «lienzo» (lienzo.tsx, estilo Vox x Johnny Harris): piezas en coordenadas de un lienzo grande y
+        una camara que viaja entre claves cam=[dict(x, y, z, p, dt, dur, rx)]. fondo: papel | clip | negro."""
+        plana = []
+        for it in items:
+            plana.extend(it if isinstance(it, list) else [it])
+        if fondo == "papel":
+            d.setdefault("claro", True)
+        e = {"tipo": "anim", "de": de, "d": dict(comp="lienzo", items=plana, cam=cam or [], fondo=fondo, **d), "pasos": pasos}
+        if fuente:
+            e["fuente"] = fuente
+        if clips:
+            e["fondo_clip"] = [{"a": c, "paso": None} if isinstance(c, str) else {"a": c[0], "paso": c[1]} for c in clips]
+        if trans:
+            e["trans"] = True
+        self.S.append(e)
+
     def cap(self, de, num, titulo, sub=None, clips=None, **d):
         self.S.append({"tipo": "capitulo", "de": de, "d": dict(num=str(num), titulo=titulo, sub=sub, **d),
                        "pasos": [de if isinstance(de, tuple) else (de, 0), (de[0] if isinstance(de, tuple) else de, 0.03)], "cap": str(num),
@@ -211,7 +323,7 @@ class Guion:
             voz = os.path.join(base, "voz.json")
         if getattr(self, "relevo", True):
             self._relevos()
-        return construye(Tiempos(loc, voz), self.S, self.marca, os.path.join(AQUI, self.tema + ".spec.json"), self.media, piel="anim")
+        return construye(Tiempos(loc, voz), self.S, self.marca, os.path.join(AQUI, (getattr(self, "salida", None) or self.tema) + ".spec.json"), self.media, piel="anim")
 
     def _relevos(self):
         """Cambio de metraje a mitad de plano (dinamismo): a cada plano de 3 o mas pasos con un solo clip le
@@ -272,4 +384,6 @@ def por_parrafos(G, carpeta):
 
     cap = G.cap
     G.cap = lambda d, *a, **kw: cap(R(d), *a, **kw)
+    lz = G.lienzo
+    G.lienzo = lambda d, pasos, items, **kw: lz(R(d), [R(x) for x in pasos], items, **kw)
     return lambda d, pasos, items, **kw: G.plano(R(d), [R(x) for x in pasos], items, **kw)

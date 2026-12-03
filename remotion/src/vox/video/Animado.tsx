@@ -8,6 +8,7 @@ import {Im, deriva} from './m_vox';
 import {ESCENAS} from './mercadona';
 import {PRIMARK} from './primark';
 import {CHUPA} from './chupachups';
+import {Lienzo} from './lienzo';
 import {Libre} from './libre';
 
 /** Registro de escenas de cada tema (el spec dice cual: `tema`). Sin tema propio, las de Mercadona. */
@@ -295,7 +296,7 @@ export const Animado: React.FC<{spec: Spec}> = ({spec}) => {
           const pasos = e.pasos ?? [0];
           const p = (k: number) => (pasos[k] !== undefined ? t - pasos[k] : k === 0 ? t : -1e6);
           const ep: EP = {d: e.d, t, dur, p, ancho: 1920, ctx: {f0: e.f0, f, fps, medios: e.medios ?? [], clips: e.fondoClip}};
-          const C = e.tipo === 'anim' ? e.d.comp === 'libre' ? Libre : (REGISTROS[spec.tema ?? ''] ?? ESCENAS)[e.d.comp] : e.tipo === 'cita' ? Cita : e.tipo === 'capitulo' ? Capitulo : null;
+          const C = e.tipo === 'anim' ? e.d.comp === 'libre' ? Libre : e.d.comp === 'lienzo' ? Lienzo : (REGISTROS[spec.tema ?? ''] ?? ESCENAS)[e.d.comp] : e.tipo === 'cita' ? Cita : e.tipo === 'capitulo' ? Capitulo : null;
           const claro = e.d?.claro;
           // empujon de entrada: el corte seco se nota menos y cada plano «aterriza»
           const g = es.golpe && idx > 0 && e.tipo !== 'capitulo' ? 1 - sal(c01(t / 7)) : 0;

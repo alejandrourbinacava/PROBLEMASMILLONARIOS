@@ -1,168 +1,125 @@
-# Esto cuesta montar y mantener un Burger King
+# Por qué Burger King gana más con la bebida que con la hamburguesa
 
-**Episodio 13 de la serie "El precio de ser el dueño"**
-**Duración objetivo:** 12:30 · **Locución:** ~2.000 palabras · **Ritmo:** 172 ppm
+Vídeo del formato Moatseek. Voz local «SR». Guion técnico: `vox/burger.py`.
+Tesis: Ver notas.md
 
-> Hilo conductor de la serie: en cada episodio, el dueño no es dueño de lo que de verdad genera el dinero. En McDonald's era el suelo. Aquí es otra cosa, y es lo contrario de lo que promete el título: casi nadie monta un Burger King. La cadena fue comprando a sus franquiciados hasta quedarse con tres de cada cuatro locales, y ni siquiera ella manda sobre su propio futuro: quien manda es la marca.
+## Locución (con la fonética de la voz)
 
-> Forma nueva: se cuenta desde fuera, siguiendo un hecho real (el veto a la venta de la filial española, julio de dos mil veintiséis, según Expansión) y no en segunda persona de principio a fin. El giro se suelta en el minuto uno y después se demuestra. No usar «Entonces, ¿cuánto…?». La voz del montaje es la de Luca.
+Pides un menú Uóper en un Búrguer King. La hamburguesa sale en el cartel, en los anuncios y en el nombre del menú. Es la estrella.
 
----
+Pero, según los números del sector, la parte del menú que más margen deja no es la hamburguesa. Es el vaso de cartón.
 
-## GANCHO — 0:00 a 1:15
+Servir un refresco de máquina cuesta unos treinta céntimos. Y se cobra a más de dos euros.
 
-En julio de dos mil veintiséis, el dueño de Burger King en España tenía comprador.
+Y hay otra paradoja. La empresa que opera los Búrguer King de España vendió en dos mil veinticinco más de mil quinientos millones de euros. ¿Sabes cuánto le quedó de beneficio por cada euro? Unos dos céntimos y medio.
 
-Un fondo de Abu Dabi ofrecía más de dos mil cien millones de euros por la filial. Y la filial no se vendió.
+¿Cómo encaja todo esto? Una bebida que deja casi todo lo que cobra, una hamburguesa que deja mucho menos y una empresa que gana céntimos. Para entenderlo hay que desmontar la bandeja. Pero antes, una advertencia: Búrguer King no publica cuánto gana con cada producto. Lo que vas a oír son números del sector y cuentas nuestras. Y lo diremos cada vez.
 
-No lo impidió el comprador, ni el vendedor, ni ningún regulador. Lo impidió la marca: Restaurant Brands International, la matriz de Burger King en el mundo, que tiene algo más del diez por ciento de la empresa, dijo que no. Es lo que cuenta el diario Expansión, con fuentes del sector. No hay comunicado oficial.
+Empecemos por el vaso. El refresco de máquina no viene en lata. Viene en jarabe concentrado, que la máquina mezcla con agua y gas en el momento. Según un distribuidor de equipos de hostelería, eso puede recortar el coste de la bebida hasta la mitad frente a la lata o la botella.
 
-Una compañía que factura mil quinientos veinte millones de euros al año en España y no puede decidir a quién venderse.
+En julio de dos mil veintiséis, Tim Jarms, un consultor especializado en contratos de bebidas para restaurantes, lo explicaba en una revista del sector. Un refresco de máquina normal se vende a unos dos euros con treinta. Servirlo cuesta unos treinta y dos céntimos. Deja casi dos euros de beneficio bruto. Un ochenta y seis por ciento de margen.
 
-Ese es el verdadero título de este vídeo. Porque vamos a ver cuánto cuesta montar un Burger King en España, sí. Pero antes hay que decir algo que casi nadie cuenta: apenas quedan franquiciados pequeños.
+Él lo llama uno de los productos con más margen de toda la carta. Ojo: son cifras de un consultor de Estados Unidos, no de Búrguer King. Pero dan el orden de magnitud. Céntimos de coste. Euros de precio.
 
-De los mil restaurantes de Burger King que hay en el país, doscientos treinta y siete son de franquiciados. Los otros setecientos sesenta y tres son de la propia cadena.
+En internet verás cifras aún más exageradas, como un sobreprecio de más del mil por ciento. Esa no la vamos a usar: nadie dice de dónde sale.
 
-## CAPÍTULO 1 — Mil restaurantes y tres de cada cuatro son de la casa
+Y en la industria no es ningún secreto. Un directivo de Uéndis explicó a los analistas que las bebidas son muy rentables, y más fáciles de añadir a la carta que un plato nuevo. Mac Dónalds ha empezado a lanzar refrescos de autor. Todas las cadenas quieren venderte algo de beber.
 
-Burger King llegó a España hace cincuenta años. A finales de dos mil veinticinco superó los mil restaurantes, con más de cuarenta mil empleados.
+¿Y las patatas? Las fuentes del sector las ponen al lado del refresco, en lo más alto del margen: cuestan poco de producir y se venden caras. Ahora bien, cuánto cuesta exactamente una ración de patatas de Búrguer King no lo publica nadie.
 
-Fíjate en la dirección en la que se ha movido la red. Un año antes eran novecientos ochenta y tres: setecientos veintinueve propios y doscientos cincuenta y cuatro de franquiciados. En un año los propios subieron en treinta y cuatro y los franquiciados bajaron en diecisiete.
+La hamburguesa es otra historia. Lleva carne, y la carne es el ingrediente más caro de la bandeja. Las guías del sector calculan para la hamburguesa un sobreprecio de entre el setenta y el ochenta por ciento sobre lo que cuesta. Muy lejos del vaso. La tratan como un producto de volumen, no de margen.
 
-¿Por qué? Porque la cadena lleva años comprando a sus franquiciados. En dos mil dieciocho se quedó con Megafood, su mayor franquiciado, por cien millones de euros. Después compró Grupo Kam: setenta locales. En dos mil veinte, el cincuenta y nueve por ciento ya era suyo. En dos mil veinticuatro compró cincuenta y cuatro de Alsea y otros cincuenta y nueve a otros franquiciados.
+Como referencia general, un restaurante intenta que la comida le cueste entre el veinte y el treinta por ciento del precio de carta. Es una regla del sector, no una cifra de Búrguer King. Y el refresco, con treinta céntimos de coste sobre más de dos euros, queda muy por debajo de esa línea.
 
-Cada vez que un franquiciado crece lo bastante, el franquiciador le compra.
+Hay un dato español que lo enseña muy bien. Según la consultora Simon Kúcher, que sigue los precios de mil seiscientos locales y cincuenta y tres mil productos, en el año hasta octubre de dos mil veinticinco la hamburguesa de las cadenas de comida rápida subió en España un ocho coma siete por ciento. El refresco, solo un cuatro por ciento. La comida rápida en conjunto, un cinco coma ocho.
 
-Y los precios dan una idea de lo que vale un local. En dos mil veintidós, Ibersol le vendió a la cadena ciento cincuenta y nueve restaurantes por doscientos cincuenta millones de euros. Eso son más de un millón y medio de euros por local, con el negocio dentro.
+¿Por qué esa diferencia? Nuestra lectura: la carne se encarece, y la hamburguesa tiene que seguirla. El refresco apenas necesita subir. Ya deja muchísimo.
 
-## CAPÍTULO 2 — Lo que cuesta abrir uno
+Hagamos la cuenta de una bandeja. Es un ejemplo nuestro, no un dato de la empresa. Pongamos un menú de unos diez euros. Si el refresco dentro del menú vale unos dos euros y medio y cuesta unos treinta céntimos, deja unos dos euros con veinte. Las patatas, con un coste también bajo, probablemente algo parecido. Y la hamburguesa, con la carne dentro, deja bastante menos en porcentaje.
 
-Pasemos a la cuenta del título. Si quisieras abrir uno, ¿cuánto te costaría?
+Es decir: la hamburguesa te hace entrar. La bebida y las patatas pagan buena parte de la cuenta.
 
-Aquí hay que ser prudente. No he encontrado una cifra oficial de la cadena. Lo que circula son los portales de franquicias, que se copian unos a otros y no llevan fecha.
+Y por eso existe el menú. Nadie entra en una hamburguesería a por un vaso de refresco. Pero si viene dentro del menú, te lo llevas casi sin pensar.
 
-Esos portales hablan de unos seiscientos mil euros de inversión, con un canon de entrada de sesenta mil. Otros llegan al millón y pico. Un local de al menos doscientos veinticinco metros cuadrados, con salida de humos industrial, en una ciudad de más de treinta mil habitantes. Y diez o doce meses desde que firmas hasta que abres.
+Hay un estudio que lo cuenta desde dentro. Lo encargó la propia división de restauración de Coca-Cola a una consultora, con tres mil clientes de hamburgueserías de Estados Unidos. Se publicó en dos mil nueve.
 
-Pon esa cifra como un orden de magnitud y nada más. No es el precio de Burger King. Es lo que dicen las webs que viven de venderte una franquicia.
+Encontraron que entre dos mil cinco y mediados de dos mil ocho, el precio del refresco de máquina subió un veinte por ciento. El del conjunto de refresco, hamburguesa y patatas, un diecisiete. Es decir, los locales subieron la bebida más que todo lo demás.
 
-Y hay una pregunta anterior que esas webs no resuelven. Una de ellas asegura que Burger King ya no concede franquicias nuevas en España, y que solo las da de otras marcas del grupo. No he podido confirmarlo con la cadena. Pero cuadra con lo que hemos visto en el capítulo anterior.
+Y vieron algo más. Comprado solo, al cliente casi le da igual lo que cueste el refresco. Pero dentro del menú, ese precio sí mueve la cuenta total. Un directivo de Coca-Cola lo describió con dos expresiones: expansión de margen, o quizá precios oportunistas.
 
-## CAPÍTULO 3 — Lo que se va antes de que cuentes la caja
+No lo dijo un crítico. Lo dijo el que vende el jarabe.
 
-Supongamos que lo consigues. Abres. Entra un cliente y deja cien euros.
+Ahora mira qué pasa cuando una cadena juega con el menú. Junio de dos mil veinticuatro, Estados Unidos. Mac Dónalds prepara un menú cerrado de unos cuatro euros con sesenta para recuperar a los clientes con menos dinero. Búrguer King corre y lanza el suyo, al mismo precio, antes que su rival.
 
-Según los portales, de esos cien euros salen cinco por royalty a la marca y entre cuatro y cinco por publicidad. Entre nueve y diez euros, antes de pagar una hamburguesa, un empleado o un alquiler.
+Parece una victoria. Pero según la firma de datos Em Sáiens, recogida por una revista del sector, alrededor de un veinticinco por ciento de los clientes de Mac Dónalds pidió su menú barato. En Búrguer King, solo un diez por ciento.
 
-Cifras de portales, repito. En el contrato tipo que la matriz declara en Estados Unidos, el royalty va de tres a seis por ciento y la publicidad de dos a cinco. Cuadra con lo anterior. No es España, pero da la forma.
+Y lo más interesante. En Mac Dónalds, los pedidos con el menú barato eran un doce por ciento más altos que los demás: la gente añadía cosas. En Búrguer King eran un ocho por ciento más bajos. El menú barato se comía las compras normales.
 
-Después viene lo demás. Los proveedores los aprueba la marca. Y en ese mismo documento, la matriz dice que si el local es suyo, el franquiciado le paga entre el ocho y medio y el diez por ciento de las ventas de alquiler.
+Cuando abaratas el menú, abaratas la bebida que va dentro. Y la bebida era justo donde estaba el margen.
 
-En España no he encontrado quién es el dueño del suelo de un Burger King.
+Para ser justos, no todo salió mal. Según esos mismos datos, el veintiocho por ciento de quienes pidieron el menú de Búrguer King no había ido en tres meses, y el trece por ciento era cliente nuevo. Y otra firma de datos midió que sus visitas pasaron de caer un cinco coma cinco por ciento en enero a moverse entre cero y un dos por ciento de subida tras el lanzamiento.
 
-Una cosa más sobre el beneficio. Los portales prometen un margen de entre el quince y el veinte por ciento. Pero el único dato con nombre y apellidos que encontré es antiguo: Megafood, el mayor franquiciado del país, tenía un margen operativo estimado de entre el cinco y el ocho por ciento. Y eso contradice mucho a los portales.
+Volvamos a España. Aquí la marca llegó pronto: el primer Búrguer King de Europa abrió en Madrid en mil novecientos setenta y cinco. El Uóper es todavía más viejo: nació en mil novecientos cincuenta y siete.
 
-## CAPÍTULO 4 — Mil quinientos millones de caja
+En España, la mayoría de los restaurantes no son de pequeños franquiciados. Los opera directamente una empresa, Réstorant Brands Iúrop, que también lleva aquí otras dos cadenas, Pópais y Tim Hórtons.
 
-Veamos entonces cuánto queda, no en el local de un franquiciado, sino en la propia cadena.
+En dos mil veinticinco, sus restaurantes propios vendieron mil quinientos cuarenta y un millones de euros, un dieciséis por ciento más. Contando los franquiciados, más de dos mil millones. Ese año llegó al Búrguer King número mil en España, en Pilas, Sevilla.
 
-Burger King España facturó mil quinientos veinte millones de euros en dos mil veinticinco, un cuatro por ciento más. Abrió veintitrés restaurantes nuevos. Hace una media de millón y medio de euros por local. Es un cálculo nuestro, dividiendo ventas entre restaurantes.
+¿Y cuánto ganó? Treinta y nueve coma cuatro millones. Haz la cuenta: unos dos céntimos y medio por cada euro vendido. Es una cuenta nuestra, con sus cifras. Y un año antes, en dos mil veinticuatro, con más de mil trescientos treinta millones de ventas, perdió dos coma cuatro millones.
 
-El grupo que gestiona la marca, que además de España tiene Portugal e Italia, sumó más de dos mil millones de ventas entre locales propios y franquiciados. Y ganó treinta y nueve millones cuatrocientos mil euros.
+Esa es la otra cara del vaso de refresco. Cada bandeja deja un buen margen en la caja. Pero después hay que pagar la carne, los sueldos de unos cuarenta mil empleados, los alquileres, la publicidad. Y a la marca.
 
-Un año antes había perdido dos millones cuatrocientos mil.
+Porque hay alguien que cobra siempre: la dueña de la marca, una multinacional canadiense con varias cadenas de comida rápida. En dos mil veinticuatro, los restaurantes de todas sus marcas vendieron en el mundo unos cuarenta y un mil cien millones de euros.
 
-Haz la cuenta con los restaurantes propios, que vendieron mil quinientos cuarenta y un millones: treinta y nueve millones es un dos coma seis por ciento. De cada cien euros que entran por la caja, dos con sesenta se quedan.
+¿Cómo cobra? Con un porcentaje de cada venta. Según un informe oficial de dos mil diez, su contrato tipo en Estados Unidos pedía unos cuarenta y seis mil euros de entrada, un cuatro coma cinco por ciento de las ventas por usar la marca y otro cuatro por ciento para publicidad.
 
-Y eso es lo que ganó la empresa más grande de la hamburguesa en España, la que no paga franquicia a nadie más que a la matriz.
+En España, según portales de franquicias, que no son un dato oficial, abrir un Búrguer King cuesta entre quinientos cuarenta mil y un millón trescientos mil euros. Con un cinco por ciento de las ventas para la marca y entre un cuatro y un cinco para publicidad. Es decir, cerca de un diez por ciento de lo que se cobra se va antes de pagar la carne o un solo sueldo.
 
-## CAPÍTULO 5 — Una empresa de dos mil millones que no es dueña de venderse
+Si el local vende mucha bebida, la marca cobra su porcentaje. Si vende hamburguesas con poco margen, también.
 
-Ahora volvemos al principio.
+Y Mac Dónalds va todavía más lejos. En dos mil veinticuatro, de lo que cobró a sus franquiciados, unos nueve mil doscientos sesenta millones de euros fueron alquileres, frente a unos cinco mil ciento ochenta millones por usar la marca. El alquiler fue el sesenta y cuatro por ciento. Como dice la película El fundador: no estás en el negocio de las hamburguesas, sino en el inmobiliario. Es una frase de cine, no una cita real. Pero los números se le parecen.
 
-La filial la controla un fondo, Cinven, que la compró en dos mil veintiuno por unos mil millones de euros, cuando ganaba ciento cuatro millones antes de impuestos e intereses. Cinco años después buscaba vender por más del doble: más de dos mil cien millones, aunque aspiraba a dos mil quinientos.
+¿Y quién ha ganado más con los Búrguer King de España? Según la prensa económica, el fondo Cínven compró la mayoría de la empresa en dos mil veintiuno por unos mil millones. Cobró ciento cuarenta millones de un dividendo de doscientos que se pagó con deuda. Y en noviembre de dos mil veintiséis, el consejo aprobó venderla entera por dos mil trescientos treinta millones a un grupo de inversores liderado por su presidente, Gregorio Jiménez. La operación se cerraría en dos mil veintisiete.
 
-En medio, una refinanciación de más de mil millones de deuda, vencimiento en dos mil treinta y uno. Y, según un medio especializado, doscientos millones de esa operación se repartieron como dividendo entre los accionistas.
+Entonces, ¿por qué Búrguer King gana más con la bebida que con la hamburguesa?
 
-Y llegó el comprador. Pero la marca dijo que no.
+Porque el refresco cuesta céntimos y se cobra en euros. Porque con las patatas pasa algo parecido. Y porque la hamburguesa, la que sale en el cartel, carga con la carne, el ingrediente más caro. Búrguer King no publica esas cifras, pero los números del sector apuntan todos en la misma dirección.
 
-¿Con qué derecho? Con el del contrato. En la franquicia maestra, el contrato que le da a la empresa española el derecho a usar el nombre y la receta, hay una cláusula de cambio de control: si cambia quién manda, la marca tiene que dar su permiso.
+La hamburguesa es el anzuelo. El menú es la red. Y la bebida paga.
 
-Lo que se publicó es que la matriz se negó. Un motivo posible, que también es información de prensa: el comprador ya controla Burger King en Brasil.
+Y al final de la cadena, el que más gana es el que no fríe nada.
 
-No hay comunicado de la marca, del fondo ni del comprador. Es lo que cuenta Expansión.
+La próxima vez que te pregunten si lo quieres en menú, mira el vaso. Es lo que menos cuesta de toda la bandeja. Y lo que más deja.
 
-## CAPÍTULO 6 — Quién manda en un local
 
-Con todo esto, vamos a hacer la cuenta de lo que es tuyo.
+## Fuentes consultadas (dossier completo en `BURGER_MENU/investigacion.md`)
 
-Si fueras franquiciado de Burger King, tu contrato duraría veinte años, según los portales, prorrogable. No es tuyo el nombre, ni la receta, ni los proveedores, ni la decisión de cuándo reformar el local con la imagen que toque.
-
-En el modelo que la matriz declara en Estados Unidos, además, el contrato no se puede ceder sin su permiso, y la marca tiene derecho de tanteo. Si algún día quieres vender, el primero al que tienes que ofrecérselo es a quien te dio la franquicia.
-
-Eso explica lo que veíamos en la red. Los que crecen terminan vendiendo, y a un único comprador.
-
-Y no es una trampa escondida. Está escrito.
-
-## CAPÍTULO 7 — Los que no franquician
-
-Si de verdad quieres ganar dinero con hamburguesas en España, hay cifras con las que comparar.
-
-Five Guys, que no franquicia en España y lo tiene todo propio, facturó unos ciento seis millones de euros en dos mil veinticinco con cuarenta y tres restaurantes. Ganó setecientos mil euros. La subida de la carne se llevó buena parte del resultado.
-
-El sector entero mueve seis mil cien millones de euros al año en comida rápida, y la hamburguesa es seis de cada diez. Burger King y McDonald's tienen más del noventa y cuatro por ciento de las hamburgueserías organizadas.
-
-Es un mercado enorme. Y lo reparten dos marcas.
-
-## CIERRE — El nombre
-
-Montar un Burger King cuesta, según los portales, unos seiscientos mil euros. Y a cambio recibes un nombre que no es tuyo, unos proveedores que no eliges y un contrato que no puedes vender sin pedir permiso.
-
-Y al otro lado, una empresa de más de dos mil millones que no pudo venderse porque la marca dijo que no.
-
-Todo el mundo en esta historia es el dueño de algo. El franquiciado, de un local. La cadena española, de setecientos sesenta y tres restaurantes. El fondo, de la cadena española. Y la matriz, con algo más del diez por ciento, del único derecho que importaba: decir que no.
-
-Ese es el precio de ser el dueño.
-
-## Fuentes
-
-| dato | cifra | fuente |
-|---|---|---|
-| Red de Burger King en España | 1.000 restaurantes: 763 propios, 237 franquiciados (cierre de 2025); en 2024, 983: 729 y 254 | Alimarket, marzo de 2026 y resultados de 2024 |
-| Ventas de Burger King España | 1.520 M€ en 2025 (+4 %); 23 aperturas | Alimarket y L'Express Franchise, sobre los resultados de RBE |
-| Grupo RBE | ventas de sistema > 2.000 M€; beneficio neto 39,4 M€ (2024: pérdida de 2,4 M€); ventas de restaurantes propios 1.541 M€ | ídem (el grupo incluye España, Portugal e Italia, Burger King y Popeyes) |
-| Beneficio sobre ventas propias | ≈ 2,6 % (39,4 / 1.541) | **cálculo propio** |
-| Ventas medias por restaurante | ≈ 1,5 M€ | **cálculo propio** (1.520 / ≈ 1.000) |
-| Compras de franquiciados | Megafood, 100 M€ (2018); Grupo Kam, 70 locales; 59 % propios en 2020; 54 de Alsea (CNMC, oct. 2024) y 59 más en 2024 | Alimarket |
-| Ibersol | 159 restaurantes por 250 M€ de valor de empresa (2022) | prensa económica; ≈ 1,6 M€ por local, **cálculo propio** |
-| Inversión para abrir | ≈ 600.000 €; canon 60.000 €; royalty 5 %; publicidad 4–5 %; contrato 20 años; local ≥ 225 m² | portales de franquicias (franquicias.es, Merca2). **Fuente débil, sin fecha** |
-| Contrato tipo de la matriz (EE. UU.) | royalty 3–6 %; publicidad 2–5 %; renta 8,5–10 % si el local es de la marca; proveedores aprobados; derecho de tanteo; no cesible sin permiso | 10-K de Restaurant Brands International (31-12-2025). **No es España** |
-| Margen de un franquiciado | portales: 15–20 %; Megafood: 5–8 % estimado (2015–2017) | portales (débil); Dealroom (vía buscador, débil) |
-| Cinven | compró ≈ 1.000 M€ (2021, EBITDA 104 M€); busca vender por > 2.100 M€ (aspiraba a 2.500); deuda 1.098 M€ al 2031; 200 M€ como dividendo | Expansión y L'Express Franchise. **Medios secundarios** |
-| El veto | RBI, con algo más del 10 %, vetó la venta a Mubadala invocando la cláusula de cambio de control | Expansión (vía El Observador, 23-07-2026). **Fuentes anónimas; sin comunicado oficial** |
-| Five Guys España | ≈ 105,9 M€, 43 restaurantes propios, beneficio ≈ 0,7 M€ | L'Express Franchise |
-| Comida rápida en España | 6.100 M€ (+4,3 %); la hamburguesa, 61,1 %; BK y McDonald's > 94 % de la hamburguesería organizada | Alimarket (URL exacta sin verificar) |
-
-**Pendiente de verificar antes de publicar**
-
-- **El veto** es información de Expansión con fuentes anónimas. En el guion se dice «es lo que cuenta Expansión» y «no hay comunicado oficial». Mantener.
-- **Los seiscientos mil euros y el resto de condiciones del franquiciado** son de portales y no se atribuyen a la cadena.
-- **Si hoy hay franquicias nuevas de Burger King en España** no está confirmado.
-- **Quién es dueño del suelo** de un restaurante en España: no encontrado.
-- **Discrepancias entre fuentes**: 1.148 o 1.157 propios del grupo; Cinven 70 o 79 %; 1.500 o 1.520 M€.
-- **Margen de Megafood** (5–8 %): dato antiguo vía buscador, sin verificar en origen.
-- **La compra de Megafood** se fecha en 2018 y precio de 100 M€; confirmar la fecha.
-
-## Notas para el montaje
-
-**Identidad:** `--identidad burger` (naranja, papel crema, cuadro clásico, entrada de tarjetas que cae).
-
-| capítulo | gráfico | idea |
-|---|---|---|
-| Gancho | contador 2.100 M€ · reparto 763 / 237 | la venta que no fue |
-| 1 | barras 729/254 → 763/237 · contador 250 M€ | la red se encoge en franquiciados |
-| 2 | barras 600.000 € (portales) | lo que dicen los portales |
-| 3 | apilada 100 € → 5 + 4–5 + resto | lo que sale antes de pagar nada |
-| 4 | contador 1.520 M€ · anillo 2,6 % | lo que se queda la propia cadena |
-| 5 | contador 1.000 → 2.100 M€ | lo que vale |
-| 6 | factura de qué es tuyo | nombre, receta, proveedores, venta |
-| Cierre | apilada del reparto de poder | quién decide |
+- https://modernrestaurantmanagement.com/?p=40885
+- https://dojobusiness.com/blogs/news/fast-food-profit-margin
+- https://www.partstown.com/about-us/?p=17901
+- https://www.foodrepublic.com/2208185/restaurant-menu-item-overpriced-soda/
+- https://www.qsrweb.com/articles/how-soda-pricing-is-affecting-qsr-sales/
+- https://www.axios.com/2026/04/29/mcdonalds-dunkin-starbucks-drinks-menu
+- https://www.nbcnewyork.com/news/business/money-report/why-it-suddenly-feels-like-every-fast-food-restaurant-has-fun-flavored-drinks/6197074/
+- https://www.foodrepublic.com/1867600/how-fast-food-restaurants-profit/
+- https://pos.toasttab.com/blog/on-the-line/most-profitable-food-to-sell
+- https://www.merca2.es/2025/11/30/mcdonalds-burger-king-kfc-2325069/
+- https://fastfoodsmenu.com/precios-del-menu-de-burger-king-en-espana/
+- https://www.bloomberg.com/news/articles/2024-05-23/burger-king-launching-5-value-meal-to-one-up-mcdonald-s
+- https://www.cbsnews.com/news/burger-king-five-dollar-meal-mcdonalds
+- https://www.restaurantbusinessonline.com/marketing/battle-5-meal-offers-mcdonalds-apparently-wins
+- https://www.yahoo.com/lifestyle/articles/fast-food-chains-arent-actually-170500344.html
+- https://es.wikipedia.org/wiki/Burger_King
+- https://www.rbi.com/English/news/news-details/2025/Restaurant-Brands-International-Inc.-Reports-Full-Year-and-Fourth-Quarter-2024-Results/default.aspx
+- https://www.sec.gov/Archives/edgar/data/1352801/000095012310081065/g24453e10vk.htm
+- https://www.merca2.es/2024/12/02/restaurant-brands-iberia-cambia-su-nombre-a-restaurant-brands-europe-tras-la-apertura-de-popeyes-en-italia-2084350/
+- https://forbes.es/empresas/460612/restaurant-brands-iberia-registra-record-de-ventas-en-2023-hasta-alcanzar-los-1-120-millones-un-35-mas/
+- https://www.alimarket.es/restauracion/noticia/404666/restaurant-brands-europe-aumento-un-12--sus-ventas-en-2024
+- https://www.alimarket.es/restauracion/noticia/428798/rbe-alcanza-un-nuevo-record-de-ventas-procedentes-de-locales-propios-al-superar-los-1-500-m
+- https://lexpress-franchise.com/es/ultimas-noticias/burger-king-espana-gana-39-millones-negocia-venta/
+- https://lexpress-franchise.com/es/ultimas-noticias/cinven-vende-burger-king-espana-por-2330-millones/
+- https://lexpress-franchise.com/es/articulos/abrir-un-burger-king/
+- https://asest.es/story/coste-de-franquicia-burger-king/
+- https://mcdonalds.mediaroom.com/2025-02-10-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2024-RESULTS
+- https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm
+- https://en.wikipedia.org/wiki/Harry_J._Sonneborn
